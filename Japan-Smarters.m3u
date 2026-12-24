@@ -45,11 +45,11 @@ https://livetv.fastv.jp/channel_assembly/69608FB2725E0FA3B972/master.m3u8
 https://livetv.fastv.jp/channel_assembly/69608EE9725E0F73BF30/master.m3u8
 #EXTINF:-1 tvg-name="Pureiba! (FAST)" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/196_game.png" group-title="FAST",Pureiba! (FAST)
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-game-cmaf-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-name="Camp & Outdoor (FAST)" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/camng/channel_logo" group-title="FAST",Camp & Outdoor (FAST)
+#EXTINF:-1 tvg-name="Camp and Outdoor (FAST)" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/camng/channel_logo" group-title="FAST",Camp and Outdoor (FAST)
 https://livetv.fastv.jp/channel_assembly/69607E1D725E0FB5AC23/master.m3u8
 #EXTINF:-1 tvg-name="Business Premium (FAST)" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/busns/channel_logo" group-title="FAST",Business Premium (FAST)
 https://livetv.fastv.jp/channel_assembly/69607EBD725E0F65BEE4/master.m3u8
-#EXTINF:-1 tvg-name="Igo & Shogi Light (FAST)" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/goshogi/channel_logo" group-title="FAST",Igo & Shogi Light (FAST)
+#EXTINF:-1 tvg-name="Igo and Shogi Light (FAST)" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/goshogi/channel_logo" group-title="FAST",Igo and Shogi Light (FAST)
 https://livetv.fastv.jp/channel_assembly/69998C7B725E30DA4170/master.m3u8
 #EXTINF:-1 tvg-name="K-Culture Channel (FAST)" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/krdrm/channel_logo" group-title="FAST",K-Culture Channel (FAST)
 https://livetv.fastv.jp/channel_assembly/6960905473F5101B6A17/master.m3u8

@@ -687,7 +687,9 @@ def smarters_url(url):
 
 def smarters_extinf(key, label, v):
     disp, jp, group, tvgid, logo = CH.get(key, (label, label, "その他", "", ""))
-    name = ascii_safe(disp) or key
+    # Smarters renders the extinf name through a WebView-like text view and shows
+    # a bare "&" as "&amp;", so spell it out instead of escaping it.
+    name = (ascii_safe(disp) or key).replace("&", "and")
     lg = logo or v.get("logo") or ""
     parts = ["#EXTINF:-1"]
     if tvgid:

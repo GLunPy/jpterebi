@@ -57,13 +57,43 @@ NHK WORLD-JAPAN, Weathernews LiVE, QVC, Shop Channel y canales FAST.
 - IPTV Smarters Pro (Android / Fire Stick): cargá `Japan-Smarters.m3u`, no
   `Japan-Best.m3u`. Es el mismo listado (34 canales, mismas URLs) pero con
   el formato que Smarters acepta: BOM UTF-8, sin línea de comentario
-  después de `#EXTM3U`, nombres y grupos solo en ASCII, sin entidades HTML
-  (`&amp;`), sin atributos vacíos, y la URL de GSTV con paréntesis
-  codificados (`%28format%3Dm3u8-cmaf%29`) porque Smarters la corta en el
-  primer `(`. Se regenera junto con los demás al correr el actualizador.
+  después de `#EXTM3U`, nombres y grupos solo en ASCII, sin `&` ni
+  entidades HTML (`&amp;`), sin atributos vacíos, y la URL de GSTV con
+  paréntesis codificados (`%28format%3Dm3u8-cmaf%29`) porque Smarters la
+  corta en el primer `(`. Se regenera junto con los demás al correr el
+  actualizador.
   En Smarters los canales de `Japan-Backup.m3u` que dependen de Referer
   (mov3.co) no van a arrancar: para eso están los `#EXTVLCOPT`, que
   Smarters ignora. `Japan-Best.m3u` no usa ninguno de esos streams.
+
+### URL para IPTV Smarters Pro
+
+Smarters valida la URL **por el Content-Type de la respuesta**: si no es
+`audio/x-mpegurl` (o similar), muestra "File/URL is Not valid." y no agrega
+nada. Por eso fallan:
+
+| URL | Respuesta | Resultado en Smarters |
+|---|---|---|
+| `https://github.com/GLunPy/jpterebi/blob/main/Japan-Smarters.m3u` | HTML de la página de GitHub | rechazada |
+| `https://raw.githubusercontent.com/GLunPy/jpterebi/main/Japan-Smarters.m3u` | `text/plain; charset=utf-8` | rechazada |
+
+La que sí sirve es la copia de jsDelivr, que devuelve el mismo archivo con
+`Content-Type: audio/x-mpegurl`:
+
+```
+https://cdn.jsdelivr.net/gh/GLunPy/jpterebi@main/Japan-Smarters.m3u
+```
+
+En Smarters: **Add Playlist → M3U PLAYLIST → PLAYLIST NAME (cualquiera) →
+M3U URL → pegá esa URL → ADD PLAYLIST**. Probado en un Redmi Note 13 Pro 5G
+(Android 16, Smarters 5.0): agrega los 34 canales y reproduce TBS NEWS DIG
+en vivo.
+
+Tras subir cambios al repo, forzá la recarga de la copia de jsDelivr con
+`https://purge.jsdelivr.net/gh/GLunPy/jpterebi@main/Japan-Smarters.m3u`.
+Alternativa propia sin CDN de terceros: activar GitHub Pages en el repo y
+usar `https://glunpy.github.io/jpterebi/Japan-Smarters.m3u` (también se
+sirve como `audio/x-mpegurl`).
 
 ## 2. Cómo actualizar
 
