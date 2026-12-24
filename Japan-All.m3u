@@ -1,0 +1,102 @@
+#EXTM3U
+# Japanese-IPTV — Japan-All.m3u — generated 2026-12-24 10:41:55 — Update-Playlist.py v1.0
+#EXTINF:-1 tvg-id="JOAKDTV.jp" tvg-name="NHK G (Tokyo)" tvg-logo="https://i.imgur.com/fAZ2BEZ.png" group-title="地上波・キー局",NHK G (Tokyo) — NHK総合
+https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/hevc/playlist.m3u8
+#EXTINF:-1 tvg-id="JOAKDTV.jp" tvg-name="NHK G (Tokyo)" tvg-logo="https://i.imgur.com/fAZ2BEZ.png" group-title="地上波・キー局",NHK G (Tokyo) — NHK総合
+https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/master.m3u8
+#EXTINF:-1 tvg-id="JOAKDTV.jp" tvg-name="NHK G (Tokyo)" tvg-logo="https://i.imgur.com/fAZ2BEZ.png" group-title="地上波・キー局",NHK G (Tokyo) — NHK総合
+#EXTVLCOPT:http-referrer=https://mov3.co/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
+https://nhk4.mov3.co/hls/nhk.m3u8
+#EXTINF:-1 tvg-id="JOAXDTV.jp" tvg-name="NTV (Nippon TV)" tvg-logo="https://i.imgur.com/ecbM7QS.png" group-title="地上波・キー局",NTV (Nippon TV) — 日本テレビ
+https://live-tver-simul-ntv.streaks.jp/938232e586b34196b704a5839663984b/cb593b5eafbb4645907e979d757e1dd5/manifest_1.m3u8
+#EXTINF:-1 tvg-id="JOEXDTV.jp" tvg-name="TV Asahi" tvg-logo="https://i.imgur.com/5XnMfcR.png" group-title="地上波・キー局",TV Asahi — テレビ朝日
+https://live-tver-simul-ex.streaks.jp/498c4512f66846f1b0a5a3320ee035c3/ce98cb0b48994b50a76dba08ea894e24/manifest_1.m3u8
+#EXTINF:-1 tvg-id="JOEXDTV.jp" tvg-name="TV Asahi" tvg-logo="https://i.imgur.com/5XnMfcR.png" group-title="地上波・キー局",TV Asahi — テレビ朝日
+#EXTVLCOPT:http-referrer=https://mov3.co/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
+https://tvasahi.mov3.co/hls/tvasahi.m3u8
+#EXTINF:-1 tvg-id="JORXDTV.jp" tvg-name="TBS TV" tvg-logo="https://i.imgur.com/jIZ9TlO.png" group-title="地上波・キー局",TBS TV — TBSテレビ
+https://live-tver-simul-tbs.streaks.jp/8e4c80725b9842cdb0f6f91260945222/b72f7e116957436b824f95d5138ea7a3/manifest_1.m3u8
+#EXTINF:-1 tvg-id="JORXDTV.jp" tvg-name="TBS TV" tvg-logo="https://i.imgur.com/jIZ9TlO.png" group-title="地上波・キー局",TBS TV — TBSテレビ
+https://tv2.jptv.live/hls/main.m3u8
+#EXTINF:-1 tvg-id="JOCXDTV.jp" tvg-name="Fuji TV" tvg-logo="https://i.imgur.com/epJYc7P.png" group-title="地上波・キー局",Fuji TV — フジテレビ
+https://live-tver-simul-cx.streaks.jp/a78ebf1910144ba287907ec691bdc863/4817bf371f214463a3609e17a365f098/manifest_1.m3u8
+#EXTINF:-1 tvg-id="JOCXDTV.jp" tvg-name="Fuji TV" tvg-logo="https://i.imgur.com/epJYc7P.png" group-title="地上波・キー局",Fuji TV — フジテレビ
+#EXTVLCOPT:http-referrer=https://mov3.co/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
+https://fujitv4.mov3.co/hls/fujitv.m3u8
+#EXTINF:-1 tvg-id="JOTXDTV.jp" tvg-name="TV Tokyo" tvg-logo="https://i.imgur.com/U8jBxEi.png" group-title="地上波・キー局",TV Tokyo — テレビ東京
+https://live-tver-simul-tx.streaks.jp/035622a82bcb46bc8e41ca5351f95a00/3887c96991ce4ae1bec43ea19f24c4d5/manifest_1.m3u8
+#EXTINF:-1 tvg-id="JOTXDTV.jp" tvg-name="TV Tokyo" tvg-logo="https://i.imgur.com/U8jBxEi.png" group-title="地上波・キー局",TV Tokyo — テレビ東京
+#EXTVLCOPT:http-referrer=https://mov3.co/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
+https://tvtokyo.mov3.co/hls/tvtokyo.m3u8
+#EXTINF:-1 tvg-id="JOCYDTV.jp" tvg-name="Sakuranbo TV (Yamagata)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a8/SAY_logo_1997.svg" group-title="地上波・地方 (山形)",Sakuranbo TV (Yamagata) — さくらんぼテレビ
+https://tv-stream-test.daydreamer-json.cc/stream/bd2dd29080c36c9b01338d329156febe/master.m3u8
+#EXTINF:-1 tvg-id="JOEIDTV.jp" tvg-name="TV-U Yamagata (TUY)" tvg-logo="https://i.imgur.com/9yZe76d.png" group-title="地上波・地方 (山形)",TV-U Yamagata (TUY) — テレビユー山形
+https://tv-stream-test.daydreamer-json.cc/stream/1668b5a43560598b385ccf33fd2d5f43/master.m3u8
+#EXTINF:-1 tvg-id="JOYJDTV.jp" tvg-name="YTS Yamagata TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ec/YTS2024.svg" group-title="地上波・地方 (山形)",YTS Yamagata TV — 山形テレビ
+https://tv-stream-test.daydreamer-json.cc/stream/407fd00ebd2a059c9cd1ea3fa7156097/master.m3u8
+#EXTINF:-1 tvg-id="ntvnews24.jp" tvg-name="NTV NEWS24 (TVer live)" tvg-logo="https://statics.tver.jp/images/content/thumbnail/live/xlarge/letibz75z1.jpg" group-title="ニュース",NTV NEWS24 (TVer live) — 日テレNEWS24
+https://live-tver-splive.streaks.jp/643fa04619054a0295ebb5272183876e/aad0c73b1caa4354b68a6ec7ca46b03e/manifest_1.m3u8
+#EXTINF:-1 tvg-id="ntvnews.jp" tvg-name="NTV NEWS (FAST)" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/104_ntvnews.png" group-title="ニュース",NTV NEWS (FAST) — 日テレNEWS
+https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news1hlscmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="tbsnewsdig.jp" tvg-name="TBS NEWS DIG (TVer live)" tvg-logo="https://statics.tver.jp/images/content/thumbnail/live/xlarge/lexcqiug5m.jpg" group-title="ニュース",TBS NEWS DIG (TVer live) — TBS NEWS DIG
+https://live-tver-splive.streaks.jp/5e5e9df0d864475f9eab8085b729ae4b/0fd3d746a68e416fb6d0e24abdd9ba45/manifest_1.m3u8
+#EXTINF:-1 tvg-id="mbsnews.jp" tvg-name="MBS News (FAST)" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/106_mbs.png" group-title="ニュース",MBS News (FAST) — MBSニュース
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news5-cmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="weathernews.jp" tvg-name="Weathernews LiVE" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/106_whethernews.png" group-title="ニュース・天気",Weathernews LiVE — ウェザーニュースLiVE
+https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8
+#EXTINF:-1 tvg-id="nhkwp.jp" tvg-name="NHK World Premium" tvg-logo="" group-title="NHKワールド",NHK World Premium — NHKワールドプレミアム
+https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
+#EXTINF:-1 tvg-id="NHKWorldJapan.jp" tvg-name="NHK WORLD-JAPAN" tvg-logo="" group-title="NHKワールド",NHK WORLD-JAPAN — NHK WORLD JAPAN
+https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
+#EXTINF:-1 tvg-id="NHKWorldJapan.jp" tvg-name="NHK WORLD-JAPAN" tvg-logo="https://i.imgur.com/Mhw1Ihk.png" group-title="NHKワールド",NHK WORLD-JAPAN — NHK WORLD JAPAN
+https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8
+#EXTINF:-1 tvg-id="NHKWorldJapan.jp" tvg-name="NHK WORLD-JAPAN" tvg-logo="" group-title="NHKワールド",NHK WORLD-JAPAN — NHK WORLD JAPAN
+https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8
+#EXTINF:-1 tvg-id="QVC.jp" tvg-name="QVC Japan" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/117_qvc.png" group-title="ショッピング",QVC Japan — QVC
+https://d1flvb4iqlercm.cloudfront.net/r-channel/live.m3u8
+#EXTINF:-1 tvg-id="QVC.jp" tvg-name="QVC Japan" tvg-logo="https://i.imgur.com/6TWUVrh.png" group-title="ショッピング",QVC Japan — QVC
+https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8
+#EXTINF:-1 tvg-id="ShopChannel.jp" tvg-name="Shop Channel" tvg-logo="https://i.imgur.com/rkdKa5a.png" group-title="ショッピング",Shop Channel — ショップチャンネル
+http://stream1.shopch.jp/HLS/out1/prog_index.m3u8
+#EXTINF:-1 tvg-id="GSTV.jp" tvg-name="GSTV (Golf)" tvg-logo="https://i.imgur.com/ECnVG5I.png" group-title="FAST・その他",GSTV (Golf) — GSTV
+https://japaneast.av.mk.io/mediakindcdn-mediakind/ca01a143-f823-4432-b670-c22ff9643ce4/index.qfm/manifest(format=m3u8-cmaf)
+#EXTINF:-1 tvg-id="GSTV.jp" tvg-name="GSTV (Golf)" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/118_gstv.png" group-title="FAST・その他",GSTV (Golf) — GSTV
+https://rch01e-alive-hls.akamaized.net/15bcd044c531aa99/out/v1/339db39dc83c421f94a8cebb777e4d02/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Lemino TV (FAST)" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/comdy/channel_logo" group-title="FAST・その他",Lemino TV (FAST) — LeminoTV
+https://livetv.fastv.jp/channel_assembly/696082290000105F1525/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Animax FREE (FAST)" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/kids/channel_logo" group-title="FAST・その他",Animax FREE (FAST) — アニマックス FREE
+https://livetv.fastv.jp/channel_assembly/69608FB2725E0FA3B972/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Pia Rakugo (FAST)" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/jpthp/channel_logo" group-title="FAST・その他",Pia Rakugo (FAST) — ぴあ落語ざんまい
+https://livetv.fastv.jp/channel_assembly/69608EE9725E0F73BF30/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Pureiba! (FAST)" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/196_game.png" group-title="FAST・その他",Pureiba! (FAST) — ぷれいば！
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-game-cmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Camp &amp; Outdoor (FAST)" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/camng/channel_logo" group-title="FAST・その他",Camp & Outdoor (FAST) — キャンプ・アウトドア
+https://livetv.fastv.jp/channel_assembly/69607E1D725E0FB5AC23/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Business Premium (FAST)" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/busns/channel_logo" group-title="FAST・その他",Business Premium (FAST) — ビジネス・プレミアム
+https://livetv.fastv.jp/channel_assembly/69607EBD725E0F65BEE4/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Igo &amp; Shogi Light (FAST)" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/goshogi/channel_logo" group-title="FAST・その他",Igo & Shogi Light (FAST) — 囲碁・将棋ライト
+https://livetv.fastv.jp/channel_assembly/69998C7B725E30DA4170/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="K-Culture Channel (FAST)" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/krdrm/channel_logo" group-title="FAST・その他",K-Culture Channel (FAST) — 韓流チャンネル
+https://livetv.fastv.jp/channel_assembly/6960905473F5101B6A17/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CGNTV Japan" tvg-logo="https://i.imgur.com/5LNZeVq.png" group-title="FAST・その他",CGNTV Japan — CGNTV Japan
+https://d2p4mrcwl6ly4.cloudfront.net/out/v1/8d50f69fdbbf411a8d302743e4263716/CGNWebLiveJP.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="NewsWorld" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/113_NewsWorld.png" group-title="FAST・その他",NewsWorld — NewsWorld
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-newsworld-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Reuters 60" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/116_reuters.png" group-title="FAST・その他",Reuters 60 — Reuters 60
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00453-reuters-reuters-hls-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="that&#x27;s 70s" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/227_thats_70s.png" group-title="FAST・その他",that's 70s — that's 70s
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightningnow70s-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="that&#x27;s 80s" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/228_thats_80s.png" group-title="FAST・その他",that's 80s — that's 80s
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightningnow80s-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="that&#x27;s 90s00s" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/229_thats_90s00s.png" group-title="FAST・その他",that's 90s00s — that's 90s00s
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightning-now90s00s-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="that&#x27;s Rock" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/230_thats_rock.png" group-title="FAST・その他",that's Rock — that's Rock
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightningnowrock-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Fashion Plus (FAST)" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/snyon/channel_logo" group-title="FAST・その他",Fashion Plus (FAST) — FASHIONPLUS
+https://livetv.fastv.jp/channel_assembly/69609952725E0FA3B987/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Golf Life (FAST)" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/bgolf/channel_logo" group-title="FAST・その他",Golf Life (FAST) — GOLF LIFE
+https://livetv.fastv.jp/channel_assembly/69607D5C725E103DDF9D/master.m3u8

@@ -1,0 +1,86 @@
+#EXTM3U
+#EXTVLCOPT:network-caching=1000
+#EXTINF:-1,地上波 - ＮＨＫ総合１・東京
+http://192.168.0.10:40772/api/channels/GR/27/services/1024/stream/
+#EXTINF:-1,地上波 - ＮＨＫ総合２・東京
+http://192.168.0.10:40772/api/channels/GR/27/services/1025/stream/
+#EXTINF:-1,地上波 - ＮＨＫ携帯Ｇ・東京
+http://192.168.0.10:40772/api/channels/GR/27/services/1408/stream/
+#EXTINF:-1,地上波 - ＮＨＫ総合１・前橋
+http://192.168.0.10:40772/api/channels/GR/18/services/25600/stream/
+#EXTINF:-1,地上波 - ＮＨＫ総合２・前橋
+http://192.168.0.10:40772/api/channels/GR/18/services/25601/stream/
+#EXTINF:-1,地上波 - ＮＨＫ携帯Ｇ・前橋
+http://192.168.0.10:40772/api/channels/GR/18/services/25984/stream/
+#EXTINF:-1,地上波 - ＮＨＫＥテレ１東京
+http://192.168.0.10:40772/api/channels/GR/26/services/1032/stream/
+#EXTINF:-1,地上波 - ＮＨＫＥテレ２東京
+http://192.168.0.10:40772/api/channels/GR/26/services/1033/stream/
+#EXTINF:-1,地上波 - ＮＨＫＥテレ３東京
+http://192.168.0.10:40772/api/channels/GR/26/services/1034/stream/
+#EXTINF:-1,地上波 - ＮＨＫ携帯２
+http://192.168.0.10:40772/api/channels/GR/26/services/1416/stream/
+#EXTINF:-1,地上波 - 群馬テレビ
+http://192.168.0.10:40772/api/channels/GR/19/services/25656/stream/
+#EXTINF:-1,地上波 - ＧＴＶプレミアム
+http://192.168.0.10:40772/api/channels/GR/19/services/25657/stream/
+#EXTINF:-1,地上波 - 群馬テレビ
+http://192.168.0.10:40772/api/channels/GR/19/services/25658/stream/
+#EXTINF:-1,地上波 - 群馬テレビ携帯
+http://192.168.0.10:40772/api/channels/GR/19/services/26040/stream/
+#EXTINF:-1,地上波 - テレ玉１
+http://192.168.0.10:40772/api/channels/GR/15/services/29752/stream/
+#EXTINF:-1,地上波 - テレ玉２
+http://192.168.0.10:40772/api/channels/GR/15/services/29753/stream/
+#EXTINF:-1,地上波 - テレ玉３
+http://192.168.0.10:40772/api/channels/GR/15/services/29754/stream/
+#EXTINF:-1,地上波 - テレ玉携帯
+http://192.168.0.10:40772/api/channels/GR/15/services/30136/stream/
+#EXTINF:-1,地上波 - 日テレ１
+http://192.168.0.10:40772/api/channels/GR/25/services/1040/stream/
+#EXTINF:-1,地上波 - 日テレ２
+http://192.168.0.10:40772/api/channels/GR/25/services/1041/stream/
+#EXTINF:-1,地上波 - 日本テレビ
+http://192.168.0.10:40772/api/channels/GR/25/services/1424/stream/
+#EXTINF:-1,地上波 - テレビ朝日
+http://192.168.0.10:40772/api/channels/GR/24/services/1064/stream/
+#EXTINF:-1,地上波 - テレビ朝日
+http://192.168.0.10:40772/api/channels/GR/24/services/1065/stream/
+#EXTINF:-1,地上波 - テレビ朝日
+http://192.168.0.10:40772/api/channels/GR/24/services/1066/stream/
+#EXTINF:-1,地上波 - テレビ朝日
+http://192.168.0.10:40772/api/channels/GR/24/services/1448/stream/
+#EXTINF:-1,地上波 - ＴＢＳ１
+http://192.168.0.10:40772/api/channels/GR/22/services/1048/stream/
+#EXTINF:-1,地上波 - ＴＢＳ２
+http://192.168.0.10:40772/api/channels/GR/22/services/1049/stream/
+#EXTINF:-1,地上波 - Ｇガイド
+http://192.168.0.10:40772/api/channels/GR/22/services/1183/stream/
+#EXTINF:-1,地上波 - ＴＢＳ
+http://192.168.0.10:40772/api/channels/GR/22/services/1432/stream/
+#EXTINF:-1,地上波 - テレビ東京１
+http://192.168.0.10:40772/api/channels/GR/23/services/1072/stream/
+#EXTINF:-1,地上波 - テレビ東京２
+http://192.168.0.10:40772/api/channels/GR/23/services/1073/stream/
+#EXTINF:-1,地上波 - テレビ東京３
+http://192.168.0.10:40772/api/channels/GR/23/services/1074/stream/
+#EXTINF:-1,地上波 - テレビ東京携帯
+http://192.168.0.10:40772/api/channels/GR/23/services/1456/stream/
+#EXTINF:-1,地上波 - フジテレビ
+http://192.168.0.10:40772/api/channels/GR/21/services/1056/stream/
+#EXTINF:-1,地上波 - フジテレビ
+http://192.168.0.10:40772/api/channels/GR/21/services/1057/stream/
+#EXTINF:-1,地上波 - フジテレビ
+http://192.168.0.10:40772/api/channels/GR/21/services/1058/stream/
+#EXTINF:-1,地上波 - フジテレビ
+http://192.168.0.10:40772/api/channels/GR/21/services/1440/stream/
+#EXTINF:-1,地上波 - Ｊ：ＣＯＭテレビ
+http://192.168.0.10:40772/api/channels/GR/13/services/23656/stream/
+#EXTINF:-1,地上波 - Ｊ：ＣＯＭテレビ
+http://192.168.0.10:40772/api/channels/GR/13/services/23657/stream/
+#EXTINF:-1,地上波 - Ｊ：ＣＯＭチャンネル
+http://192.168.0.10:40772/api/channels/GR/39/services/25720/stream/
+#EXTINF:-1,地上波 - Ｊ：ＣＯＭチャンネル
+http://192.168.0.10:40772/api/channels/GR/39/services/25721/stream/
+#EXTINF:-1,地上波 - Ｊ：ＣＯＭチャンネル
+http://192.168.0.10:40772/api/channels/GR/39/services/25722/stream/

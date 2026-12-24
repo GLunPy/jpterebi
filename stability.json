@@ -1,0 +1,1072 @@
+{
+ "7fb31bd957": {
+  "s60": {
+   "seconds_requested": 60,
+   "frames": 1500,
+   "out_s": 60.0,
+   "wall_s": 51.2,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 0,
+   "warn_sample": [],
+   "ratio": 1.0
+  },
+  "s300": {
+   "seconds_requested": 300,
+   "frames": 7500,
+   "out_s": 300.0,
+   "wall_s": 301.3,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 1,
+   "warn_sample": [
+    "[https @ 000001c0df4a9a00] Error reading HTTP response: End of file"
+   ],
+   "ratio": 1.0
+  }
+ },
+ "249f856e39": {
+  "s60": {
+   "seconds_requested": 60,
+   "frames": 1500,
+   "out_s": 60.0,
+   "wall_s": 55.5,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 0,
+   "warn_sample": [],
+   "ratio": 1.0
+  },
+  "s300": {
+   "seconds_requested": 300,
+   "frames": 7500,
+   "out_s": 300.0,
+   "wall_s": 296.2,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 1,
+   "warn_sample": [
+    "[https @ 000001e9709e7180] Error reading HTTP response: End of file"
+   ],
+   "ratio": 1.0
+  }
+ },
+ "d2515d7b9e": {
+  "s60": {
+   "seconds_requested": 60,
+   "frames": 1500,
+   "out_s": 60.0,
+   "wall_s": 58.7,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 0,
+   "warn_sample": [],
+   "ratio": 1.0
+  },
+  "s300": {
+   "seconds_requested": 300,
+   "frames": 7500,
+   "out_s": 300.0,
+   "wall_s": 300.4,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 2,
+   "warn_sample": [
+    "[https @ 0000021e6a7ec9c0] Error reading HTTP response: End of file",
+    "[https @ 0000021e6ccee8c0] Error reading HTTP response: End of file"
+   ],
+   "ratio": 1.0
+  }
+ },
+ "47fcfb80c0": {
+  "s60": {
+   "seconds_requested": 60,
+   "frames": 1500,
+   "out_s": 60.0,
+   "wall_s": 60.3,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 0,
+   "warn_sample": [],
+   "ratio": 1.0
+  }
+ },
+ "49b7219098": {
+  "s60": {
+   "seconds_requested": 60,
+   "frames": 1500,
+   "out_s": 60.0,
+   "wall_s": 61.8,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 0,
+   "warn_sample": [],
+   "ratio": 1.0
+  },
+  "s300": {
+   "seconds_requested": 300,
+   "frames": 7481,
+   "out_s": 300.0,
+   "wall_s": 297.9,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 2,
+   "warn_sample": [
+    "[https @ 000001e382407240] Error reading HTTP response: End of file",
+    "Last message repeated 1 times"
+   ],
+   "ratio": 1.0
+  }
+ },
+ "8cd03576ed": {
+  "s60": {
+   "seconds_requested": 60,
+   "frames": 3597,
+   "out_s": 60.01,
+   "wall_s": 64.2,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 21,
+   "warn_sample": [
+    "[mov,mp4,m4a,3gp,3g2,mj2 @ 000001fb4e356d40] Found duplicated MOOV Atom. Skipped it",
+    "[in#0/hls @ 000001fb4bfa8980] Could not find codec parameters for stream 2 (Video: mpeg2video ([2][0][0][0] / 0x0002), none(tv)): unspecified size",
+    "Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options"
+   ],
+   "ratio": 1.0
+  },
+  "s300": {
+   "seconds_requested": 300,
+   "frames": 17983,
+   "out_s": 300.02,
+   "wall_s": 304.7,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 27,
+   "warn_sample": [
+    "[mov,mp4,m4a,3gp,3g2,mj2 @ 000001f685e6a580] Found duplicated MOOV Atom. Skipped it",
+    "[in#0/hls @ 000001f685d85e00] Could not find codec parameters for stream 2 (Unknown: none ([13][0][0][0] / 0x000D)): unknown codec",
+    "Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options"
+   ],
+   "ratio": 1.0
+  }
+ },
+ "93347d5e2c": {
+  "s60": {
+   "seconds_requested": 60,
+   "frames": 1799,
+   "out_s": 60.03,
+   "wall_s": 64.7,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 21,
+   "warn_sample": [
+    "[in#0/hls @ 000002762fe963c0] Could not find codec parameters for stream 3 (Video: h264 (avc1 / 0x31637661), none(tv, smpte170m), 640x360, 524 kb/s): unspecified pixel format",
+    "Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options",
+    "[in#0/hls @ 000002762fe963c0] Could not find codec parameters for stream 4 (Video: h264 (avc1 / 0x31637661), none(tv, smpte170m), 960x540, 1117 kb/s): unspecified pixel format"
+   ],
+   "ratio": 1.0
+  }
+ },
+ "0a8a3bbe3d": {
+  "s60": {
+   "seconds_requested": 60,
+   "frames": 1799,
+   "out_s": 60.03,
+   "wall_s": 65.0,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 2,
+   "warn_sample": [
+    "mime type is not rfc8216 compliant",
+    "[aac @ 0000028ece86ee80] Packet corrupt (stream = 0, dts = NOPTS)."
+   ],
+   "ratio": 1.0
+  }
+ },
+ "55edb3b33f": {
+  "s60": {
+   "seconds_requested": 60,
+   "frames": 1797,
+   "out_s": 60.03,
+   "wall_s": 67.0,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 20,
+   "warn_sample": [
+    "[in#0/hls @ 0000023c6e54e480] Could not find codec parameters for stream 2 (Video: h264 (avc1 / 0x31637661), none(tv, smpte170m), 384x216, 277 kb/s): unspecified pixel format",
+    "Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options",
+    "[in#0/hls @ 0000023c6e54e480] Could not find codec parameters for stream 3 (Video: h264 (avc1 / 0x31637661), none(tv, smpte170m), 640x360, 491 kb/s): unspecified pixel format"
+   ],
+   "ratio": 1.0
+  }
+ },
+ "23a4d039ce": {
+  "s60": {
+   "seconds_requested": 60,
+   "frames": 598,
+   "out_s": 19.99,
+   "wall_s": 27.3,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 14,
+   "warn_sample": [
+    "[mpegts @ 0000019543c63d00] PES packet size mismatch",
+    "[mpegts @ 0000019543c63d00] Packet corrupt (stream = 1, dts = 106604669).",
+    "[in#0/hls @ 00000195410261c0] Packet corrupt (stream = 5, dts = 106604669)."
+   ],
+   "ratio": 0.333
+  }
+ },
+ "df911a2f5e": {
+  "s60": {
+   "seconds_requested": 60,
+   "frames": 597,
+   "out_s": 19.92,
+   "wall_s": 105.5,
+   "rc": 1,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 5414,
+   "warn_sample": [
+    "[mpegts @ 0000020ab0535b40] PES packet size mismatch",
+    "[mpegts @ 0000020ab0535b40] Packet corrupt (stream = 1, dts = 4933934).",
+    "[in#0/hls @ 0000020aae2ee040] Packet corrupt (stream = 4, dts = 4930931)."
+   ],
+   "ratio": 0.332
+  }
+ },
+ "e26252618e": {
+  "s60": {
+   "seconds_requested": 60,
+   "frames": 1799,
+   "out_s": 60.03,
+   "wall_s": 66.0,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 1,
+   "warn_sample": [
+    "mime type is not rfc8216 compliant"
+   ],
+   "ratio": 1.0
+  }
+ },
+ "925bb01aa0": {
+  "s60": {
+   "seconds_requested": 60,
+   "frames": 3597,
+   "out_s": 60.01,
+   "wall_s": 64.7,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 2,
+   "warn_sample": [
+    "[mov,mp4,m4a,3gp,3g2,mj2 @ 00000240e8976c00] Found duplicated MOOV Atom. Skipped it",
+    "Last message repeated 17 times"
+   ],
+   "ratio": 1.0
+  },
+  "s300": {
+   "seconds_requested": 300,
+   "frames": 17983,
+   "out_s": 300.02,
+   "wall_s": 302.3,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 2,
+   "warn_sample": [
+    "[mov,mp4,m4a,3gp,3g2,mj2 @ 000002dabcfe2440] Found duplicated MOOV Atom. Skipped it",
+    "Last message repeated 86 times"
+   ],
+   "ratio": 1.0
+  }
+ },
+ "f63c6b5164": {
+  "s60": {
+   "seconds_requested": 60,
+   "frames": 1799,
+   "out_s": 60.03,
+   "wall_s": 59.3,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 7,
+   "warn_sample": [
+    "[in#0/hls @ 00000258209c6540] Stream #20: not enough frames to estimate rate; consider increasing probesize",
+    "[in#0/hls @ 00000258209c6540] Could not find codec parameters for stream 20 (Video: h264 ([27][0][0][0] / 0x001B), none): unspecified size",
+    "Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options"
+   ],
+   "ratio": 1.0
+  }
+ },
+ "b6a531d81e": {
+  "s60": {
+   "seconds_requested": 60,
+   "frames": 1799,
+   "out_s": 60.03,
+   "wall_s": 62.5,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 12,
+   "warn_sample": [
+    "[mov,mp4,m4a,3gp,3g2,mj2 @ 000002189d3cb100] Packet corrupt (stream = 0, dts = 56723252586).",
+    "[NULL @ 000002189d5bb280] Invalid NAL unit size (6395 > 4955).",
+    "[NULL @ 000002189d5bb280] missing picture in access unit with size 4981"
+   ],
+   "ratio": 1.0
+  }
+ },
+ "942ae28d7f": {
+  "s60": {
+   "seconds_requested": 60,
+   "frames": 3597,
+   "out_s": 60.01,
+   "wall_s": 64.1,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 4,
+   "warn_sample": [
+    "[mov,mp4,m4a,3gp,3g2,mj2 @ 000002238bdb6000] Packet corrupt (stream = 0, dts = 12404672).",
+    "[in#0/hls @ 0000022389bb5e40] Packet corrupt (stream = 0, dts = 12404672).",
+    "[mov,mp4,m4a,3gp,3g2,mj2 @ 0000022389c846c0] Found duplicated MOOV Atom. Skipped it"
+   ],
+   "ratio": 1.0
+  }
+ },
+ "4a6b93031f": {
+  "s60": {
+   "seconds_requested": 60,
+   "frames": 1799,
+   "out_s": 60.03,
+   "wall_s": 63.5,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 19,
+   "warn_sample": [
+    "[in#0/hls @ 000002d629486400] Could not find codec parameters for stream 5 (Video: h264 (avc1 / 0x31637661), none, 640x360, 549 kb/s): unspecified pixel format",
+    "Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options",
+    "[in#0/hls @ 000002d629486400] Could not find codec parameters for stream 6 (Video: h264 (avc1 / 0x31637661), none, 320x180, 211 kb/s): unspecified pixel format"
+   ],
+   "ratio": 1.0
+  }
+ },
+ "ee442fea75": {
+  "s60": {
+   "seconds_requested": 60,
+   "frames": 1500,
+   "out_s": 60.0,
+   "wall_s": 62.5,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 7,
+   "warn_sample": [
+    "[in#0/hls @ 0000021c0b059280] Stream #8: not enough frames to estimate rate; consider increasing probesize",
+    "[in#0/hls @ 0000021c0b059280] Could not find codec parameters for stream 8 (Video: h264 ([27][0][0][0] / 0x001B), none): unspecified size",
+    "Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options"
+   ],
+   "ratio": 1.0
+  }
+ },
+ "485b6ccf7d": {
+  "s60": {
+   "seconds_requested": 60,
+   "frames": 1799,
+   "out_s": 60.03,
+   "wall_s": 69.7,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 24,
+   "warn_sample": [
+    "[in#0/hls @ 0000021dd45b8280] Could not find codec parameters for stream 3 (Video: h264 (avc1 / 0x31637661), none, 1280x720, 960 kb/s): unspecified pixel format",
+    "Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options",
+    "[in#0/hls @ 0000021dd45b8280] Could not find codec parameters for stream 4 (Video: h264 (avc1 / 0x31637661), none, 1280x720, 1911 kb/s): unspecified pixel format"
+   ],
+   "ratio": 1.0
+  }
+ },
+ "0bfa9258c5": {
+  "s60": {
+   "seconds_requested": 60,
+   "frames": 3597,
+   "out_s": 60.01,
+   "wall_s": 61.8,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 21,
+   "warn_sample": [
+    "[mov,mp4,m4a,3gp,3g2,mj2 @ 000001d43130d740] Found duplicated MOOV Atom. Skipped it",
+    "[in#0/hls @ 000001d42f2592c0] Could not find codec parameters for stream 2 (Video: mpeg2video ([2][0][0][0] / 0x0002), none(tv)): unspecified size",
+    "Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options"
+   ],
+   "ratio": 1.0
+  },
+  "s300": {
+   "seconds_requested": 300,
+   "frames": 17983,
+   "out_s": 300.02,
+   "wall_s": 304.5,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 33,
+   "warn_sample": [
+    "[mov,mp4,m4a,3gp,3g2,mj2 @ 000001da1ac54280] Found duplicated MOOV Atom. Skipped it",
+    "[in#0/hls @ 000001da1a7a8000] Could not find codec parameters for stream 2 (Video: mpeg2video ([2][0][0][0] / 0x0002), none(tv)): unspecified size",
+    "Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options"
+   ],
+   "ratio": 1.0
+  }
+ },
+ "f6ad99e696": {
+  "s60": {
+   "seconds_requested": 60,
+   "frames": 1800,
+   "out_s": 60.0,
+   "wall_s": 63.4,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 0,
+   "warn_sample": [],
+   "ratio": 1.0
+  }
+ },
+ "b0a6797a9b": {
+  "s60": {
+   "seconds_requested": 60,
+   "frames": 1800,
+   "out_s": 60.0,
+   "wall_s": 66.4,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 0,
+   "warn_sample": [],
+   "ratio": 1.0
+  }
+ },
+ "783749f575": {
+  "s60": {
+   "seconds_requested": 60,
+   "frames": 3595,
+   "out_s": 60.01,
+   "wall_s": 60.6,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 96,
+   "warn_sample": [
+    "[NULL @ 00000231e426f940] non-existing PPS 0 referenced",
+    "Last message repeated 3 times",
+    "[h264 @ 00000231e4d3fa40] non-existing PPS 0 referenced"
+   ],
+   "ratio": 1.0
+  },
+  "s300": {
+   "seconds_requested": 300,
+   "frames": 17981,
+   "out_s": 300.02,
+   "wall_s": 304.4,
+   "rc": 0,
+   "stalls": 1,
+   "max_gap_s": 4.2,
+   "warn_lines": 96,
+   "warn_sample": [
+    "[NULL @ 000002a155fe4ac0] non-existing PPS 0 referenced",
+    "Last message repeated 3 times",
+    "[h264 @ 000002a156ac1380] non-existing PPS 0 referenced"
+   ],
+   "ratio": 1.0
+  }
+ },
+ "01bb1b0039": {
+  "s60": {
+   "seconds_requested": 60,
+   "frames": 1500,
+   "out_s": 60.04,
+   "wall_s": 62.2,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 17,
+   "warn_sample": [
+    "[in#0/hls @ 0000022eaa206540] Could not find codec parameters for stream 0 (Video: h264 ([27][0][0][0] / 0x001B), none): unspecified size",
+    "Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options",
+    "[in#0/hls @ 0000022eaa206540] Could not find codec parameters for stream 1 (Audio: aac ([15][0][0][0] / 0x000F), 0 channels, fltp): unspecified sample rate"
+   ],
+   "ratio": 1.001
+  }
+ },
+ "aba007ed2d": {
+  "s60": {
+   "seconds_requested": 60,
+   "frames": 1500,
+   "out_s": 60.0,
+   "wall_s": 63.5,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 7,
+   "warn_sample": [
+    "[in#0/hls @ 000001cef37d62c0] Stream #8: not enough frames to estimate rate; consider increasing probesize",
+    "[in#0/hls @ 000001cef37d62c0] Could not find codec parameters for stream 8 (Video: h264 ([27][0][0][0] / 0x001B), none): unspecified size",
+    "Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options"
+   ],
+   "ratio": 1.0
+  }
+ },
+ "697b44a673": {
+  "s60": {
+   "seconds_requested": 60,
+   "frames": 1799,
+   "out_s": 60.03,
+   "wall_s": 68.3,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 16,
+   "warn_sample": [
+    "[in#0/hls @ 000001c7d0b96400] Could not find codec parameters for stream 4 (Video: h264 (avc1 / 0x31637661), none(tv, bt709), 1280x720, 1495 kb/s): unspecified pixel format",
+    "Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options",
+    "[in#0/hls @ 000001c7d0b96400] Could not find codec parameters for stream 5 (Video: h264 (avc1 / 0x31637661), none(tv, bt709), 640x360, 951 kb/s): unspecified pixel format"
+   ],
+   "ratio": 1.0
+  },
+  "s300": {
+   "seconds_requested": 300,
+   "frames": 8992,
+   "out_s": 300.03,
+   "wall_s": 304.6,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 18,
+   "warn_sample": [
+    "[mov,mp4,m4a,3gp,3g2,mj2 @ 000002af1eb6bb80] Packet corrupt (stream = 0, dts = 18947121193).",
+    "[NULL @ 000002af1eda5300] Invalid NAL unit size (962 > 622).",
+    "[NULL @ 000002af1eda5300] missing picture in access unit with size 626"
+   ],
+   "ratio": 1.0
+  }
+ },
+ "696f07034f": {
+  "s60": {
+   "seconds_requested": 60,
+   "frames": 1500,
+   "out_s": 60.0,
+   "wall_s": 63.9,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 2,
+   "warn_sample": [
+    "[in#0/hls @ 000002c385c363c0] keepalive request failed for 'https://cdn-uw2-prod.tsv2.amagi.tv/beacon?streamId=amg01076-lightningintern-lightningnowrock-rakutenjp&variant=1920x1080_4716800_25&n=4540077&rp=https%3A%2F%2Famg01076-lightningintern-lightningnowrock-rakutenjp-0yps7.amagi.tv%2Fplaylist1080_4540077.ts&sessionId=a00b36ad-0074-4c64-85da-60ea0a79450c' with error: 'Invalid argument' when opening url, retrying with new connection",
+    "[in#0/hls @ 000002c385c363c0] keepalive request failed for 'https://cdn-uw2-prod.tsv2.amagi.tv/beacon?streamId=amg01076-lightningintern-lightningnowrock-rakutenjp&variant=1920x1080_4716800_25&n=4540082&rp=https%3A%2F%2Famg01076-lightningintern-lightningnowrock-rakutenjp-0yps7.amagi.tv%2Fplaylist1080_4540082.ts&sessionId=a00b36ad-0074-4c64-85da-60ea0a79450c' with error: 'Invalid argument' when opening url, retrying with new connection"
+   ],
+   "ratio": 1.0
+  }
+ },
+ "41d9679e4b": {
+  "s60": {
+   "seconds_requested": 60,
+   "frames": 1500,
+   "out_s": 60.0,
+   "wall_s": 64.0,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 2,
+   "warn_sample": [
+    "[in#0/hls @ 0000020f01b97780] keepalive request failed for 'https://cdn-uw2-prod.tsv2.amagi.tv/beacon?streamId=amg01076-lightningintern-lightning-now90s00s-rakutenjp&variant=1920x1080_4716800_25&n=746120&rp=https%3A%2F%2Famg01076-lightningintern-lightning-now90s00s-rakutenjp-x22eq.amagi.tv%2Fplaylist1080_746120.ts&sessionId=955d0ae9-2cec-4c0d-b395-45f10c0b29c9' with error: 'Invalid argument' when opening url, retrying with new connection",
+    "[in#0/hls @ 0000020f01b97780] keepalive request failed for 'https://cdn-uw2-prod.tsv2.amagi.tv/beacon?streamId=amg01076-lightningintern-lightning-now90s00s-rakutenjp&variant=1920x1080_4716800_25&n=746125&rp=https%3A%2F%2Famg01076-lightningintern-lightning-now90s00s-rakutenjp-x22eq.amagi.tv%2Fplaylist1080_746125.ts&sessionId=955d0ae9-2cec-4c0d-b395-45f10c0b29c9' with error: 'Invalid argument' when opening url, retrying with new connection"
+   ],
+   "ratio": 1.0
+  }
+ },
+ "de01cf11ac": {
+  "s60": {
+   "seconds_requested": 60,
+   "frames": 3597,
+   "out_s": 60.01,
+   "wall_s": 63.9,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 21,
+   "warn_sample": [
+    "[mov,mp4,m4a,3gp,3g2,mj2 @ 000002b204393d00] Found duplicated MOOV Atom. Skipped it",
+    "[in#0/hls @ 000002b2022a6780] Could not find codec parameters for stream 2 (Video: mpeg2video ([2][0][0][0] / 0x0002), none(tv)): unspecified size",
+    "Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options"
+   ],
+   "ratio": 1.0
+  },
+  "s300": {
+   "seconds_requested": 300,
+   "frames": 17983,
+   "out_s": 300.0,
+   "wall_s": 302.0,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 25,
+   "warn_sample": [
+    "[mov,mp4,m4a,3gp,3g2,mj2 @ 000001cc4f4a8c00] Found duplicated MOOV Atom. Skipped it",
+    "[in#0/hls @ 000001cc4d2f6480] Could not find codec parameters for stream 2 (Video: mpeg2video ([2][0][0][0] / 0x0002), none(tv)): unspecified size",
+    "Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options"
+   ],
+   "ratio": 1.0
+  }
+ },
+ "ff1baa64e0": {
+  "s60": {
+   "seconds_requested": 60,
+   "frames": 1799,
+   "out_s": 60.03,
+   "wall_s": 61.5,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 12,
+   "warn_sample": [
+    "[mpegts @ 000001bd47848bc0] PES packet size mismatch",
+    "[mpegts @ 000001bd47848bc0] Packet corrupt (stream = 0, dts = 15732732).",
+    "[mpegts @ 000001bd47669f40] PES packet size mismatch"
+   ],
+   "ratio": 1.0
+  }
+ },
+ "8b24884b6f": {
+  "s60": {
+   "seconds_requested": 60,
+   "frames": 1509,
+   "out_s": 60.03,
+   "wall_s": 64.1,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 1,
+   "warn_sample": [
+    "mime type is not rfc8216 compliant"
+   ],
+   "ratio": 1.0
+  }
+ },
+ "680b2fd634": {
+  "s60": {
+   "seconds_requested": 60,
+   "frames": 1575,
+   "out_s": 60.03,
+   "wall_s": 57.1,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 28,
+   "warn_sample": [
+    "[mov,mp4,m4a,3gp,3g2,mj2 @ 00000202aa382000] Packet corrupt (stream = 0, dts = 977459392461).",
+    "[NULL @ 00000202a9c50ec0] Invalid NAL unit size (3777 > 3127).",
+    "[NULL @ 00000202a9c50ec0] missing picture in access unit with size 3145"
+   ],
+   "ratio": 1.0
+  }
+ },
+ "b6131c19fa": {
+  "s60": {
+   "seconds_requested": 60,
+   "frames": 1799,
+   "out_s": 60.03,
+   "wall_s": 63.9,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 1,
+   "warn_sample": [
+    "mime type is not rfc8216 compliant"
+   ],
+   "ratio": 1.0
+  }
+ },
+ "f05eeceb42": {
+  "s60": {
+   "seconds_requested": 60,
+   "frames": 1799,
+   "out_s": 60.03,
+   "wall_s": 62.8,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 12,
+   "warn_sample": [
+    "[mpegts @ 000001e848f97ac0] PES packet size mismatch",
+    "[mpegts @ 000001e848f97ac0] Packet corrupt (stream = 0, dts = 36795796).",
+    "[in#0/hls @ 000001e846286240] Packet corrupt (stream = 8, dts = 36792793)."
+   ],
+   "ratio": 1.0
+  }
+ },
+ "7b806f7032": {
+  "s60": {
+   "seconds_requested": 60,
+   "frames": 1799,
+   "out_s": 60.03,
+   "wall_s": 62.1,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 9,
+   "warn_sample": [
+    "[mpegts @ 000002bb25402080] PES packet size mismatch",
+    "[mpegts @ 000002bb25402080] Packet corrupt (stream = 0, dts = 36615615).",
+    "[mpegts @ 000002bb26c2db80] PES packet size mismatch"
+   ],
+   "ratio": 1.0
+  }
+ },
+ "4c7f405deb": {
+  "s60": {
+   "seconds_requested": 60,
+   "frames": 1799,
+   "out_s": 60.03,
+   "wall_s": 61.2,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 12,
+   "warn_sample": [
+    "[mpegts @ 0000025b2938a340] PES packet size mismatch",
+    "[mpegts @ 0000025b2938a340] Packet corrupt (stream = 0, dts = 26720721).",
+    "[mpegts @ 0000025b27733cc0] PES packet size mismatch"
+   ],
+   "ratio": 1.0
+  }
+ },
+ "93e343836d": {
+  "s60": {
+   "seconds_requested": 60,
+   "frames": 1799,
+   "out_s": 60.03,
+   "wall_s": 62.9,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 12,
+   "warn_sample": [
+    "[mpegts @ 000001d72d4e1840] PES packet size mismatch",
+    "[mpegts @ 000001d72d4e1840] Packet corrupt (stream = 0, dts = 35714715).",
+    "[mpegts @ 000001d72d601c00] PES packet size mismatch"
+   ],
+   "ratio": 1.0
+  }
+ },
+ "ce097044f9": {
+  "s60": {
+   "seconds_requested": 60,
+   "frames": 1799,
+   "out_s": 60.03,
+   "wall_s": 61.6,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 9,
+   "warn_sample": [
+    "[mpegts @ 000001253824c3c0] PES packet size mismatch",
+    "[mpegts @ 000001253824c3c0] Packet corrupt (stream = 0, dts = 317237237).",
+    "[mpegts @ 0000012539288340] PES packet size mismatch"
+   ],
+   "ratio": 1.0
+  }
+ },
+ "45dd0c6bd9": {
+  "s60": {
+   "seconds_requested": 60,
+   "frames": 1799,
+   "out_s": 60.03,
+   "wall_s": 60.7,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 9,
+   "warn_sample": [
+    "[mpegts @ 000001c9bf807dc0] PES packet size mismatch",
+    "[mpegts @ 000001c9bf807dc0] Packet corrupt (stream = 1, dts = 249734791).",
+    "[in#0/hls @ 000001c9bd396340] Packet corrupt (stream = 5, dts = 249734791)."
+   ],
+   "ratio": 1.0
+  }
+ },
+ "134c4ca8ba": {
+  "s60": {
+   "seconds_requested": 60,
+   "frames": 1800,
+   "out_s": 60.0,
+   "wall_s": 59.5,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 0,
+   "warn_sample": [],
+   "ratio": 1.0
+  },
+  "s300": {
+   "seconds_requested": 300,
+   "frames": 9000,
+   "out_s": 300.0,
+   "wall_s": 299.0,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 0,
+   "warn_sample": [],
+   "ratio": 1.0
+  }
+ },
+ "03d8e1c589": {
+  "s60": {
+   "seconds_requested": 60,
+   "frames": 1799,
+   "out_s": 60.03,
+   "wall_s": 60.7,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 1,
+   "warn_sample": [
+    "mime type is not rfc8216 compliant"
+   ],
+   "ratio": 1.0
+  },
+  "s300": {
+   "seconds_requested": 300,
+   "frames": 8992,
+   "out_s": 300.03,
+   "wall_s": 306.4,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 1,
+   "warn_sample": [
+    "mime type is not rfc8216 compliant"
+   ],
+   "ratio": 1.0
+  }
+ },
+ "184c3e87cc": {
+  "s60": {
+   "seconds_requested": 60,
+   "frames": 1799,
+   "out_s": 60.03,
+   "wall_s": 61.5,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 1,
+   "warn_sample": [
+    "mime type is not rfc8216 compliant"
+   ],
+   "ratio": 1.0
+  },
+  "s300": {
+   "seconds_requested": 300,
+   "frames": 8992,
+   "out_s": 300.03,
+   "wall_s": 298.2,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 1,
+   "warn_sample": [
+    "mime type is not rfc8216 compliant"
+   ],
+   "ratio": 1.0
+  }
+ },
+ "778512a092": {
+  "s60": {
+   "seconds_requested": 60,
+   "frames": 1799,
+   "out_s": 60.03,
+   "wall_s": 62.7,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 1,
+   "warn_sample": [
+    "mime type is not rfc8216 compliant"
+   ],
+   "ratio": 1.0
+  },
+  "s300": {
+   "seconds_requested": 300,
+   "frames": 8992,
+   "out_s": 300.03,
+   "wall_s": 299.6,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 1,
+   "warn_sample": [
+    "mime type is not rfc8216 compliant"
+   ],
+   "ratio": 1.0
+  }
+ },
+ "e04c24c2ef": {
+  "s60": {
+   "seconds_requested": 60,
+   "frames": 1799,
+   "out_s": 60.03,
+   "wall_s": 63.5,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 2,
+   "warn_sample": [
+    "mime type is not rfc8216 compliant",
+    "[in#0/hls @ 00000298fe716280] Media sequence changed unexpectedly: 20669056 -> 20669054"
+   ],
+   "ratio": 1.0
+  },
+  "s300": {
+   "seconds_requested": 300,
+   "frames": 8992,
+   "out_s": 300.03,
+   "wall_s": 296.5,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 1,
+   "warn_sample": [
+    "mime type is not rfc8216 compliant"
+   ],
+   "ratio": 1.0
+  }
+ },
+ "fc6b56dd46": {
+  "s60": {
+   "seconds_requested": 60,
+   "frames": 1799,
+   "out_s": 60.03,
+   "wall_s": 63.5,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 1,
+   "warn_sample": [
+    "mime type is not rfc8216 compliant"
+   ],
+   "ratio": 1.0
+  },
+  "s300": {
+   "seconds_requested": 300,
+   "frames": 8992,
+   "out_s": 300.03,
+   "wall_s": 300.7,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 1,
+   "warn_sample": [
+    "mime type is not rfc8216 compliant"
+   ],
+   "ratio": 1.0
+  }
+ },
+ "3b662f15d3": {
+  "s60": {
+   "seconds_requested": 60,
+   "frames": 1799,
+   "out_s": 60.03,
+   "wall_s": 63.8,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 1,
+   "warn_sample": [
+    "mime type is not rfc8216 compliant"
+   ],
+   "ratio": 1.0
+  },
+  "s300": {
+   "seconds_requested": 300,
+   "frames": 8992,
+   "out_s": 300.03,
+   "wall_s": 300.1,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 1,
+   "warn_sample": [
+    "mime type is not rfc8216 compliant"
+   ],
+   "ratio": 1.0
+  }
+ },
+ "172ccfe38c": {
+  "s60": {
+   "seconds_requested": 60,
+   "frames": 1799,
+   "out_s": 60.03,
+   "wall_s": 64.2,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 1,
+   "warn_sample": [
+    "mime type is not rfc8216 compliant"
+   ],
+   "ratio": 1.0
+  },
+  "s300": {
+   "seconds_requested": 300,
+   "frames": 8992,
+   "out_s": 300.03,
+   "wall_s": 301.6,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 1,
+   "warn_sample": [
+    "mime type is not rfc8216 compliant"
+   ],
+   "ratio": 1.0
+  }
+ },
+ "50a8d964dc": {
+  "s300": {
+   "seconds_requested": 300,
+   "frames": 0,
+   "out_s": 0.0,
+   "wall_s": 3.7,
+   "rc": 0,
+   "stalls": 0,
+   "max_gap_s": 0.0,
+   "warn_lines": 1,
+   "warn_sample": [
+    "[out#0/null @ 000001768b3fda40] Output file is empty, nothing was encoded(check -ss / -t / -frames parameters if used)"
+   ],
+   "ratio": 0.0
+  }
+ }
+}

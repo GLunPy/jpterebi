@@ -1,0 +1,145 @@
+{
+ "249f856e39": {
+  "id": "249f856e39",
+  "name": "フジテレビ Ⓖ",
+  "vlc_seconds": 15,
+  "out_bytes": 0,
+  "frames": 0,
+  "duration_s": 0.0,
+  "ok": false,
+  "wall_s": 50.0,
+  "err": "timeout"
+ },
+ "49b7219098": {
+  "id": "49b7219098",
+  "name": "NHK総合 (東京) Ⓖ",
+  "vlc_seconds": 15,
+  "out_bytes": 0,
+  "frames": 0,
+  "duration_s": 0.0,
+  "ok": false,
+  "wall_s": 50.0,
+  "err": "timeout"
+ },
+ "8cd03576ed": {
+  "id": "8cd03576ed",
+  "name": "NHK General TV JOJG-DTV (1080i)",
+  "vlc_seconds": 15,
+  "out_bytes": 2672232,
+  "frames": 168,
+  "duration_s": 2.89,
+  "ok": false,
+  "wall_s": 51.1,
+  "err": "timeout"
+ },
+ "50a8d964dc": {
+  "id": "50a8d964dc",
+  "name": "TBSテレビ Ⓖ",
+  "vlc_seconds": 15,
+  "out_bytes": 0,
+  "frames": 0,
+  "duration_s": 0.0,
+  "ok": false,
+  "wall_s": 50.0,
+  "err": "timeout"
+ },
+ "d2515d7b9e": {
+  "id": "d2515d7b9e",
+  "name": "テレビ朝日 Ⓖ",
+  "vlc_seconds": 15,
+  "out_bytes": 0,
+  "frames": 0,
+  "duration_s": 0.0,
+  "ok": false,
+  "wall_s": 50.0,
+  "err": "timeout"
+ },
+ "7fb31bd957": {
+  "id": "7fb31bd957",
+  "name": "テレビ東京 Ⓖ",
+  "vlc_seconds": 15,
+  "out_bytes": 0,
+  "frames": 0,
+  "duration_s": 0.0,
+  "ok": false,
+  "wall_s": 50.0,
+  "err": "timeout"
+ },
+ "172ccfe38c": {
+  "id": "172ccfe38c",
+  "name": "日テレ",
+  "vlc_seconds": 15,
+  "out_bytes": 2377824,
+  "frames": 228,
+  "duration_s": 7.64,
+  "ok": true,
+  "wall_s": 3.8,
+  "err": ""
+ },
+ "e04c24c2ef": {
+  "id": "e04c24c2ef",
+  "name": "フジテレビ",
+  "vlc_seconds": 15,
+  "out_bytes": 2738784,
+  "frames": 288,
+  "duration_s": 9.64,
+  "ok": true,
+  "wall_s": 7.7,
+  "err": ""
+ },
+ "925bb01aa0": {
+  "id": "925bb01aa0",
+  "name": "JOJG-DTV (1080p)",
+  "vlc_seconds": 15,
+  "out_bytes": 11413104,
+  "frames": 708,
+  "duration_s": 11.88,
+  "ok": true,
+  "wall_s": 8.5,
+  "err": ""
+ },
+ "778512a092": {
+  "id": "778512a092",
+  "name": "TBS",
+  "vlc_seconds": 15,
+  "out_bytes": 2310708,
+  "frames": 228,
+  "duration_s": 7.64,
+  "ok": true,
+  "wall_s": 5.0,
+  "err": ""
+ },
+ "134c4ca8ba": {
+  "id": "134c4ca8ba",
+  "name": "TV Tokyo (テレ東)",
+  "vlc_seconds": 15,
+  "out_bytes": 1255840,
+  "frames": 204,
+  "duration_s": 7.0,
+  "ok": false,
+  "wall_s": 3.5,
+  "err": ""
+ },
+ "03d8e1c589": {
+  "id": "03d8e1c589",
+  "name": "テレビ朝日",
+  "vlc_seconds": 15,
+  "out_bytes": 2289840,
+  "frames": 228,
+  "duration_s": 7.64,
+  "ok": true,
+  "wall_s": 5.0,
+  "err": ""
+ },
+ "184c3e87cc": {
+  "id": "184c3e87cc",
+  "name": "テレ東",
+  "vlc_seconds": 15,
+  "out_bytes": 2168016,
+  "frames": 228,
+  "duration_s": 7.64,
+  "ok": true,
+  "wall_s": 4.0,
+  "err": ""
+ }
+}
