@@ -30,6 +30,7 @@ NHK WORLD-JAPAN, Weathernews LiVE, QVC, Shop Channel y canales FAST.
 | `Japan-Best.m3u` | 1 mejor stream verificado por canal (34 canales). |
 | `Japan-Backup.m3u` | fuentes alternativas verificadas (10 streams). |
 | `Japan-All.m3u` | todos los streams que funcionan (46), incluye los inestables marcados con `[WORKING BUT UNSTABLE]`. |
+| `Japan-Smarters.m3u` | espejo de `Japan-Best.m3u` para IPTV Smarters Pro (ver nota abajo). |
 | `Stream-Report.html` | informe completo (resolución, codecs, pruebas, estabilidad, timestamp de verificación, etc.). |
 | `Update-Playlist.py` | script que refresca todo. |
 | `Update-Playlist.bat` | doble clic para actualizar (necesita Python 3). |
@@ -53,6 +54,16 @@ NHK WORLD-JAPAN, Weathernews LiVE, QVC, Shop Channel y canales FAST.
   fuente figuraba como "TV Tokyo", pero la imagen verificada es TBS.
 - El link ntv5.mov3.co ("日本テレビ") NO se usa: es un placeholder
   congelado y silencioso (por eso NTV solo tiene la fuente TVer).
+- IPTV Smarters Pro (Android / Fire Stick): cargá `Japan-Smarters.m3u`, no
+  `Japan-Best.m3u`. Es el mismo listado (34 canales, mismas URLs) pero con
+  el formato que Smarters acepta: BOM UTF-8, sin línea de comentario
+  después de `#EXTM3U`, nombres y grupos solo en ASCII, sin entidades HTML
+  (`&amp;`), sin atributos vacíos, y la URL de GSTV con paréntesis
+  codificados (`%28format%3Dm3u8-cmaf%29`) porque Smarters la corta en el
+  primer `(`. Se regenera junto con los demás al correr el actualizador.
+  En Smarters los canales de `Japan-Backup.m3u` que dependen de Referer
+  (mov3.co) no van a arrancar: para eso están los `#EXTVLCOPT`, que
+  Smarters ignora. `Japan-Best.m3u` no usa ninguno de esos streams.
 
 ## 2. Cómo actualizar
 
@@ -126,6 +137,7 @@ Tiempo típico: 2-4 minutos si no hay que re-testear todo.
 | `Japan-Best.m3u` | listas listas para VLC |
 | `Japan-Backup.m3u` | |
 | `Japan-All.m3u` | |
+| `Japan-Smarters.m3u` | mismo contenido que `Japan-Best.m3u` en formato IPTV Smarters Pro |
 | `Stream-Report.html` | informe con todas las pruebas |
 | `Update-Playlist.py` | actualizador (código abierto, sin dependencias raras) |
 | `Update-Playlist.bat` | lanzador Windows |

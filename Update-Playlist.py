@@ -6,7 +6,7 @@ Japanese-IPTV : Update-Playlist.py
 Refreshes public Japanese IPTV playlists, re-tests every reachable stream
 (HTTP -> HLS manifest -> segments -> ffprobe -> real decode -> audio/motion),
 removes dead entries and regenerates Japan-Best.m3u / Japan-Backup.m3u /
-Japan-All.m3u / Stream-Report.html.
+Japan-All.m3u / Japan-Smarters.m3u / Stream-Report.html.
 
 Usage (run from anywhere):
     python Update-Playlist.py              # incremental refresh + rebuild
@@ -662,6 +662,42 @@ def extinf(key, label, v, group_override=None):
     lines.append(v["url"])
     return "\n".join(lines)
 
+# IPTV Smarters Pro (Android/Fire Stick) is stricter than VLC: it mis-parses the
+# comment line after #EXTM3U, shows HTML entities literally, truncates a URL at
+# an unencoded "(" and needs a UTF-8 BOM to pick the right charset. This mirror
+# of Japan-Best.m3u keeps everything ASCII, drops empty attributes and encodes
+# the one manifest path that carries a parenthesised parameter.
+GROUP_ASCII = {
+    "地上波・キー局": "Terrestre - Tokio",
+    "地上波・地方": "Terrestre - Regional",
+    "地上波・地方 (山形)": "Terrestre - Yamagata",
+    "ニュース": "Noticias",
+    "ニュース・天気": "Noticias y Clima",
+    "NHKワールド": "NHK World",
+    "ショッピング": "Compras",
+    "FAST・その他": "FAST",
+    "その他": "Otros",
+}
+
+def ascii_safe(s):
+    return "".join(ch for ch in html.unescape(s) if 32 <= ord(ch) < 127).strip()
+
+def smarters_url(url):
+    return re.sub(r"\([^)]*\)", lambda m: urllib.parse.quote(m.group(0), safe=""), url)
+
+def smarters_extinf(key, label, v):
+    disp, jp, group, tvgid, logo = CH.get(key, (label, label, "その他", "", ""))
+    name = ascii_safe(disp) or key
+    lg = logo or v.get("logo") or ""
+    parts = ["#EXTINF:-1"]
+    if tvgid:
+        parts.append(f'tvg-id="{tvgid}"')
+    parts.append(f'tvg-name="{name}"')
+    if lg:
+        parts.append(f'tvg-logo="{lg}"')
+    parts.append(f'group-title="{GROUP_ASCII.get(group, "Otros")}"')
+    return " ".join(parts) + f",{name}"
+
 def build_outputs(cands, tests, content, st, quick):
     by_id = {c["id"]: c for c in cands}
     rows = []
@@ -727,10 +763,22 @@ def build_outputs(cands, tests, content, st, quick):
                 n_all += 1
     open(os.path.join(BASE, "Japan-All.m3u"), "w", encoding="utf-8").write("\n".join(all_lines) + "\n")
 
+    # ---- Japan-Smarters.m3u : IPTV Smarters Pro mirror of Japan-Best.m3u
+    sm_lines = ["#EXTM3U"]
+    n_sm = 0
+    for g in order:
+        for k in [k for k in CH if CH[k][2] == g and verified.get(k)]:
+            v3 = verified[k][0]
+            sm_lines.append(smarters_extinf(k, v3["title"], v3))
+            sm_lines.append(smarters_url(v3["url"]))
+            n_sm += 1
+    # utf-8-sig writes the BOM Smarters needs; CRLF is the M3U line-ending convention
+    open(os.path.join(BASE, "Japan-Smarters.m3u"), "w", encoding="utf-8-sig", newline="\r\n").write("\n".join(sm_lines) + "\n")
+
     # expose verified map to the report builder
     global VERIFIED_MAP
     VERIFIED_MAP = verified
-    return rows, per_key, n_back, n_all
+    return rows, per_key, n_back, n_all, n_sm
 
 # ----------------------------------------------------------------------------
 # build HTML report
@@ -944,13 +992,14 @@ def main():
     content = load_json("content.json")
     st = load_json("stability.json")
     print("[6/6] building playlists + report ...")
-    rows, per_key, n_back, n_all = build_outputs(cands, tests, content, st, quick)
+    rows, per_key, n_back, n_all, n_sm = build_outputs(cands, tests, content, st, quick)
     build_report(cands, tests, content, st, quick, rows, per_key)
     def _count(fn):
         return sum(1 for l in open(os.path.join(BASE, fn), encoding="utf-8") if l.startswith("#EXTINF"))
     print(f"      Japan-Best.m3u   : {_count('Japan-Best.m3u')} channels")
     print(f"      Japan-Backup.m3u : {_count('Japan-Backup.m3u')} streams")
     print(f"      Japan-All.m3u    : {_count('Japan-All.m3u')} streams")
+    print(f"      Japan-Smarters.m3u: {_count('Japan-Smarters.m3u')} channels")
     print(f"      Stream-Report.html regenerated")
     print(f"done in {time.time()-t0:.0f}s")
 
