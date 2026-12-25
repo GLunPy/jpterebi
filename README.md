@@ -113,8 +113,15 @@ https://cdn.jsdelivr.net/gh/GLunPy/jpterebi@main/Japan-Smarters.m3u
 
 En Smarters: **Add Playlist → M3U PLAYLIST → PLAYLIST NAME (cualquiera) →
 M3U URL → pegá esa URL → ADD PLAYLIST**. Probado en un Redmi Note 13 Pro 5G
-(Android 16, Smarters 5.0): agrega los 34 canales y reproduce TBS NEWS DIG
+(Android 16, Smarters 5.0): agrega los 44 canales y reproduce TBS NEWS DIG
 en vivo.
+
+La app guarda una copia local al agregar. Para pasar a una versión nueva de
+la lista hay que **borrar la playlist (long press → Delete → YES) y volver a
+agregarla**; `Edit → SAVE CHANGES` no re-descarga, y agregar una segunda
+entrada sin borrar la anterior deja la vieja (34 canales) como la que abre
+la app. Para fijar una versión exacta del commit actual:
+`https://cdn.jsdelivr.net/gh/GLunPy/jpterebi@a134fea/Japan-Smarters.m3u`.
 
 Tras subir cambios al repo, forzá la recarga de la copia de jsDelivr con
 `https://purge.jsdelivr.net/gh/GLunPy/jpterebi@main/Japan-Smarters.m3u`.
