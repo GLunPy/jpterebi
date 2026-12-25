@@ -2,15 +2,31 @@
 #EXTINF:-1 tvg-id="JOAKDTV.jp" tvg-name="NHK G (Tokyo)" tvg-logo="https://i.imgur.com/fAZ2BEZ.png" group-title="Terrestre - Tokio",NHK G (Tokyo)
 https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="JOAXDTV.jp" tvg-name="NTV (Nippon TV)" tvg-logo="https://i.imgur.com/ecbM7QS.png" group-title="Terrestre - Tokio",NTV (Nippon TV)
-https://live-tver-simul-ntv.streaks.jp/938232e586b34196b704a5839663984b/cb593b5eafbb4645907e979d757e1dd5/manifest_1.m3u8
+https://ntv5.mov3.co/hls/ntv.m3u8
 #EXTINF:-1 tvg-id="JOEXDTV.jp" tvg-name="TV Asahi" tvg-logo="https://i.imgur.com/5XnMfcR.png" group-title="Terrestre - Tokio",TV Asahi
-https://live-tver-simul-ex.streaks.jp/498c4512f66846f1b0a5a3320ee035c3/ce98cb0b48994b50a76dba08ea894e24/manifest_1.m3u8
+https://coffee.linxei.biz.id/stream/jp/b7a7ab7e6e98638a/stream-output.m3u8?mode=hls
 #EXTINF:-1 tvg-id="JORXDTV.jp" tvg-name="TBS TV" tvg-logo="https://i.imgur.com/jIZ9TlO.png" group-title="Terrestre - Tokio",TBS TV
 https://live-tver-simul-tbs.streaks.jp/8e4c80725b9842cdb0f6f91260945222/b72f7e116957436b824f95d5138ea7a3/manifest_1.m3u8
 #EXTINF:-1 tvg-id="JOCXDTV.jp" tvg-name="Fuji TV" tvg-logo="https://i.imgur.com/epJYc7P.png" group-title="Terrestre - Tokio",Fuji TV
-https://live-tver-simul-cx.streaks.jp/a78ebf1910144ba287907ec691bdc863/4817bf371f214463a3609e17a365f098/manifest_1.m3u8
+https://coffee.linxei.biz.id/stream/jp/53d6995b86d9f774/stream-output.m3u8?mode=hls
 #EXTINF:-1 tvg-id="JOTXDTV.jp" tvg-name="TV Tokyo" tvg-logo="https://i.imgur.com/U8jBxEi.png" group-title="Terrestre - Tokio",TV Tokyo
 https://live-tver-simul-tx.streaks.jp/035622a82bcb46bc8e41ca5351f95a00/3887c96991ce4ae1bec43ea19f24c4d5/manifest_1.m3u8
+#EXTINF:-1 tvg-id="JOABDTV.jp" tvg-name="NHK E (Educational)" group-title="Terrestre - Tokio",NHK E (Educational)
+https://coffee.linxei.biz.id/stream/jp/48061ba5d3a4747a/stream-output.m3u8?mode=hls
+#EXTINF:-1 tvg-id="JOMXDTV2.jp" tvg-name="TOKYO MX2" group-title="Terrestre - Regional",TOKYO MX2
+https://coffee.linxei.biz.id/stream/jp/7df7b52cf6ec9fc1/stream-output.m3u8?mode=hls
+#EXTINF:-1 tvg-id="JODXDTV.jp" tvg-name="Kansai TV (Kantele)" group-title="Terrestre - Regional",Kansai TV (Kantele)
+https://coffee.linxei.biz.id/stream/jp/8cb52074f1e647f3/stream-output.m3u8?mode=hls
+#EXTINF:-1 tvg-id="JOIXDTV.jp" tvg-name="Yomiuri TV (ytv)" group-title="Terrestre - Regional",Yomiuri TV (ytv)
+https://coffee.linxei.biz.id/stream/jp/c61f4266deb75157/stream-output.m3u8?mode=hls
+#EXTINF:-1 tvg-id="JOOXDTV.jp" tvg-name="MBS TV" group-title="Terrestre - Regional",MBS TV
+https://coffee.linxei.biz.id/stream/jp/1724a118a1d341e2/stream-output.m3u8?mode=hls
+#EXTINF:-1 tvg-id="JOAYDTV.jp" tvg-name="ABC TV (Asahi Hoso)" group-title="Terrestre - Regional",ABC TV (Asahi Hoso)
+https://coffee.linxei.biz.id/stream/jp/d6464424787893ae/stream-output.m3u8?mode=hls
+#EXTINF:-1 tvg-id="JOBHDTV.jp" tvg-name="TV Osaka" group-title="Terrestre - Regional",TV Osaka
+https://coffee.linxei.biz.id/stream/jp/11aa64a757e1b633/stream-output.m3u8?mode=hls
+#EXTINF:-1 tvg-id="KBS.jp" tvg-name="KBS Kyoto" group-title="Terrestre - Regional",KBS Kyoto
+https://coffee.linxei.biz.id/stream/jp/8898a96dd69bd284/stream-output.m3u8?mode=hls
 #EXTINF:-1 tvg-id="JOCYDTV.jp" tvg-name="Sakuranbo TV (Yamagata)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a8/SAY_logo_1997.svg" group-title="Terrestre - Yamagata",Sakuranbo TV (Yamagata)
 https://tv-stream-test.daydreamer-json.cc/stream/bd2dd29080c36c9b01338d329156febe/master.m3u8
 #EXTINF:-1 tvg-id="JOEIDTV.jp" tvg-name="TV-U Yamagata (TUY)" tvg-logo="https://i.imgur.com/9yZe76d.png" group-title="Terrestre - Yamagata",TV-U Yamagata (TUY)
@@ -67,3 +83,7 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightningnow8
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightning-now90s00s-rakutenjp/playlist.m3u8
 #EXTINF:-1 tvg-name="that's Rock" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/230_thats_rock.png" group-title="FAST",that's Rock
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightningnowrock-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-name="Fashion Plus (FAST)" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/snyon/channel_logo" group-title="FAST",Fashion Plus (FAST)
+https://livetv.fastv.jp/channel_assembly/69609952725E0FA3B987/master.m3u8
+#EXTINF:-1 tvg-name="Golf Life (FAST)" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/bgolf/channel_logo" group-title="FAST",Golf Life (FAST)
+https://livetv.fastv.jp/channel_assembly/69607D5C725E103DDF9D/master.m3u8

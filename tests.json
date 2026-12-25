@@ -1704,23 +1704,24 @@
   "url": "https://fujitv4.mov3.co/hls/fujitv.m3u8",
   "name": "フジテレビ Ⓖ",
   "canon": "FUJI",
-  "ts": "2026-12-24 09:49:47",
+  "ts": "2026-12-24 21:04:05",
   "referer": "https://mov3.co/",
+  "sources": [
+   "freetv_japan.m3u8",
+   "iptvorg_jp.m3u",
+   "iptvorg_streams_jp.m3u"
+  ],
   "http": "200",
   "ctype": "application/vnd.apple.mpegurl",
   "final": "https://fujitv4.mov3.co/hls/fujitv.m3u8",
   "kind": "hls",
   "hls": {
    "segments": 6,
-   "seq": 5787,
+   "seq": 12926,
    "endlist": false,
-   "target": 5.0,
-   "encrypted": false,
-   "seq_after_5s": 5788,
-   "segments_after_5s": 6
+   "encrypted": false
   },
   "seg_http": "206",
-  "seg_bytes": 4002,
   "live_advance": true,
   "probe": {
    "ok": true,
@@ -1730,19 +1731,18 @@
    "fps": 25.0,
    "acodec": "aac",
    "channels": 2,
-   "bitrate": 0,
-   "profile": "Baseline",
-   "pix_fmt": "yuv420p"
+   "bitrate": 0
   },
   "decode": {
-   "frames": 250,
-   "out_s": 10.0,
-   "wall_s": 4.1,
+   "frames": 200,
+   "out_s": 8.0,
+   "wall_s": 8.7,
    "rc": 0,
    "warn_lines": 0,
    "warn_sample": []
   },
-  "status": "WORKING"
+  "status": "PLACEHOLDER",
+  "note": "frozen picture + silent audio"
  },
  "4e50a080e8": {
   "id": "4e50a080e8",
@@ -2068,23 +2068,22 @@
   "url": "https://nhk4.mov3.co/hls/nhk.m3u8",
   "name": "NHK総合 (東京) Ⓖ",
   "canon": "NHK_G",
-  "ts": "2026-12-24 09:49:50",
+  "ts": "2026-12-24 21:03:48",
   "referer": "https://mov3.co/",
+  "sources": [
+   "freetv_japan.m3u8"
+  ],
   "http": "200",
   "ctype": "application/vnd.apple.mpegurl",
   "final": "https://nhk4.mov3.co/hls/nhk.m3u8",
   "kind": "hls",
   "hls": {
    "segments": 6,
-   "seq": 49940,
+   "seq": 57050,
    "endlist": false,
-   "target": 8.0,
-   "encrypted": false,
-   "seq_after_5s": 49941,
-   "segments_after_5s": 6
+   "encrypted": false
   },
   "seg_http": "206",
-  "seg_bytes": 4002,
   "live_advance": true,
   "probe": {
    "ok": true,
@@ -2094,54 +2093,42 @@
    "fps": 25.0,
    "acodec": "aac",
    "channels": 2,
-   "bitrate": 0,
-   "profile": "Main",
-   "pix_fmt": "yuv420p"
+   "bitrate": 0
   },
   "decode": {
-   "frames": 250,
-   "out_s": 10.0,
-   "wall_s": 4.4,
+   "frames": 200,
+   "out_s": 8.0,
+   "wall_s": 8.3,
    "rc": 0,
    "warn_lines": 0,
    "warn_sample": []
   },
-  "status": "WORKING"
+  "status": "PLACEHOLDER",
+  "note": "frozen picture + silent audio"
  },
  "8cd03576ed": {
   "id": "8cd03576ed",
   "url": "https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/master.m3u8",
   "name": "NHK General TV JOJG-DTV (1080i)",
   "canon": "NHK_G",
-  "ts": "2026-12-24 09:49:50",
+  "ts": "2026-12-24 21:04:16",
   "referer": null,
+  "sources": [
+   "iptvorg_jp.m3u",
+   "iptvorg_streams_jp.m3u"
+  ],
   "http": "200",
   "ctype": "application/vnd.apple.mpegurl",
   "final": "https://tv-stream-test.daydreamer-json.cc/stream/a7dc7c1d8fb53cc99f9f92e528282578/mpeg2/stream.m3u8",
   "kind": "hls",
-  "variants": [
-   {
-    "bw": 14256000,
-    "res": "1440x1080"
-   },
-   {
-    "bw": 20256000,
-    "res": "1440x1080"
-   }
-  ],
   "variant_http": "200",
-  "variant_url": "https://tv-stream-test.daydreamer-json.cc/stream/a7dc7c1d8fb53cc99f9f92e528282578/mpeg2/stream.m3u8",
   "hls": {
    "segments": 11,
-   "seq": 19918,
+   "seq": 6835,
    "endlist": false,
-   "target": 4.0,
-   "encrypted": false,
-   "seq_after_5s": 19920,
-   "segments_after_5s": 11
+   "encrypted": false
   },
   "seg_http": "206",
-  "seg_bytes": 4002,
   "live_advance": true,
   "probe": {
    "ok": true,
@@ -2151,18 +2138,16 @@
    "fps": 29.97,
    "acodec": "aac",
    "channels": 2,
-   "bitrate": 0,
-   "profile": "Main",
-   "pix_fmt": "yuv420p"
+   "bitrate": 0
   },
   "decode": {
-   "frames": 300,
-   "out_s": 10.01,
-   "wall_s": 5.1,
+   "frames": 240,
+   "out_s": 8.01,
+   "wall_s": 10.3,
    "rc": 0,
-   "warn_lines": 105,
+   "warn_lines": 57,
    "warn_sample": [
-    "[NULL @ 0000022262a4aec0] non-existing PPS 0 referenced",
+    "[NULL @ 00000228b2973c80] non-existing PPS 0 referenced",
     "    Last message repeated 3 times"
    ]
   },
@@ -2741,23 +2726,24 @@
   "url": "https://ntv5.mov3.co/hls/ntv.m3u8",
   "name": "日本テレビ Ⓖ",
   "canon": "NTV",
-  "ts": "2026-12-24 09:49:54",
+  "ts": "2026-12-24 21:03:48",
   "referer": "https://mov3.co/",
+  "sources": [
+   "freetv_japan.m3u8",
+   "iptvorg_jp.m3u",
+   "iptvorg_streams_jp.m3u"
+  ],
   "http": "200",
   "ctype": "application/vnd.apple.mpegurl",
   "final": "https://ntv5.mov3.co/hls/ntv.m3u8",
   "kind": "hls",
   "hls": {
    "segments": 6,
-   "seq": 1773,
+   "seq": 3392,
    "endlist": false,
-   "target": 5.0,
-   "encrypted": false,
-   "seq_after_5s": 1774,
-   "segments_after_5s": 6
+   "encrypted": false
   },
   "seg_http": "206",
-  "seg_bytes": 4002,
   "live_advance": true,
   "probe": {
    "ok": true,
@@ -2767,14 +2753,12 @@
    "fps": 25.0,
    "acodec": "aac",
    "channels": 2,
-   "bitrate": 0,
-   "profile": "Baseline",
-   "pix_fmt": "yuv420p"
+   "bitrate": 0
   },
   "decode": {
-   "frames": 250,
-   "out_s": 10.0,
-   "wall_s": 5.0,
+   "frames": 200,
+   "out_s": 8.0,
+   "wall_s": 8.9,
    "rc": 0,
    "warn_lines": 0,
    "warn_sample": []
@@ -3599,23 +3583,23 @@
   "url": "https://tbs5.mov3.co/hls/tbs.m3u8",
   "name": "TBSテレビ Ⓖ",
   "canon": "TBS",
-  "ts": "2026-12-24 09:58:56",
+  "ts": "2026-12-24 21:03:48",
   "referer": "https://mov3.co/",
+  "sources": [
+   "freetv_japan.m3u8",
+   "iptvnippon.m3u"
+  ],
   "http": "200",
   "ctype": "application/vnd.apple.mpegurl",
   "final": "https://tbs5.mov3.co/hls/tbs.m3u8",
   "kind": "hls",
   "hls": {
    "segments": 6,
-   "seq": 320949,
+   "seq": 327911,
    "endlist": false,
-   "target": 5.0,
-   "encrypted": false,
-   "seq_after_5s": 320951,
-   "segments_after_5s": 6
+   "encrypted": false
   },
   "seg_http": "206",
-  "seg_bytes": 4002,
   "live_advance": true,
   "probe": {
    "ok": true,
@@ -3625,18 +3609,16 @@
    "fps": 25.0,
    "acodec": "aac",
    "channels": 2,
-   "bitrate": 0,
-   "profile": "Main",
-   "pix_fmt": "yuv420p"
+   "bitrate": 0
   },
   "decode": {
    "frames": 0,
    "out_s": 0.0,
-   "wall_s": 3.6,
+   "wall_s": 4.0,
    "rc": 0,
    "warn_lines": 1,
    "warn_sample": [
-    "[out#0/null @ 000002074cd4e4c0] Output file is empty, nothing was encoded(check -ss / -t / -frames parameters if used)"
+    "[out#0/null @ 000001c35c983a80] Output file is empty, nothing was encoded(check -ss / -t / -frames parameters if used)"
    ]
   },
   "status": "OFFLINE",
@@ -4035,23 +4017,24 @@
   "url": "https://tvasahi.mov3.co/hls/tvasahi.m3u8",
   "name": "テレビ朝日 Ⓖ",
   "canon": "TV_ASAHI",
-  "ts": "2026-12-24 09:50:02",
+  "ts": "2026-12-24 21:03:48",
   "referer": "https://mov3.co/",
+  "sources": [
+   "freetv_japan.m3u8",
+   "iptvorg_jp.m3u",
+   "iptvorg_streams_jp.m3u"
+  ],
   "http": "200",
   "ctype": "application/vnd.apple.mpegurl",
   "final": "https://tvasahi.mov3.co/hls/tvasahi.m3u8",
   "kind": "hls",
   "hls": {
    "segments": 6,
-   "seq": 7684,
+   "seq": 14756,
    "endlist": false,
-   "target": 9.0,
-   "encrypted": false,
-   "seq_after_5s": 7686,
-   "segments_after_5s": 6
+   "encrypted": false
   },
   "seg_http": "206",
-  "seg_bytes": 4002,
   "live_advance": true,
   "probe": {
    "ok": true,
@@ -4061,14 +4044,12 @@
    "fps": 25.0,
    "acodec": "aac",
    "channels": 2,
-   "bitrate": 0,
-   "profile": "Main",
-   "pix_fmt": "yuv420p"
+   "bitrate": 0
   },
   "decode": {
-   "frames": 250,
-   "out_s": 10.0,
-   "wall_s": 5.4,
+   "frames": 200,
+   "out_s": 8.0,
+   "wall_s": 13.0,
    "rc": 0,
    "warn_lines": 0,
    "warn_sample": []
@@ -4320,23 +4301,24 @@
   "url": "https://tvtokyo.mov3.co/hls/tvtokyo.m3u8",
   "name": "テレビ東京 Ⓖ",
   "canon": "TV_TOKYO",
-  "ts": "2026-12-24 09:50:06",
+  "ts": "2026-12-24 21:03:48",
   "referer": "https://mov3.co/",
+  "sources": [
+   "freetv_japan.m3u8",
+   "iptvorg_jp.m3u",
+   "iptvorg_streams_jp.m3u"
+  ],
   "http": "200",
   "ctype": "application/vnd.apple.mpegurl",
   "final": "https://tvtokyo.mov3.co/hls/tvtokyo.m3u8",
   "kind": "hls",
   "hls": {
    "segments": 6,
-   "seq": 41562,
+   "seq": 4924,
    "endlist": false,
-   "target": 7.0,
-   "encrypted": false,
-   "seq_after_5s": 41563,
-   "segments_after_5s": 6
+   "encrypted": false
   },
   "seg_http": "206",
-  "seg_bytes": 4002,
   "live_advance": true,
   "probe": {
    "ok": true,
@@ -4346,19 +4328,18 @@
    "fps": 25.0,
    "acodec": "aac",
    "channels": 2,
-   "bitrate": 0,
-   "profile": "Main",
-   "pix_fmt": "yuv420p"
+   "bitrate": 0
   },
   "decode": {
-   "frames": 250,
-   "out_s": 10.0,
-   "wall_s": 4.5,
+   "frames": 200,
+   "out_s": 8.0,
+   "wall_s": 8.5,
    "rc": 0,
    "warn_lines": 0,
    "warn_sample": []
   },
-  "status": "WORKING"
+  "status": "PLACEHOLDER",
+  "note": "frozen picture + silent audio"
  },
  "6568e27814": {
   "id": "6568e27814",
@@ -5634,23 +5615,22 @@
   "url": "https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/hevc/playlist.m3u8",
   "name": "JOJG-DTV (1080p)",
   "canon": "OTHER",
-  "ts": "2026-12-24 09:50:34",
+  "ts": "2026-12-24 21:04:27",
   "referer": null,
+  "sources": [
+   "iptvorg_streams_jp.m3u"
+  ],
   "http": "200",
   "ctype": "application/vnd.apple.mpegurl",
   "final": "https://tv-stream-test.daydreamer-json.cc/stream/a7dc7c1d8fb53cc99f9f92e528282578/hevc_1080_high/stream.m3u8",
   "kind": "hls",
   "hls": {
    "segments": 10,
-   "seq": 19934,
+   "seq": 6841,
    "endlist": false,
-   "target": 3.0,
-   "encrypted": false,
-   "seq_after_5s": 19936,
-   "segments_after_5s": 10
+   "encrypted": false
   },
   "seg_http": "206",
-  "seg_bytes": 4002,
   "live_advance": true,
   "probe": {
    "ok": true,
@@ -5660,18 +5640,17 @@
    "fps": 59.94,
    "acodec": "aac",
    "channels": 2,
-   "bitrate": 6578757,
-   "profile": "Main",
-   "pix_fmt": "yuv420p"
+   "bitrate": 1649711
   },
   "decode": {
-   "frames": 600,
-   "out_s": 10.01,
-   "wall_s": 5.3,
+   "frames": 480,
+   "out_s": 8.01,
+   "wall_s": 8.8,
    "rc": 0,
-   "warn_lines": 1,
+   "warn_lines": 2,
    "warn_sample": [
-    "[mov,mp4,m4a,3gp,3g2,mj2 @ 000002955c63e240] Found duplicated MOOV Atom. Skipped it"
+    "[mov,mp4,m4a,3gp,3g2,mj2 @ 0000018aba943c00] Found duplicated MOOV Atom. Skipped it",
+    "    Last message repeated 1 times"
    ]
   },
   "status": "WORKING"
@@ -6818,35 +6797,24 @@
   "url": "https://tv-stream-test.daydreamer-json.cc/stream/bd2dd29080c36c9b01338d329156febe/master.m3u8",
   "name": "Sakuranbo TV (1080i)",
   "canon": "OTHER",
-  "ts": "2026-12-24 09:51:09",
+  "ts": "2026-12-24 21:04:16",
   "referer": null,
+  "sources": [
+   "iptvorg_jp.m3u",
+   "iptvorg_streams_jp.m3u"
+  ],
   "http": "200",
   "ctype": "application/vnd.apple.mpegurl",
   "final": "https://tv-stream-test.daydreamer-json.cc/stream/bd2dd29080c36c9b01338d329156febe/mpeg2/stream.m3u8",
   "kind": "hls",
-  "variants": [
-   {
-    "bw": 14256000,
-    "res": "1440x1080"
-   },
-   {
-    "bw": 20256000,
-    "res": "1440x1080"
-   }
-  ],
   "variant_http": "200",
-  "variant_url": "https://tv-stream-test.daydreamer-json.cc/stream/bd2dd29080c36c9b01338d329156febe/mpeg2/stream.m3u8",
   "hls": {
    "segments": 11,
-   "seq": 19946,
+   "seq": 4794,
    "endlist": false,
-   "target": 4.0,
-   "encrypted": false,
-   "seq_after_5s": 19948,
-   "segments_after_5s": 11
+   "encrypted": false
   },
   "seg_http": "206",
-  "seg_bytes": 4002,
   "live_advance": true,
   "probe": {
    "ok": true,
@@ -6856,19 +6824,17 @@
    "fps": 29.97,
    "acodec": "aac",
    "channels": 2,
-   "bitrate": 0,
-   "profile": "Main",
-   "pix_fmt": "yuv420p"
+   "bitrate": 0
   },
   "decode": {
-   "frames": 300,
-   "out_s": 10.01,
-   "wall_s": 6.0,
+   "frames": 240,
+   "out_s": 8.01,
+   "wall_s": 10.4,
    "rc": 0,
-   "warn_lines": 33,
+   "warn_lines": 25,
    "warn_sample": [
-    "[NULL @ 00000203898e41c0] non-existing PPS 0 referenced",
-    "    Last message repeated 3 times"
+    "[aac @ 0000024870c6d000] More than one AAC RDB per ADTS frame is not implemented. Update your FFmpeg version to the newest one from Git. If the problem still occurs, it means that your file has a feature which has not been implemented.",
+    "[aac @ 0000024870c6d000] channel element 1.4 is not allocated"
    ]
   },
   "status": "WORKING"
@@ -7204,35 +7170,24 @@
   "url": "https://tv-stream-test.daydreamer-json.cc/stream/1668b5a43560598b385ccf33fd2d5f43/master.m3u8",
   "name": "TV-U Yamagata (1080i)",
   "canon": "OTHER",
-  "ts": "2026-12-24 09:51:22",
+  "ts": "2026-12-24 21:04:21",
   "referer": null,
+  "sources": [
+   "iptvorg_jp.m3u",
+   "iptvorg_streams_jp.m3u"
+  ],
   "http": "200",
   "ctype": "application/vnd.apple.mpegurl",
   "final": "https://tv-stream-test.daydreamer-json.cc/stream/1668b5a43560598b385ccf33fd2d5f43/mpeg2/stream.m3u8",
   "kind": "hls",
-  "variants": [
-   {
-    "bw": 14256000,
-    "res": "1440x1080"
-   },
-   {
-    "bw": 20256000,
-    "res": "1440x1080"
-   }
-  ],
   "variant_http": "200",
-  "variant_url": "https://tv-stream-test.daydreamer-json.cc/stream/1668b5a43560598b385ccf33fd2d5f43/mpeg2/stream.m3u8",
   "hls": {
    "segments": 11,
-   "seq": 19933,
+   "seq": 5944,
    "endlist": false,
-   "target": 4.0,
-   "encrypted": false,
-   "seq_after_5s": 19935,
-   "segments_after_5s": 11
+   "encrypted": false
   },
   "seg_http": "206",
-  "seg_bytes": 4002,
   "live_advance": true,
   "probe": {
    "ok": true,
@@ -7242,19 +7197,17 @@
    "fps": 29.97,
    "acodec": "aac",
    "channels": 2,
-   "bitrate": 0,
-   "profile": "Main",
-   "pix_fmt": "yuv420p"
+   "bitrate": 0
   },
   "decode": {
-   "frames": 300,
-   "out_s": 10.01,
-   "wall_s": 5.5,
+   "frames": 240,
+   "out_s": 8.01,
+   "wall_s": 9.9,
    "rc": 0,
-   "warn_lines": 32,
+   "warn_lines": 33,
    "warn_sample": [
-    "[in#0/hls @ 0000021e98f76d40] Could not find codec parameters for stream 4 (Unknown: none ([13][0][0][0] / 0x000D)): unknown codec",
-    "Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options"
+    "[aac @ 0000021475a22cc0] decode_pce: Input buffer exhausted before END element found",
+    "[in#0/hls @ 0000021473957340] Could not find codec parameters for stream 4 (Unknown: none ([13][0][0][0] / 0x000D)): unknown codec"
    ]
   },
   "status": "WORKING"
@@ -7471,35 +7424,24 @@
   "url": "https://tv-stream-test.daydreamer-json.cc/stream/407fd00ebd2a059c9cd1ea3fa7156097/master.m3u8",
   "name": "YTS Yamagata TV (1080i)",
   "canon": "OTHER",
-  "ts": "2026-12-24 09:51:25",
+  "ts": "2026-12-24 21:04:22",
   "referer": null,
+  "sources": [
+   "iptvorg_jp.m3u",
+   "iptvorg_streams_jp.m3u"
+  ],
   "http": "200",
   "ctype": "application/vnd.apple.mpegurl",
   "final": "https://tv-stream-test.daydreamer-json.cc/stream/407fd00ebd2a059c9cd1ea3fa7156097/mpeg2/stream.m3u8",
   "kind": "hls",
-  "variants": [
-   {
-    "bw": 14256000,
-    "res": "1440x1080"
-   },
-   {
-    "bw": 20256000,
-    "res": "1440x1080"
-   }
-  ],
   "variant_http": "200",
-  "variant_url": "https://tv-stream-test.daydreamer-json.cc/stream/407fd00ebd2a059c9cd1ea3fa7156097/mpeg2/stream.m3u8",
   "hls": {
    "segments": 11,
-   "seq": 19946,
+   "seq": 6837,
    "endlist": false,
-   "target": 4.0,
-   "encrypted": false,
-   "seq_after_5s": 19948,
-   "segments_after_5s": 11
+   "encrypted": false
   },
   "seg_http": "206",
-  "seg_bytes": 4002,
   "live_advance": true,
   "probe": {
    "ok": true,
@@ -7509,18 +7451,16 @@
    "fps": 29.97,
    "acodec": "aac",
    "channels": 2,
-   "bitrate": 0,
-   "profile": "Main",
-   "pix_fmt": "yuv420p"
+   "bitrate": 0
   },
   "decode": {
-   "frames": 300,
-   "out_s": 10.01,
-   "wall_s": 4.5,
+   "frames": 240,
+   "out_s": 8.01,
+   "wall_s": 9.5,
    "rc": 0,
    "warn_lines": 49,
    "warn_sample": [
-    "[NULL @ 000001b193ed0580] non-existing PPS 0 referenced",
+    "[NULL @ 000002439da2a300] non-existing PPS 0 referenced",
     "    Last message repeated 3 times"
    ]
   },
@@ -8470,7 +8410,8 @@
     "mime type is not rfc8216 compliant"
    ]
   },
-  "status": "WORKING"
+  "status": "WORKING",
+  "note": "TVer placeholder screen (static+silent) at this hour"
  },
  "1d82b06cbe": {
   "id": "1d82b06cbe",
@@ -8681,40 +8622,37 @@
   "url": "https://tv2.jptv.live/hls/main.m3u8",
   "name": "TV Tokyo (テレ東)",
   "canon": "TV_TOKYO",
-  "ts": "2026-12-24 10:13:44",
+  "ts": "2026-12-24 21:03:48",
   "referer": null,
+  "sources": [
+   "dbghelp_japan.m3u8"
+  ],
   "http": "200",
   "ctype": "application/vnd.apple.mpegurl",
   "final": "https://tv2.jptv.live/hls/main.m3u8",
   "kind": "hls",
   "hls": {
    "segments": 15,
-   "seq": 6394,
+   "seq": 12950,
    "endlist": false,
-   "target": 8.0,
-   "encrypted": false,
-   "seq_after_5s": 6395,
-   "segments_after_5s": 15
+   "encrypted": false
   },
   "seg_http": "206",
-  "seg_bytes": 4002,
   "live_advance": true,
   "probe": {
    "ok": true,
    "vcodec": "h264",
-   "width": 1280,
-   "height": 720,
+   "width": 960,
+   "height": 540,
    "fps": 30.0,
    "acodec": "aac",
    "channels": 2,
-   "bitrate": 0,
-   "profile": "High",
-   "pix_fmt": "yuv420p"
+   "bitrate": 0
   },
   "decode": {
-   "frames": 300,
-   "out_s": 10.0,
-   "wall_s": 8.5,
+   "frames": 240,
+   "out_s": 8.0,
+   "wall_s": 10.7,
    "rc": 0,
    "warn_lines": 0,
    "warn_sample": []
@@ -8767,5 +8705,548 @@
    ]
   },
   "status": "WORKING"
+ },
+ "236c2ac8f7": {
+  "id": "236c2ac8f7",
+  "url": "https://coffee.linxei.biz.id/stream/jp/53d6995b86d9f774/stream-output.m3u8?mode=hls",
+  "name": "Fuji TV",
+  "canon": "FUJI",
+  "ts": "2026-12-24 20:54:54",
+  "referer": null,
+  "sources": [
+   "linxei_master.m3u"
+  ],
+  "http": "200",
+  "kind": "hls",
+  "status": "WORKING",
+  "probe": {
+   "ok": true,
+   "vcodec": "hevc",
+   "width": 1920,
+   "height": 1080,
+   "fps": 30.0,
+   "acodec": "aac",
+   "channels": 2,
+   "bitrate": 55
+  },
+  "decode": {
+   "frames": 239,
+   "out_s": 8.0,
+   "wall_s": 1.1,
+   "rc": 0,
+   "warn_lines": 0,
+   "warn_sample": []
+  },
+  "note": "flaky relay: needed 5 attempts; random HTTP 404"
+ },
+ "79dc7c5c87": {
+  "id": "79dc7c5c87",
+  "url": "https://coffee.linxei.biz.id/stream/jp/48061ba5d3a4747a/stream-output.m3u8?mode=hls",
+  "name": "NHK E",
+  "canon": "NHK_E",
+  "ts": "2026-12-24 20:55:04",
+  "referer": null,
+  "sources": [
+   "linxei_master.m3u"
+  ],
+  "http": "200",
+  "kind": "hls",
+  "status": "WORKING",
+  "probe": {
+   "ok": true,
+   "vcodec": "hevc",
+   "width": 1920,
+   "height": 1080,
+   "fps": 30.0,
+   "acodec": "aac",
+   "channels": 2,
+   "bitrate": 55
+  },
+  "decode": {
+   "frames": 239,
+   "out_s": 8.0,
+   "wall_s": 0.9,
+   "rc": 0,
+   "warn_lines": 0,
+   "warn_sample": []
+  },
+  "note": "flaky relay: needed 2 attempts; random HTTP 404"
+ },
+ "8dbcbefbb5": {
+  "id": "8dbcbefbb5",
+  "url": "https://coffee.linxei.biz.id/stream/jp/2730919b5fdd3640/stream-output.m3u8?mode=hls",
+  "name": "NHK G",
+  "canon": "NHK_G",
+  "ts": "2026-12-24 20:55:20",
+  "referer": null,
+  "sources": [
+   "linxei_master.m3u"
+  ],
+  "http": "200",
+  "kind": "hls",
+  "status": "OFFLINE"
+ },
+ "cc92861a47": {
+  "id": "cc92861a47",
+  "url": "https://coffee.linxei.biz.id/stream/jp/f43c84e97fe14a66/stream-output.m3u8?mode=hls",
+  "name": "NHK G SUB",
+  "canon": "NHK_G",
+  "ts": "2026-12-24 20:55:28",
+  "referer": null,
+  "sources": [
+   "linxei_master.m3u"
+  ],
+  "http": "200",
+  "kind": "hls",
+  "status": "WORKING",
+  "probe": {
+   "ok": true,
+   "vcodec": "h264",
+   "width": 1920,
+   "height": 1080,
+   "fps": 30.0,
+   "acodec": "aac",
+   "channels": 2,
+   "bitrate": 125
+  },
+  "decode": {
+   "frames": 238,
+   "out_s": 8.0,
+   "wall_s": 16.0,
+   "rc": 0,
+   "warn_lines": 0,
+   "warn_sample": []
+  },
+  "note": "flaky relay: needed 4 attempts; random HTTP 404"
+ },
+ "0c4b8634d3": {
+  "id": "0c4b8634d3",
+  "url": "https://coffee.linxei.biz.id/stream/jp/ae6184e2eb93cf9e/stream-output.m3u8?mode=hls",
+  "name": "NTV",
+  "canon": "NTV",
+  "ts": "2026-12-24 20:55:58",
+  "referer": null,
+  "sources": [
+   "linxei_master.m3u"
+  ],
+  "http": "200",
+  "kind": "hls",
+  "status": "WORKING",
+  "probe": {
+   "ok": true,
+   "vcodec": "hevc",
+   "width": 1920,
+   "height": 1080,
+   "fps": 30.0,
+   "acodec": "aac",
+   "channels": 2,
+   "bitrate": 55
+  },
+  "decode": {
+   "frames": 239,
+   "out_s": 8.0,
+   "wall_s": 1.7,
+   "rc": 0,
+   "warn_lines": 0,
+   "warn_sample": []
+  },
+  "note": "flaky relay: needed 3 attempts; random HTTP 404"
+ },
+ "8cf999c8d3": {
+  "id": "8cf999c8d3",
+  "url": "https://coffee.linxei.biz.id/stream/jp/6630e1e6a0aa80e5/stream-output.m3u8?mode=hls",
+  "name": "TBS",
+  "canon": "TBS",
+  "ts": "2026-12-24 20:56:07",
+  "referer": null,
+  "sources": [
+   "linxei_master.m3u"
+  ],
+  "http": "200",
+  "kind": "hls",
+  "status": "OFFLINE",
+  "probe": {
+   "ok": true,
+   "vcodec": "hevc",
+   "width": 1920,
+   "height": 1080,
+   "fps": 30.0,
+   "acodec": "aac",
+   "channels": 2,
+   "bitrate": 55
+  },
+  "decode": {
+   "frames": 0,
+   "out_s": 0.0,
+   "wall_s": 0.8,
+   "rc": 3419392776,
+   "warn_lines": 4,
+   "warn_sample": [
+    "[https @ 0000028387776480] HTTP error 404 Not Found",
+    "[in#0 @ 0000028387755a80] Error opening input: Server returned 404 Not Found"
+   ]
+  }
+ },
+ "3a38f453f5": {
+  "id": "3a38f453f5",
+  "url": "https://coffee.linxei.biz.id/stream/jp/9bb76d942c0328d8/stream-output.m3u8?mode=hls",
+  "name": "TOKYO MX1",
+  "canon": "TOKYO_MX1",
+  "ts": "2026-12-24 20:56:19",
+  "referer": null,
+  "sources": [
+   "linxei_master.m3u"
+  ],
+  "http": "200",
+  "kind": "hls",
+  "status": "OFFLINE",
+  "probe": {
+   "ok": true,
+   "vcodec": "hevc",
+   "width": 1920,
+   "height": 1080,
+   "fps": 30.0,
+   "acodec": "aac",
+   "channels": 2,
+   "bitrate": 55
+  },
+  "decode": {
+   "frames": 0,
+   "out_s": 0.0,
+   "wall_s": 0.8,
+   "rc": 3419392776,
+   "warn_lines": 4,
+   "warn_sample": [
+    "[https @ 0000021ef4b277c0] HTTP error 404 Not Found",
+    "[in#0 @ 0000021ef4b06800] Error opening input: Server returned 404 Not Found"
+   ]
+  }
+ },
+ "1ee340fd21": {
+  "id": "1ee340fd21",
+  "url": "https://coffee.linxei.biz.id/stream/jp/7df7b52cf6ec9fc1/stream-output.m3u8?mode=hls",
+  "name": "TOKYO MX2",
+  "canon": "TOKYO_MX2",
+  "ts": "2026-12-24 20:56:30",
+  "referer": null,
+  "sources": [
+   "linxei_master.m3u"
+  ],
+  "http": "200",
+  "kind": "hls",
+  "status": "WORKING",
+  "probe": {
+   "ok": true,
+   "vcodec": "h264",
+   "width": 1280,
+   "height": 720,
+   "fps": 25.0,
+   "acodec": "aac",
+   "channels": 2,
+   "bitrate": 95
+  },
+  "decode": {
+   "frames": 198,
+   "out_s": 8.0,
+   "wall_s": 0.6,
+   "rc": 0,
+   "warn_lines": 0,
+   "warn_sample": []
+  },
+  "note": "flaky relay: needed 4 attempts; random HTTP 404"
+ },
+ "d79fda7ccc": {
+  "id": "d79fda7ccc",
+  "url": "https://coffee.linxei.biz.id/stream/jp/b7a7ab7e6e98638a/stream-output.m3u8?mode=hls",
+  "name": "TV Asahi",
+  "canon": "TV_ASAHI",
+  "ts": "2026-12-24 20:56:38",
+  "referer": null,
+  "sources": [
+   "linxei_master.m3u"
+  ],
+  "http": "200",
+  "kind": "hls",
+  "status": "WORKING",
+  "probe": {
+   "ok": true,
+   "vcodec": "hevc",
+   "width": 1920,
+   "height": 1080,
+   "fps": 30.0,
+   "acodec": "aac",
+   "channels": 2,
+   "bitrate": 55
+  },
+  "decode": {
+   "frames": 239,
+   "out_s": 8.0,
+   "wall_s": 1.6,
+   "rc": 0,
+   "warn_lines": 0,
+   "warn_sample": []
+  },
+  "note": "flaky relay: needed 1 attempts; random HTTP 404"
+ },
+ "bf150fc57f": {
+  "id": "bf150fc57f",
+  "url": "https://coffee.linxei.biz.id/stream/jp/8b29eab883eeaeb4/stream-output.m3u8?mode=hls",
+  "name": "TV Tokyo",
+  "canon": "TV_TOKYO",
+  "ts": "2026-12-24 20:56:41",
+  "referer": null,
+  "sources": [
+   "linxei_master.m3u"
+  ],
+  "http": "000",
+  "kind": "hls",
+  "status": "OFFLINE"
+ },
+ "8acf7af977": {
+  "id": "8acf7af977",
+  "url": "https://coffee.linxei.biz.id/stream/jp/d6464424787893ae/stream-output.m3u8?mode=hls",
+  "name": "ABC",
+  "canon": "ABC",
+  "ts": "2026-12-24 20:56:46",
+  "referer": null,
+  "sources": [
+   "linxei_master.m3u"
+  ],
+  "http": "200",
+  "kind": "hls",
+  "status": "WORKING",
+  "probe": {
+   "ok": true,
+   "vcodec": "hevc",
+   "width": 1920,
+   "height": 1080,
+   "fps": 30.0,
+   "acodec": "aac",
+   "channels": 2,
+   "bitrate": 57
+  },
+  "decode": {
+   "frames": 239,
+   "out_s": 8.0,
+   "wall_s": 1.6,
+   "rc": 0,
+   "warn_lines": 0,
+   "warn_sample": []
+  },
+  "note": "flaky relay: needed 3 attempts; random HTTP 404"
+ },
+ "6e423ff73a": {
+  "id": "6e423ff73a",
+  "url": "https://coffee.linxei.biz.id/stream/jp/8898a96dd69bd284/stream-output.m3u8?mode=hls",
+  "name": "KBS",
+  "canon": "OTHER",
+  "ts": "2026-12-24 20:56:53",
+  "referer": null,
+  "sources": [
+   "linxei_master.m3u"
+  ],
+  "http": "200",
+  "kind": "hls",
+  "status": "WORKING",
+  "probe": {
+   "ok": true,
+   "vcodec": "h264",
+   "width": 1280,
+   "height": 720,
+   "fps": 25.0,
+   "acodec": "aac",
+   "channels": 2,
+   "bitrate": 96
+  },
+  "decode": {
+   "frames": 198,
+   "out_s": 8.0,
+   "wall_s": 1.4,
+   "rc": 0,
+   "warn_lines": 0,
+   "warn_sample": []
+  },
+  "note": "flaky relay: needed 6 attempts; random HTTP 404"
+ },
+ "f3d18d6600": {
+  "id": "f3d18d6600",
+  "url": "https://coffee.linxei.biz.id/stream/jp/8cb52074f1e647f3/stream-output.m3u8?mode=hls",
+  "name": "Kansai TV",
+  "canon": "KANSAI",
+  "ts": "2026-12-24 20:57:21",
+  "referer": null,
+  "sources": [
+   "linxei_master.m3u"
+  ],
+  "http": "200",
+  "kind": "hls",
+  "status": "WORKING",
+  "probe": {
+   "ok": true,
+   "vcodec": "hevc",
+   "width": 1920,
+   "height": 1080,
+   "fps": 30.0,
+   "acodec": "aac",
+   "channels": 2,
+   "bitrate": 55
+  },
+  "decode": {
+   "frames": 239,
+   "out_s": 8.0,
+   "wall_s": 1.0,
+   "rc": 0,
+   "warn_lines": 0,
+   "warn_sample": []
+  },
+  "note": "flaky relay: needed 6 attempts; random HTTP 404"
+ },
+ "ce87ec6e32": {
+  "id": "ce87ec6e32",
+  "url": "https://coffee.linxei.biz.id/stream/jp/1724a118a1d341e2/stream-output.m3u8?mode=hls",
+  "name": "MBS",
+  "canon": "MBS",
+  "ts": "2026-12-24 20:57:30",
+  "referer": null,
+  "sources": [
+   "linxei_master.m3u"
+  ],
+  "http": "200",
+  "kind": "hls",
+  "status": "WORKING",
+  "probe": {
+   "ok": true,
+   "vcodec": "hevc",
+   "width": 1920,
+   "height": 1080,
+   "fps": 30.0,
+   "acodec": "aac",
+   "channels": 2,
+   "bitrate": 56
+  },
+  "decode": {
+   "frames": 239,
+   "out_s": 8.0,
+   "wall_s": 1.0,
+   "rc": 0,
+   "warn_lines": 0,
+   "warn_sample": []
+  },
+  "note": "flaky relay: needed 3 attempts; random HTTP 404"
+ },
+ "7eb99e2320": {
+  "id": "7eb99e2320",
+  "url": "https://coffee.linxei.biz.id/stream/jp/41751e48830e23dd/stream-output.m3u8?mode=hls",
+  "name": "NHK G Osaka",
+  "canon": "NHK_G",
+  "ts": "2026-12-24 20:57:36",
+  "referer": null,
+  "sources": [
+   "linxei_master.m3u"
+  ],
+  "http": "200",
+  "kind": "hls",
+  "status": "OFFLINE",
+  "probe": {
+   "ok": true,
+   "vcodec": "hevc",
+   "width": 1920,
+   "height": 1080,
+   "fps": 30.0,
+   "acodec": "aac",
+   "channels": 2,
+   "bitrate": 57
+  },
+  "decode": {
+   "frames": 0,
+   "out_s": 0.0,
+   "wall_s": 0.8,
+   "rc": 3419392776,
+   "warn_lines": 4,
+   "warn_sample": [
+    "[https @ 0000024e73567c00] HTTP error 404 Not Found",
+    "[in#0 @ 0000024e73546a80] Error opening input: Server returned 404 Not Found"
+   ]
+  }
+ },
+ "b2094d2f25": {
+  "id": "b2094d2f25",
+  "url": "https://coffee.linxei.biz.id/stream/jp/d4a2cbe37b6cc0d4/stream-output.m3u8?mode=hls",
+  "name": "SUN",
+  "canon": "OTHER",
+  "ts": "2026-12-24 20:57:45",
+  "referer": null,
+  "sources": [
+   "linxei_master.m3u"
+  ],
+  "http": "200",
+  "kind": "hls",
+  "status": "OFFLINE"
+ },
+ "7d2ae0d02a": {
+  "id": "7d2ae0d02a",
+  "url": "https://coffee.linxei.biz.id/stream/jp/11aa64a757e1b633/stream-output.m3u8?mode=hls",
+  "name": "TV Osaka",
+  "canon": "TV_OSAKA",
+  "ts": "2026-12-24 20:57:52",
+  "referer": null,
+  "sources": [
+   "linxei_master.m3u"
+  ],
+  "http": "200",
+  "kind": "hls",
+  "status": "WORKING",
+  "probe": {
+   "ok": true,
+   "vcodec": "hevc",
+   "width": 1920,
+   "height": 1080,
+   "fps": 30.0,
+   "acodec": "aac",
+   "channels": 2,
+   "bitrate": 55
+  },
+  "decode": {
+   "frames": 239,
+   "out_s": 8.0,
+   "wall_s": 1.4,
+   "rc": 0,
+   "warn_lines": 0,
+   "warn_sample": []
+  },
+  "note": "flaky relay: needed 6 attempts; random HTTP 404"
+ },
+ "c03cd7aece": {
+  "id": "c03cd7aece",
+  "url": "https://coffee.linxei.biz.id/stream/jp/c61f4266deb75157/stream-output.m3u8?mode=hls",
+  "name": "ytv",
+  "canon": "YOMIURI",
+  "ts": "2026-12-24 20:58:04",
+  "referer": null,
+  "sources": [
+   "linxei_master.m3u"
+  ],
+  "http": "200",
+  "kind": "hls",
+  "status": "WORKING",
+  "probe": {
+   "ok": true,
+   "vcodec": "hevc",
+   "width": 1920,
+   "height": 1080,
+   "fps": 30.0,
+   "acodec": "aac",
+   "channels": 2,
+   "bitrate": 57
+  },
+  "decode": {
+   "frames": 239,
+   "out_s": 8.0,
+   "wall_s": 1.1,
+   "rc": 0,
+   "warn_lines": 0,
+   "warn_sample": []
+  },
+  "note": "flaky relay: needed 2 attempts; random HTTP 404"
  }
 }

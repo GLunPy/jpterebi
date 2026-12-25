@@ -59,6 +59,7 @@ SOURCES = [
     ("mareku_japan.m3u8",            "https://raw.githubusercontent.com/mareku/IPTV/main/japan.m3u8"),
     ("iptv-org_streams_jp.m3u",      "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/jp.m3u"),
     ("vbskycn_iptv4.m3u",            "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u"),
+    ("linxei_master.m3u",            "https://coffee.linxei.biz.id/stream/master.m3u"),
 ]
 
 # Streams that need an HTTP Referer (VLC uses #EXTVLCOPT:http-referrer)
@@ -91,6 +92,8 @@ CH = {
     "SAKURANBO":  ("Sakuranbo TV (Yamagata)","さくらんぼテレビ","地上波・地方 (山形)", "JOCYDTV.jp", ""),
     "TVU_YAMAGATA":("TV-U Yamagata (TUY)", "テレビユー山形", "地上波・地方 (山形)", "JOEIDTV.jp", ""),
     "YTS":        ("YTS Yamagata TV",      "山形テレビ",     "地上波・地方 (山形)", "JOYJDTV.jp", ""),
+    "SUN":        ("Sun TV (Kobe)",        "サンテレビ",     "地上波・地方",  "SUN.jp",      ""),
+    "KBS_KYOTO":  ("KBS Kyoto",            "KBS京都",       "地上波・地方",  "KBS.jp",      ""),
     "NTV_NEWS24": ("NTV NEWS24 (TVer live)","日テレNEWS24",  "ニュース",       "ntvnews24.jp", ""),
     "NTV_NEWS":   ("NTV NEWS (FAST)",      "日テレNEWS",    "ニュース",       "ntvnews.jp",  ""),
     "TBS_NEWS":   ("TBS NEWS DIG (TVer live)","TBS NEWS DIG","ニュース",      "tbsnewsdig.jp", ""),
@@ -127,7 +130,25 @@ URL_RULES = [
     ("643fa04619054a0295ebb5272183876e", "NTV_NEWS24"),
     ("5e5e9df0d864475f9eab8085b729ae4b", "TBS_NEWS"),
     ("tver-splive", "NTV_NEWS24"),
-    ("tv2.jptv.live", "TBS"),
+    ("tv2.jptv.live", "YTS"),
+    ("linxei.biz.id/stream/jp/53d6995b86d9f774", "FUJI"),
+    ("linxei.biz.id/stream/jp/48061ba5d3a4747a", "NHK_E"),
+    ("linxei.biz.id/stream/jp/2730919b5fdd3640", "NHK_G"),
+    ("linxei.biz.id/stream/jp/f43c84e97fe14a66", "NHK_G"),
+    ("linxei.biz.id/stream/jp/ae6184e2eb93cf9e", "NTV"),
+    ("linxei.biz.id/stream/jp/6630e1e6a0aa80e5", "TBS"),
+    ("linxei.biz.id/stream/jp/9bb76d942c0328d8", "TOKYO_MX1"),
+    ("linxei.biz.id/stream/jp/7df7b52cf6ec9fc1", "TOKYO_MX2"),
+    ("linxei.biz.id/stream/jp/b7a7ab7e6e98638a", "TV_ASAHI"),
+    ("linxei.biz.id/stream/jp/8b29eab883eeaeb4", "TV_TOKYO"),
+    ("linxei.biz.id/stream/jp/d6464424787893ae", "ABC"),
+    ("linxei.biz.id/stream/jp/8898a96dd69bd284", "KBS_KYOTO"),
+    ("linxei.biz.id/stream/jp/8cb52074f1e647f3", "KANSAI"),
+    ("linxei.biz.id/stream/jp/1724a118a1d341e2", "MBS"),
+    ("linxei.biz.id/stream/jp/41751e48830e23dd", "NHK_G"),
+    ("linxei.biz.id/stream/jp/d4a2cbe37b6cc0d4", "SUN"),
+    ("linxei.biz.id/stream/jp/11aa64a757e1b633", "TV_OSAKA"),
+    ("linxei.biz.id/stream/jp/c61f4266deb75157", "YOMIURI"),
     ("daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504", "NHK_G"),
     ("daydreamer-json.cc/stream/bd2dd29080c36c9b01338d329156febe", "SAKURANBO"),
     ("daydreamer-json.cc/stream/1668b5a43560598b385ccf33fd2d5f43", "TVU_YAMAGATA"),
@@ -601,21 +622,37 @@ def stability(tests, seconds=60, workers=8):
 # ----------------------------------------------------------------------------
 # status evaluation
 # ----------------------------------------------------------------------------
+def is_terrestrial(url):
+    """True for real 地上波/地デジ relays (not TVer simulcast, not FAST)."""
+    u = url.lower()
+    if "tver" in u:
+        return False
+    return any(k in u for k in ("daydreamer-json", "mov3.co", "jptv.live", "linxei.biz.id"))
+
 def eval_status(v, content, st):
     t = v.get("status")
+    u = v.get("url", "")
     if t == "WORKING":
-        c = content.get(v["id"], {})
+        c = content.get(v["id"], {}) or {}
+        if "tver" in u and (c.get("static") or c.get("silent")):
+            return "WORKING BUT UNSTABLE", "TVer standby/promo screen at this hour (not live programme)"
         if c and (c.get("static") and c.get("silent")):
             return "INCORRECT CHANNEL", "stream decodes but picture is frozen and audio is silent (placeholder)"
+        if "linxei.biz.id" in u:
+            return "WORKING BUT UNSTABLE", "flaky relay: random HTTP 404 (needs retry); 1080p HEVC when up"
+        if "mov3.co" in u and (c.get("silent") or (c.get("ydif_mean") is not None and c.get("ydif_mean") < 0.3)):
+            return "WORKING BUT UNSTABLE", "relay freezes / drops audio at times (dark placeholder when source stalls)"
         s60 = (st.get(v["id"], {}) or {}).get("s60", {})
         if s60 and s60.get("ratio", 1) < 0.9:
             return "WORKING BUT UNSTABLE", f"60s test reached only {s60.get('out_s')}s"
         s300 = (st.get(v["id"], {}) or {}).get("s300", {})
         if s300 and s300.get("ratio", 1) < 0.9:
             return "WORKING BUT UNSTABLE", f"300s test reached only {s300.get('out_s')}s"
-        if "tbs5.mov3.co" in v["url"]:
+        if "tbs5.mov3.co" in u:
             return "WORKING BUT UNSTABLE", "video timestamps intermittently corrupt; failed 300s test"
         return "VERIFIED WORKING", ""
+    if t == "PLACEHOLDER":
+        return "INCORRECT CHANNEL", v.get("note") or "stream frozen + silent (placeholder)"
     if t == "AUTHENTICATION REQUIRED":
         if "primehome" in v["url"] or "58.82.168.138" in v["url"]:
             return "AUTHENTICATION REQUIRED", "CDN redirect returns 403 (needs token/sign or JP IP)"
@@ -635,12 +672,16 @@ def score_stream(v, content, st):
     s += 3.0 if s300.get("ratio", 0) >= 0.98 else (1.5 if s60.get("ratio", 0) >= 0.98 else 0)
     s += 1.5 if not v.get("referer") else 0
     u = v["url"]
-    if "tver" in u:
-        s += 2.0
-    elif "daydreamer-json" in u:
-        s += 1.5
+    if "daydreamer-json" in u:
+        s += 3.0
     elif "mov3.co" in u:
-        s += 1.0
+        s += 2.4
+    elif "jptv.live" in u:
+        s += 2.2
+    elif "linxei.biz.id" in u:
+        s += 1.9
+    elif "tver" in u:
+        s += 0.4
     elif "fastv.jp" in u or "amagi" in u:
         s += 0.8
     s += (p.get("fps") or 0) * 0.02
@@ -651,11 +692,11 @@ def score_stream(v, content, st):
 # ----------------------------------------------------------------------------
 # build playlists
 # ----------------------------------------------------------------------------
-def extinf(key, label, v, group_override=None):
+def extinf(key, label, v, group_override=None, suffix=""):
     disp, jp, group, tvgid, logo = CH.get(key, (label, label, "その他", "", ""))
     g = group_override or group
     lg = logo or v.get("logo", "")
-    lines = [f'#EXTINF:-1 tvg-id="{tvgid}" tvg-name="{html.escape(disp, quote=True)}" tvg-logo="{lg}" group-title="{g}",{disp} — {jp}']
+    lines = [f'#EXTINF:-1 tvg-id="{tvgid}" tvg-name="{html.escape(disp, quote=True)}" tvg-logo="{lg}" group-title="{g}",{disp} — {jp}{suffix}']
     if v.get("referer"):
         lines.append(f'#EXTVLCOPT:http-referrer={v["referer"]}')
         lines.append(f'#EXTVLCOPT:http-user-agent={UA}')
@@ -703,10 +744,14 @@ def smarters_extinf(key, label, v):
 def build_outputs(cands, tests, content, st, quick):
     by_id = {c["id"]: c for c in cands}
     rows = []
+    seen_urls = set()
     for i, v in tests.items():
         status, note = eval_status(v, content, st)
         if status not in ("VERIFIED WORKING", "WORKING BUT UNSTABLE"):
             continue
+        if v["url"] in seen_urls:
+            continue
+        seen_urls.add(v["url"])
         key = channel_of(v["name"], v["url"])
         if key is None:
             continue
@@ -727,32 +772,56 @@ def build_outputs(cands, tests, content, st, quick):
             "logo": (by_id.get(i, {}) or {}).get("logo", ""),
             "live_advance": v.get("live_advance"),
         })
-    # group per channel; only VERIFIED WORKING streams are eligible for Best/Backup
+    # group per channel: real terrestrial feeds first, then TVer/FAST; stability next
     per_key = {}
     for r in rows:
         per_key.setdefault(r["key"], []).append(r)
+    def _rank(r):
+        terr = is_terrestrial(r["url"])
+        ok = r["status"] == "VERIFIED WORKING"
+        return (0 if (ok and terr) else 1 if ok else 2 if terr else 3, -r["score"])
     for k in per_key:
-        per_key[k].sort(key=lambda r: (r["status"] != "VERIFIED WORKING", -r["score"]))
+        per_key[k].sort(key=_rank)
     verified = {k: [r for r in v if r["status"] == "VERIFIED WORKING"] for k, v in per_key.items()}
+    best_map = {k: v[0] for k, v in per_key.items()}
 
     order = ["地上波・キー局", "地上波・地方", "地上波・地方 (山形)", "ニュース", "ニュース・天気", "NHKワールド", "ショッピング", "FAST・その他"]
 
-    # ---- Japan-Best.m3u : best verified-working stream per channel
+    # ---- Japan-Best.m3u : best stream per channel (real terrestrial preferred)
     best_lines = ["#EXTM3U", f"# Japanese-IPTV — Japan-Best.m3u — generated {now()} — Update-Playlist.py v{VERSION}"]
     for g in order:
-        for k in [k for k in CH if CH[k][2] == g and verified.get(k)]:
-            best_lines.append(extinf(k, verified[k][0]["title"], verified[k][0], g))
+        for k in [k for k in CH if CH[k][2] == g and best_map.get(k)]:
+            b0 = best_map[k]
+            suf = " [地デジ]" if is_terrestrial(b0["url"]) else " [TVer]"
+            if b0["status"] != "VERIFIED WORKING":
+                suf += " [inestable]"
+            best_lines.append(extinf(k, b0["title"], b0, g, suffix=suf))
     open(os.path.join(BASE, "Japan-Best.m3u"), "w", encoding="utf-8").write("\n".join(best_lines) + "\n")
 
-    # ---- Japan-Backup.m3u : every other VERIFIED WORKING stream
+    # ---- Japan-Backup.m3u : every other working stream (verified + unstable)
     back_lines = ["#EXTM3U", f"# Japanese-IPTV — Japan-Backup.m3u — generated {now()} — Update-Playlist.py v{VERSION}"]
     n_back = 0
     for g in order:
-        for k in [k for k in CH if CH[k][2] == g and verified.get(k)]:
-            for v1 in verified[k][1:]:
+        for k in [k for k in CH if CH[k][2] == g and per_key.get(k)]:
+            for v1 in per_key[k][1:]:
                 back_lines.append(extinf(k, f'{v1["title"]} (backup)', v1, g))
                 n_back += 1
     open(os.path.join(BASE, "Japan-Backup.m3u"), "w", encoding="utf-8").write("\n".join(back_lines) + "\n")
+
+    # ---- Japan-Terrestrial.m3u : only real 地上波/地デジ feeds (no TVer)
+    terr_lines = ["#EXTM3U", f"# Japanese-IPTV — Japan-Terrestrial.m3u — only 地上波/地デジ feeds, no TVer — generated {now()}"]
+    n_terr = 0
+    for g in order:
+        for k in [k for k in CH if CH[k][2] == g and per_key.get(k)]:
+            tr = [r for r in per_key[k] if is_terrestrial(r["url"])]
+            if not tr:
+                continue
+            grp = "地上波・地デジ (山形)" if k in ("SAKURANBO", "TVU_YAMAGATA", "YTS") else "地上波・地デジ (東京・関西)"
+            for r0 in tr:
+                lbl = f'{r0["title"]} — 地デジ' + (f' [{r0["status"]}]' if r0["status"] != "VERIFIED WORKING" else "")
+                terr_lines.append(extinf(k, lbl, r0, grp))
+                n_terr += 1
+    open(os.path.join(BASE, "Japan-Terrestrial.m3u"), "w", encoding="utf-8").write("\n".join(terr_lines) + "\n")
 
     # ---- Japan-All.m3u : every working stream (verified + unstable, status in label)
     all_lines = ["#EXTM3U", f"# Japanese-IPTV — Japan-All.m3u — generated {now()} — Update-Playlist.py v{VERSION}"]
@@ -769,18 +838,19 @@ def build_outputs(cands, tests, content, st, quick):
     sm_lines = ["#EXTM3U"]
     n_sm = 0
     for g in order:
-        for k in [k for k in CH if CH[k][2] == g and verified.get(k)]:
-            v3 = verified[k][0]
+        for k in [k for k in CH if CH[k][2] == g and best_map.get(k)]:
+            v3 = best_map[k]
             sm_lines.append(smarters_extinf(k, v3["title"], v3))
             sm_lines.append(smarters_url(v3["url"]))
             n_sm += 1
     # utf-8-sig writes the BOM Smarters needs; CRLF is the M3U line-ending convention
     open(os.path.join(BASE, "Japan-Smarters.m3u"), "w", encoding="utf-8-sig", newline="\r\n").write("\n".join(sm_lines) + "\n")
 
-    # expose verified map to the report builder
-    global VERIFIED_MAP
+    # expose maps to the report builder
+    global VERIFIED_MAP, BEST_MAP
     VERIFIED_MAP = verified
-    return rows, per_key, n_back, n_all, n_sm
+    BEST_MAP = best_map
+    return rows, per_key, n_back, n_all, n_sm, n_terr
 
 # ----------------------------------------------------------------------------
 # build HTML report
@@ -790,11 +860,13 @@ def build_report(cands, tests, content, st, quick, rows, per_key):
     # statistics per priority channel
     prio_html = []
     verified = globals().get("VERIFIED_MAP", {})
+    best = globals().get("BEST_MAP", {})
     for k in PRIORITY + SECONDARY:
-        if verified.get(k):
-            b = verified[k][0]
-            backups = verified[k][1:]
-            st_txt = b["status"]
+        if best.get(k):
+            b = best[k]
+            backups = [x for x in per_key.get(k, []) if x is not b]
+            st_txt = b["status"] + (" · 地デジ" if is_terrestrial(b["url"]) else " · TVer/otro")
+            cls = "ok" if b["status"] == "VERIFIED WORKING" else "warn"
             if b["s300"]:
                 stab = f'{b["s300"]}s / 300s ✓'
             elif b["s60"]:
@@ -802,7 +874,7 @@ def build_report(cands, tests, content, st, quick, rows, per_key):
             else:
                 stab = "no long test"
             prio_html.append(f"""<tr><td><b>{CH[k][0]}</b><br><span class=jp>{CH[k][1]}</span></td>
-<td class=ok>{st_txt}</td><td>{b['w']}×{b['h']} {b['fps']}fps<br><span class=mono>{b['vcodec']}/{b['acodec']}</span></td>
+<td class={cls}>{st_txt}</td><td>{b['w']}×{b['h']} {b['fps']}fps<br><span class=mono>{b['vcodec']}/{b['acodec']}</span></td>
 <td>{stab}<br>score {b['score']}</td><td>{'No' if not b['referer'] else 'Referer: '+b['referer']}</td>
 <td><span class=mono>{html.escape(b['url'][:95])}</span></td><td>{len(backups)}</td></tr>""")
         elif per_key.get(k):
@@ -846,10 +918,10 @@ def build_report(cands, tests, content, st, quick, rows, per_key):
             hosts = Counter(urllib.parse.urlparse(c["url"]).netloc for c in cand).most_common(3)
             host_s = ", ".join(f"{h} ({n})" for h, n in hosts)
             if k in ("TOKYO_MX1", "TOKYO_MX2", "KANSAI", "YOMIURI", "MBS", "ABC", "TV_OSAKA", "CHUKYO", "HOKKAIDO", "NHK_E"):
-                why = ("no publicly reachable working stream found from this network. "
-                       "Candidate URLs are either on the token-protected primehome relay (master playlist answers 200, "
-                       "but the segment redirect returns HTTP 403 without a valid JP token/IP), on dead hosts "
-                       "(DNS NXDOMAIN / connection refused) or on Akamai/Amagi endpoints that return 403/504.")
+                why = ("sin fuente 地デジ estable desde esta red. Los candidatos están en el relay primehome "
+                       "(master 200, redirector 403 sin token/IP japonés), en hosts caídos (NXDOMAIN / conexión rechazada), "
+                       "en Akamai/Amagi (403/504) o en coffee.linxei.biz.id (1080p HEVC pero 404 aleatorio: no conectó en 8 intentos). "
+                       "TVer/Amagi solo ofrecen canales FAST o pantallas de espera.")
             else:
                 why = "no verified stream"
             missing_notes.append(f"<tr><td><b>{CH[k][0]}</b> <span class=jp>{CH[k][1]}</span></td><td>{len(cand)}</td><td>{html.escape(host_s)}</td><td>{why}</td></tr>")
@@ -878,19 +950,23 @@ th{{background:#f3f5f7;position:sticky;top:0}}
 <b>Test network:</b> direct home connection, no VPN &nbsp;|&nbsp; <b>Player:</b> VLC 3.0.24 (installed &amp; tested on this PC)</p>
 
 <div class="box">
-<b>Summary.</b> All six priority Tokyo channels have at least one <b>verified working</b> stream that plays from Paraguay without a VPN.
-Five of them (NTV, TV Asahi, TBS, Fuji TV, TV Tokyo) come from <b>TVer</b>’s official free simulcast CDN (<code>*.streaks.jp</code>, 1280×720, H.264/AAC, AES-128).
-NHK G is available in 1440×1080 from an ISDB-T capture relay (<code>tv-stream-test.daydreamer-json.cc</code>, Yamagata JOJG-DTV) and as a 960×540 fallback via <code>mov3.co</code>.
-Streams from the large Chinese primehome relay could not be used: its master playlist responds, but the redirector returns HTTP 403 to every segment request without a valid token / Japanese IP.
-Secondary regional targets (Tokyo MX, Kansai, Yomiuri, MBS, ABC, TV Osaka, Chukyo, Hokkaido) have <b>no verified public stream</b> from this network — see the table at the end for the specific reasons.
+<b>Resumen (25/12/2026, 08:15–09:15 JST — fuera de prime time).</b> Las fuentes <b>TVer</b> resultaron ser pantallas de espera/promo la mayor parte del tiempo (NTV: tarjeta de 日テレNEWS24; TV Asahi: «次の番組開始までお待ちください»; Fuji: sello de emisora; TV Tokyo: promo de ガイアの夜明け; TBS alterna entre señal viva y «配信再開までしばらくお待ちください»). Por eso ahora <b>Japan-Best.m3u prioriza alimentaciones 地上波/地デジ reales</b> y Tver queda solo como respaldo:
+<ul>
+<li><b>山形の地デジ (ISDB-T 1440×1080, mpeg2):</b> <code>tv-stream-test.daydreamer-json.cc</code> — NHK総合・山形 (JOJG), YTS 山形テレビ (ANN), テレビユー山形 (JNN), さくらんぼテレビ (FNN). Verificados contra la EPG de JCOM: «あさイチ» con cartel L de 東北後発地震注意情報, «モーニングショー», «ラヴィット!», «めざましテレビ» y noticias locales de Yamagata.</li>
+<li><b>東京キー局 por <code>mov3.co</code> (960×540, requiere Referer):</b> NHK G, NTV (ZIP! y CM 小林製薬 a las 9:05), TV Asahi (モーニングショー en directo, reloj 9:05), TBS (ラヴィット!, intermitente), Fuji (めざまし, ~45 min de retraso), TV Tokyo (intermitente: a ratos negro).</li>
+<li><b><code>coffee.linxei.biz.id</code> («Zhen Streamer», 1080p HEVC, 10 s por segmento):</b> NHK G/E, NTV, TV Asahi, Fuji, 読売テレビ, MBS, 関西テレビ, テレビ大阪, サンテレビ, ABC, KBS京都, TOKYO MX2 — en directo (reloj 8:49) pero el manifiesto devuelve 404 aleatoriamente; hay que reintentar.</li>
+<li><b>EPG:</b> todos los feeds anteriores se comprobaron contra <code>dbghelp/JCOM-TV-EPG</code> (horarios en UTC+0, convertidos a JST) entre las 08:15 y las 09:15 JST del 25/12/2026.</li>
+<li><b>Sin fuente 地デジ fiable:</b> TV Tokyo (solo mov3 intermitente; TVer es promo), NHK E (linxei inestable), TOKYO MX1 (sin éxito), 中京テレビ y 北海道テレビ (sin fuente). El relay <code>primehome</code> sigue devolviendo 403.</li>
+</ul>
 </div>
 
 <div class="kpi">
+<div><b>{sum(1 for r in rows if r['status'] == 'VERIFIED WORKING' and is_terrestrial(r['url']))}</b>verified 地デジ streams</div>
 <div><b>{sum(1 for r in rows if r['status'] == 'VERIFIED WORKING')}</b>verified working streams</div>
 <div><b>{sum(1 for r in rows if r['status'] != 'VERIFIED WORKING')}</b>working but unstable</div>
 <div><b>{len(per_key)}</b>channels with ≥1 working source</div>
-<div><b>{len([1 for k in PRIORITY if k in verified])}/6</b>priority channels working</div>
-<div><b>{len([1 for k in SECONDARY if k in verified])}/{len(SECONDARY)}</b>secondary targets working</div>
+<div><b>{len([1 for k in PRIORITY if verified.get(k)])}/6</b>priority channels verified</div>
+<div><b>{len([1 for k in SECONDARY if verified.get(k)])}/{len(SECONDARY)}</b>secondary targets verified</div>
 <div><b>{sum(1 for r in rows if r['s300'])}</b>streams passed 5-min test</div>
 </div>
 
@@ -918,10 +994,11 @@ Secondary regional targets (Tokyo MX, Kansai, Yomiuri, MBS, ABC, TV Osaka, Chuky
 <div class="box">
 <b>Notable findings</b>
 <ul>
-<li><b>TVer simulcast = best source.</b> The five commercial key stations are served at 720p/29.97 from <code>live-tver-simul-*.streaks.jp</code> with no login, no referer and no VPN from Paraguay. Frame checks confirmed TV Tokyo (WBS / テレ東 bug), TBS, NTV, TV Asahi and Fuji content. URLs are long-lived (published Oct 2026 in <code>dbghelp/Free-to-air-TV</code>, still valid Dec 2026), but they are session paths: if one dies, refresh sources with <code>Update-Playlist.py</code>.</li>
-<li><b><code>tv2.jptv.live</code> is not TV Tokyo.</b> The source playlist labels it “TV Tokyo (テレ東)”, but the video matched TBS’s broadcast frame-for-frame (same programme and graphics). It is kept as a TBS backup and excluded from TV Tokyo.</li>
-<li><b><code>ntv5.mov3.co</code> (NTV) is a silent placeholder.</b> It decodes 25fps H.264 but the picture is a frozen dark frame and audio is at −90 dB. Classified INCORRECT CHANNEL, excluded from playlists.</li>
-<li><b>TBS via <code>tbs5.mov3.co</code> is intermittent</b> (bad MPEG-TS timestamps at times; failed the 300s run). Use the TVer TBS stream.</li>
+<li><b>TVer = simulcast con pantallas de espera.</b> Medido a las 08:17–08:56 JST del 25/12/2026: NTV mostraba la tarjeta de 日テレNEWS24 («24時間ニュース配信中»), TV Asahi «次の番組開始までお待ちください», Fuji el sello FUJI/JOCX-DTV, TV Tokyo una promo de ガイアの夜明け (18:55/22:00) y TBS alternaba entre ラヴィット! en vivo y «配信再開までしばらくお待ちください». Se conservan como respaldo, no como fuente principal.</li>
+<li><b><code>tv2.jptv.live</code> = YTS 山形テレビ (no TV Tokyo ni TBS).</b> A las 08:42 JST su fotograma era idéntico al del stream YTS de daydreamer-json (misma noticia local de Yamagata y mismo reloj 8:42); antes coincidía con programas de la red ANN (モーニングショー). Se mapea a YTS.</li>
+<li><b><code>mov3.co</code> es un relay 地デジ intermitente.</b> A las 08:17–09:06 JST: NHK G (あさイチ, reloj 8:20 → ~45 min de retraso), Fuji (めざまし, ~45 min), TV Asahi (モーニングショー, reloj 9:05 → en directo), NTV (ZIP! y luego CM de 小林製薬 a las 9:05 → en directo, prueba de que lleva la señal completa con publicidad), TBS (ラヴィット!, a ratos corta), TV Tokyo (a ratos negro). A las 22:47 del 24/12 NTV estaba congelado y silencioso. Por eso se marca WORKING BUT UNSTABLE cuando el chequeo de contenido lo detecta.</li>
+<li><b><code>coffee.linxei.biz.id</code> («Zhen Streamer») = 1080p HEVC.</b> Lista completa con Tokyo, Kansai, BS y CS; segmentos de 10 s con extensiones falsas (.js/.css/.webp/.jpg) y <code>#EXT-X-PLAYLIST-TYPE:EVENT</code>. El manifiesto responde HTTP 404 de forma aleatoria (~50–70 % de los intentos); con reintentos se obtuvieron NHK G, NHK E, NTV, TV Asahi, Fuji, Kansai TV, MBS, テレビ大阪, 読売テレビ, サンテレビ, ABC, KBS京都 y TOKYO MX2, todos con contenido real verificado contra EPG (reloj 8:49). TBS, TV Tokyo, MX1, ABC/KBS a veces fallan incluso con 8 intentos. Es lo mejor en calidad cuando conecta, pero VLC puede necesitar varios intentos.</li>
+<li><b>daydreamer-json (ISDB-T Yamagata)</b> sirve NHK G (JOJG, 1440×1080 mpeg2 y HEVC 59.94), YTS (ANN), テレビユー山形 (JNN) y さくらんぼテレビ (FNN). Verificado con cartel L de 東北後発地震注意情報, «News イット! やまがた», «ラヴィット!» y noticias locales de Yamagata. Tiene páginas de mantenimiento ocasionales; su <code>assets/static/channels.json</code> muestra que NHK E y YBC están deshabilitados (hash 000…).</li>
 <li><b>primehome relay blocked.</b> <code>cdns.jp-primehome.com:8000</code> answers 200 for 112 URLs, but the redirector (<code>58.82.168.138:5002</code> / <code>103.248.105.3:5002</code>) returns 403 with empty <code>sign=</code> — needs a valid token/sign or a Japanese IP. This is why the Osaka/Nagoya/Hokkaido stations stayed unavailable.</li>
 <li><b>mov3.co requires a Referer.</b> Direct requests return 403; with <code>Referer: https://mov3.co/</code> they work. The playlists add <code>#EXTVLCOPT:http-referrer=https://mov3.co/</code> so VLC plays them.</li>
 <li><b>daydreamer-json.cc</b> segments use a <code>.json</code> extension. VLC plays the HEVC variant (<code>hevc/playlist.m3u8</code>, verified: 708 frames buffered, transcoded OK); the MPEG-2 variant (<code>master.m3u8</code>) gave only a few seconds in VLC although ffmpeg handles it for the full 5-minute test.</li>
@@ -994,12 +1071,13 @@ def main():
     content = load_json("content.json")
     st = load_json("stability.json")
     print("[6/6] building playlists + report ...")
-    rows, per_key, n_back, n_all, n_sm = build_outputs(cands, tests, content, st, quick)
+    rows, per_key, n_back, n_all, n_sm, n_terr = build_outputs(cands, tests, content, st, quick)
     build_report(cands, tests, content, st, quick, rows, per_key)
     def _count(fn):
         return sum(1 for l in open(os.path.join(BASE, fn), encoding="utf-8") if l.startswith("#EXTINF"))
     print(f"      Japan-Best.m3u   : {_count('Japan-Best.m3u')} channels")
     print(f"      Japan-Backup.m3u : {_count('Japan-Backup.m3u')} streams")
+    print(f"      Japan-Terrestrial: {_count('Japan-Terrestrial.m3u')} streams")
     print(f"      Japan-All.m3u    : {_count('Japan-All.m3u')} streams")
     print(f"      Japan-Smarters.m3u: {_count('Japan-Smarters.m3u')} channels")
     print(f"      Stream-Report.html regenerated")

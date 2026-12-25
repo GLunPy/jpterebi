@@ -10,26 +10,36 @@ Probado en: esta PC (Windows 11, conexión directa sin VPN) + VLC 3.0.24
    (o: VLC > Media > Abrir archivo > `Japan-Best.m3u`).
 3. En "Lista de reproducción" (Ctrl+L) elegí el canal:
 
-| Canal | Resolución | Fuente |
-|---|---|---|
-| NHK G (Tokyo) | 1440x1080 | 1080i ISDB-T |
-| NTV (Nippon TV) | 1280x720 | TVer |
-| TV Asahi | 1280x720 | TVer |
-| TBS TV | 1280x720 | TVer |
-| Fuji TV | 1280x720 | TVer |
-| TV Tokyo | 1280x720 | TVer |
+En el nombre de cada canal de `Japan-Best.m3u` dice la fuente:
+`[地デジ]` = señal terrestre real (emisión completa, con publicidad y
+programas locales); `[TVer]` = simulcast de TVer (puede mostrar pantalla
+de espera según el horario); `[inestable]` = funciona pero puede fallar.
 
-Y debajo: Sakuranbo TV / TV-U Yamagata / YTS (regionales de Yamagata),
-日テレNEWS24, 日テレNEWS, TBS NEWS DIG, MBSニュース, NHK World Premium,
-NHK WORLD-JAPAN, Weathernews LiVE, QVC, Shop Channel y canales FAST.
+| Canal | Resolución | Fuente (25/12/2026, 08:15–09:15 JST) |
+|---|---|---|
+| NHK G (Tokyo) | 1440x1080 HEVC | 地デジ 山形 (daydreamer-json, JOJG-DTV) |
+| NTV (Nippon TV) | 960x540 | 地デジ Tokio (mov3.co, ntv5) |
+| TV Asahi | 1080p HEVC | 地デジ (linxei/Zhen, inestable) — mov3.co tvasahi cuando está arriba |
+| TBS TV | 1280x720 | TVer (mov3 tbs5 y linxei intermitentes) |
+| Fuji TV | 1080p HEVC | 地デジ (linxei/Zhen, inestable) — mov3.co fujitv4 con ~45 min de retraso |
+| TV Tokyo | 1280x720 | TVer (promo) — mov3.co tvtokyo a ratos |
+
+Y debajo: Sakuranbo TV / TV-U Yamagata / YTS (regionales 地デジ de
+Yamagata), 関西テレビ, 読売テレビ, MBS, ABC, テレビ大阪, KBS京都, NHK Eテレ,
+TOKYO MX2 (linxei, inestables), 日テレNEWS24, 日テレNEWS, TBS NEWS DIG,
+MBSニュース, NHK World Premium, NHK WORLD-JAPAN, Weathernews LiVE, QVC,
+Shop Channel y canales FAST.
+
+**Si buscás solo 地上波/地デジ:** abrí `Japan-Terrestrial.m3u` (sin TVer).
 
 ### Archivos
 
 | Archivo | Qué es |
 |---|---|
-| `Japan-Best.m3u` | 1 mejor stream verificado por canal (34 canales). |
-| `Japan-Backup.m3u` | fuentes alternativas verificadas (10 streams). |
-| `Japan-All.m3u` | todos los streams que funcionan (46), incluye los inestables marcados con `[WORKING BUT UNSTABLE]`. |
+| `Japan-Best.m3u` | 1 mejor stream por canal (44 canales), priorizando 地デジ sobre TVer. |
+| `Japan-Terrestrial.m3u` | solo feeds 地上波/地デジ reales, sin TVer (19 streams). |
+| `Japan-Backup.m3u` | fuentes alternativas (11 streams). |
+| `Japan-All.m3u` | todos los streams que funcionan (55), con estado en la etiqueta (`[WORKING BUT UNSTABLE]`, etc.). |
 | `Japan-Smarters.m3u` | espejo de `Japan-Best.m3u` para IPTV Smarters Pro (ver nota abajo). |
 | `Stream-Report.html` | informe completo (resolución, codecs, pruebas, estabilidad, timestamp de verificación, etc.). |
 | `Update-Playlist.py` | script que refresca todo. |
@@ -43,19 +53,36 @@ NHK WORLD-JAPAN, Weathernews LiVE, QVC, Shop Channel y canales FAST.
 - No hace falta VPN para los canales de `Japan-Best.m3u`.
 - Si un canal no arranca a la primera, esperá 5-10 segundos o
   cambiá a la fuente de `Japan-Backup.m3u`.
-- Los feeds TVer (NTV, TV Asahi, TBS, Fuji, TV Tokyo) son la emisión
-  simultánea oficial y gratuita de cada cadena; las URLs son rutas de
-  sesión: si alguna deja de funcionar, corré el actualizador.
+- Los feeds TVer son la emisión simultánea oficial y gratuita, pero
+  **fuera del horario de simultáneo muestran pantallas de espera** (NTV:
+  tarjeta de 日テレNEWS24; TV Asahi: «次の番組開始までお待ちください»; Fuji:
+  sello de emisora; TV Tokyo: promo). Medido el 25/12/2026 a las
+  08:17–08:56 JST. Por eso ya no son la fuente principal.
+- `Japan-Terrestrial.m3u` y las entradas `[地デジ]` usan relays reales:
+  - `tv-stream-test.daydreamer-json.cc` (山形 ISDB-T, 1440×1080): NHK G
+    JOJG, YTS (ANN), テレビユー山形 (JNN), さくらんぼテレビ (FNN). Verificado
+    contra la EPG de JCOM (あさイチ con cartel L de 東北後発地震注意情報,
+    モーニングショー, ラヴィット!, めざましテレビ, noticias locales).
+  - `mov3.co` (Tokio, 960×540, necesita Referer; ya viene en el M3U):
+    NHK G, NTV, TV Asahi, TBS, Fuji, TV Tokyo. A veces queda congelado y
+    silencioso (placeholder) unos minutos y vuelve; algunos canales
+    (NHK G, Fuji) van con ~45 min de retraso, TV Asahi y NTV en directo.
+  - `coffee.linxei.biz.id` («Zhen Streamer», 1080p HEVC): NHK G/E, NTV,
+    TV Asahi, Fuji, 読売テレビ, MBS, 関西テレビ, テレビ大阪, サンテレビ, ABC,
+    KBS京都, TOKYO MX2. El manifiesto devuelve 404 al azar (~50 %): si no
+    abre, probá de nuevo o usá otra fuente.
+  - `tv2.jptv.live` = YTS 山形テレビ (no TV Tokyo ni TBS: su fotograma era
+    idéntico al YTS de daydreamer-json).
 - NHK G (1440x1080) viene de una captura ISDB-T de Yamagata (JOJG-DTV,
   misma programación nacional que NHK G Tokio con desconexiones locales).
   Es HEVC 59.94fps: si tu PC no puede con 1080p60, usá la versión
   960x540 de `Japan-Backup.m3u` (nhk4.mov3.co).
-- El link "TBS (relay)" de `Japan-Backup.m3u` es tv2.jptv.live: en la
-  fuente figuraba como "TV Tokyo", pero la imagen verificada es TBS.
-- El link ntv5.mov3.co ("日本テレビ") NO se usa: es un placeholder
-  congelado y silencioso (por eso NTV solo tiene la fuente TVer).
+- El link de `Japan-Backup.m3u` que apunta a tv2.jptv.live es YTS 山形テレビ.
+- ntv5.mov3.co (日本テレビ) funciona de día (ZIP! y publicidad a las 9:05)
+  pero a las 22:47 del 24/12 estaba congelado y silencioso: por eso puede
+  aparecer como `[inestable]`.
 - IPTV Smarters Pro (Android / Fire Stick): cargá `Japan-Smarters.m3u`, no
-  `Japan-Best.m3u`. Es el mismo listado (34 canales, mismas URLs) pero con
+  `Japan-Best.m3u`. Es el mismo listado (44 canales, mismas URLs) pero con
   el formato que Smarters acepta: BOM UTF-8, sin línea de comentario
   después de `#EXTM3U`, nombres y grupos solo en ASCII, sin `&` ni
   entidades HTML (`&amp;`), sin atributos vacíos, y la URL de GSTV con
@@ -131,7 +158,35 @@ Requisitos para actualizar: Python 3.9+, curl, ffmpeg/ffprobe en el PATH
 (esta PC ya los tiene). VLC no es necesario para actualizar.
 Tiempo típico: 2-4 minutos si no hay que re-testear todo.
 
-## 3. Resultado de la verificación (2026-12-24)
+## 3. Resultado de la verificación
+
+### 25/12/2026, 08:15–09:15 JST (fuera de prime time) — foco 地上波/地デジ
+
+- **TVer mostró pantallas de espera** en la mayoría de los canales a esa
+  hora (NTV→tarjeta 日テレNEWS24; TV Asahi→«次の番組開始までお待ちください»;
+  Fuji→sello emisora; TV Tokyo→promo ガイアの夜明け; TBS alternó entre
+  ラヴィット! y «配信再開までしばらくお待ちください»). Se conservan como respaldo.
+- **Nuevos feeds 地デジ verificados contra la EPG japonesa (JCOM, 25/12/2026
+  08:15–09:15 JST):**
+  - `daydreamer-json.cc` (山形, 1440×1080 mpeg2/HEVC): NHK G JOJG (あさイチ +
+    cartel L 東北後発地震注意情報), さくらんぼテレビ (めざましテレビ),
+    テレビユー山形 (ラヴィット!), YTS (モーニングショー / noticias locales).
+  - `mov3.co` (960×540): NHK G, NTV (ZIP! + CM 小林製薬 9:05), TV Asahi
+    (モーニングショー, reloj 9:05 en directo), TBS (ラヴィット!), Fuji (~45 min
+    de retraso), TV Tokyo (a ratos). Se congelan/silencian por momentos.
+  - `coffee.linxei.biz.id` («Zhen Streamer», 1080p HEVC, 10 s/segmento):
+    NHK G, NHK E, NTV, TV Asahi, Fuji, 関西テレビ, 読売テレビ, MBS, ABC,
+    テレビ大阪, サンテレビ, KBS京都, TOKYO MX2 — en directo (reloj 8:49),
+    pero con 404 aleatorio en el manifiesto (~50 %: hay que reintentar).
+  - `tv2.jptv.live` = YTS 山形テレビ (mismo fotograma que YTS de daydreamer).
+- **24/12/2026, 22:47–23:20 JST (noche):** mov3 NTV estaba congelado y
+  silencioso; TVer NTV/Asahi/Fuji/Tokyo en pantalla de espera; TBS TVer vivo.
+- **Sin 地デジ estable:** TV Tokyo (solo mov3 intermitente), TOKYO MX1,
+  中京テレビ, 北海道テレビ. primehome sigue en 403.
+- Fuente de EPG usada: `dbghelp/JCOM-TV-EPG` (`jcom.xml`); ojo que sus
+  horarios vienen en **UTC+0** (hay que sumar 9 h para JST).
+
+### 24/12/2026 (verificación original)
 
 - 6/6 canales prioritarios de Tokio funcionando sin VPN:
   NHK G (1080i, 1440x1080, mpeg2/HEVC) y NTV, TV Asahi, TBS, Fuji,
@@ -165,6 +220,7 @@ Tiempo típico: 2-4 minutos si no hay que re-testear todo.
 | Ruta | Contenido |
 |---|---|
 | `Japan-Best.m3u` | listas listas para VLC |
+| `Japan-Terrestrial.m3u` | solo 地デジ (sin TVer) |
 | `Japan-Backup.m3u` | |
 | `Japan-All.m3u` | |
 | `Japan-Smarters.m3u` | mismo contenido que `Japan-Best.m3u` en formato IPTV Smarters Pro |

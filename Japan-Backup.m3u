@@ -1,25 +1,19 @@
 #EXTM3U
-# Japanese-IPTV — Japan-Backup.m3u — generated 2026-12-24 11:40:40 — Update-Playlist.py v1.0
+# Japanese-IPTV — Japan-Backup.m3u — generated 2026-12-24 21:18:03 — Update-Playlist.py v1.0
 #EXTINF:-1 tvg-id="JOAKDTV.jp" tvg-name="NHK G (Tokyo)" tvg-logo="https://i.imgur.com/fAZ2BEZ.png" group-title="地上波・キー局",NHK G (Tokyo) — NHK総合
 https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/master.m3u8
 #EXTINF:-1 tvg-id="JOAKDTV.jp" tvg-name="NHK G (Tokyo)" tvg-logo="https://i.imgur.com/fAZ2BEZ.png" group-title="地上波・キー局",NHK G (Tokyo) — NHK総合
-#EXTVLCOPT:http-referrer=https://mov3.co/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
-https://nhk4.mov3.co/hls/nhk.m3u8
+https://coffee.linxei.biz.id/stream/jp/f43c84e97fe14a66/stream-output.m3u8?mode=hls
+#EXTINF:-1 tvg-id="JOAXDTV.jp" tvg-name="NTV (Nippon TV)" tvg-logo="https://i.imgur.com/ecbM7QS.png" group-title="地上波・キー局",NTV (Nippon TV) — 日本テレビ
+https://coffee.linxei.biz.id/stream/jp/ae6184e2eb93cf9e/stream-output.m3u8?mode=hls
+#EXTINF:-1 tvg-id="JOAXDTV.jp" tvg-name="NTV (Nippon TV)" tvg-logo="https://i.imgur.com/ecbM7QS.png" group-title="地上波・キー局",NTV (Nippon TV) — 日本テレビ
+https://live-tver-simul-ntv.streaks.jp/938232e586b34196b704a5839663984b/cb593b5eafbb4645907e979d757e1dd5/manifest_1.m3u8
 #EXTINF:-1 tvg-id="JOEXDTV.jp" tvg-name="TV Asahi" tvg-logo="https://i.imgur.com/5XnMfcR.png" group-title="地上波・キー局",TV Asahi — テレビ朝日
-#EXTVLCOPT:http-referrer=https://mov3.co/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
-https://tvasahi.mov3.co/hls/tvasahi.m3u8
-#EXTINF:-1 tvg-id="JORXDTV.jp" tvg-name="TBS TV" tvg-logo="https://i.imgur.com/jIZ9TlO.png" group-title="地上波・キー局",TBS TV — TBSテレビ
-https://tv2.jptv.live/hls/main.m3u8
+https://live-tver-simul-ex.streaks.jp/498c4512f66846f1b0a5a3320ee035c3/ce98cb0b48994b50a76dba08ea894e24/manifest_1.m3u8
 #EXTINF:-1 tvg-id="JOCXDTV.jp" tvg-name="Fuji TV" tvg-logo="https://i.imgur.com/epJYc7P.png" group-title="地上波・キー局",Fuji TV — フジテレビ
-#EXTVLCOPT:http-referrer=https://mov3.co/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
-https://fujitv4.mov3.co/hls/fujitv.m3u8
-#EXTINF:-1 tvg-id="JOTXDTV.jp" tvg-name="TV Tokyo" tvg-logo="https://i.imgur.com/U8jBxEi.png" group-title="地上波・キー局",TV Tokyo — テレビ東京
-#EXTVLCOPT:http-referrer=https://mov3.co/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
-https://tvtokyo.mov3.co/hls/tvtokyo.m3u8
+https://live-tver-simul-cx.streaks.jp/a78ebf1910144ba287907ec691bdc863/4817bf371f214463a3609e17a365f098/manifest_1.m3u8
+#EXTINF:-1 tvg-id="JOYJDTV.jp" tvg-name="YTS Yamagata TV" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7FE6-071-400x400.png" group-title="地上波・地方 (山形)",YTS Yamagata TV — 山形テレビ
+https://tv2.jptv.live/hls/main.m3u8
 #EXTINF:-1 tvg-id="NHKWorldJapan.jp" tvg-name="NHK WORLD-JAPAN" tvg-logo="https://i.imgur.com/Mhw1Ihk.png" group-title="NHKワールド",NHK WORLD-JAPAN — NHK WORLD JAPAN
 https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8
 #EXTINF:-1 tvg-id="NHKWorldJapan.jp" tvg-name="NHK WORLD-JAPAN" tvg-logo="" group-title="NHKワールド",NHK WORLD-JAPAN — NHK WORLD JAPAN
