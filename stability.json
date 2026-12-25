@@ -1,17 +1,5 @@
 {
  "7fb31bd957": {
-  "s60": {
-   "seconds_requested": 60,
-   "frames": 1500,
-   "out_s": 60.0,
-   "wall_s": 51.2,
-   "rc": 0,
-   "stalls": 0,
-   "max_gap_s": 0.0,
-   "warn_lines": 0,
-   "warn_sample": [],
-   "ratio": 1.0
-  },
   "s300": {
    "seconds_requested": 300,
    "frames": 7500,
@@ -25,21 +13,16 @@
     "[https @ 000001c0df4a9a00] Error reading HTTP response: End of file"
    ],
    "ratio": 1.0
+  },
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 57.3,
+   "ratio": 1.0
   }
  },
  "249f856e39": {
-  "s60": {
-   "seconds_requested": 60,
-   "frames": 1500,
-   "out_s": 60.0,
-   "wall_s": 55.5,
-   "rc": 0,
-   "stalls": 0,
-   "max_gap_s": 0.0,
-   "warn_lines": 0,
-   "warn_sample": [],
-   "ratio": 1.0
-  },
   "s300": {
    "seconds_requested": 300,
    "frames": 7500,
@@ -53,21 +36,16 @@
     "[https @ 000001e9709e7180] Error reading HTTP response: End of file"
    ],
    "ratio": 1.0
+  },
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 60.7,
+   "ratio": 1.0
   }
  },
  "d2515d7b9e": {
-  "s60": {
-   "seconds_requested": 60,
-   "frames": 1500,
-   "out_s": 60.0,
-   "wall_s": 58.7,
-   "rc": 0,
-   "stalls": 0,
-   "max_gap_s": 0.0,
-   "warn_lines": 0,
-   "warn_sample": [],
-   "ratio": 1.0
-  },
   "s300": {
    "seconds_requested": 300,
    "frames": 7500,
@@ -82,35 +60,25 @@
     "[https @ 0000021e6ccee8c0] Error reading HTTP response: End of file"
    ],
    "ratio": 1.0
+  },
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 61.9,
+   "ratio": 1.0
   }
  },
  "47fcfb80c0": {
   "s60": {
-   "seconds_requested": 60,
-   "frames": 1500,
+   "seconds": 60,
    "out_s": 60.0,
-   "wall_s": 60.3,
-   "rc": 0,
-   "stalls": 0,
-   "max_gap_s": 0.0,
-   "warn_lines": 0,
-   "warn_sample": [],
+   "frames": 1500,
+   "wall_s": 55.7,
    "ratio": 1.0
   }
  },
  "49b7219098": {
-  "s60": {
-   "seconds_requested": 60,
-   "frames": 1500,
-   "out_s": 60.0,
-   "wall_s": 61.8,
-   "rc": 0,
-   "stalls": 0,
-   "max_gap_s": 0.0,
-   "warn_lines": 0,
-   "warn_sample": [],
-   "ratio": 1.0
-  },
   "s300": {
    "seconds_requested": 300,
    "frames": 7481,
@@ -125,25 +93,16 @@
     "Last message repeated 1 times"
    ],
    "ratio": 1.0
+  },
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 62.1,
+   "ratio": 1.0
   }
  },
  "8cd03576ed": {
-  "s60": {
-   "seconds_requested": 60,
-   "frames": 3597,
-   "out_s": 60.01,
-   "wall_s": 64.2,
-   "rc": 0,
-   "stalls": 0,
-   "max_gap_s": 0.0,
-   "warn_lines": 21,
-   "warn_sample": [
-    "[mov,mp4,m4a,3gp,3g2,mj2 @ 000001fb4e356d40] Found duplicated MOOV Atom. Skipped it",
-    "[in#0/hls @ 000001fb4bfa8980] Could not find codec parameters for stream 2 (Video: mpeg2video ([2][0][0][0] / 0x0002), none(tv)): unspecified size",
-    "Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options"
-   ],
-   "ratio": 1.0
-  },
   "s300": {
    "seconds_requested": 300,
    "frames": 17983,
@@ -159,129 +118,70 @@
     "Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options"
    ],
    "ratio": 1.0
+  },
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.01,
+   "frames": 3597,
+   "wall_s": 64.8,
+   "ratio": 1.0
   }
  },
  "93347d5e2c": {
   "s60": {
-   "seconds_requested": 60,
-   "frames": 1799,
+   "seconds": 60,
    "out_s": 60.03,
-   "wall_s": 64.7,
-   "rc": 0,
-   "stalls": 0,
-   "max_gap_s": 0.0,
-   "warn_lines": 21,
-   "warn_sample": [
-    "[in#0/hls @ 000002762fe963c0] Could not find codec parameters for stream 3 (Video: h264 (avc1 / 0x31637661), none(tv, smpte170m), 640x360, 524 kb/s): unspecified pixel format",
-    "Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options",
-    "[in#0/hls @ 000002762fe963c0] Could not find codec parameters for stream 4 (Video: h264 (avc1 / 0x31637661), none(tv, smpte170m), 960x540, 1117 kb/s): unspecified pixel format"
-   ],
+   "frames": 1799,
+   "wall_s": 53.1,
    "ratio": 1.0
   }
  },
  "0a8a3bbe3d": {
   "s60": {
-   "seconds_requested": 60,
-   "frames": 1799,
+   "seconds": 60,
    "out_s": 60.03,
-   "wall_s": 65.0,
-   "rc": 0,
-   "stalls": 0,
-   "max_gap_s": 0.0,
-   "warn_lines": 2,
-   "warn_sample": [
-    "mime type is not rfc8216 compliant",
-    "[aac @ 0000028ece86ee80] Packet corrupt (stream = 0, dts = NOPTS)."
-   ],
+   "frames": 1799,
+   "wall_s": 60.9,
    "ratio": 1.0
   }
  },
  "55edb3b33f": {
   "s60": {
-   "seconds_requested": 60,
-   "frames": 1797,
+   "seconds": 60,
    "out_s": 60.03,
-   "wall_s": 67.0,
-   "rc": 0,
-   "stalls": 0,
-   "max_gap_s": 0.0,
-   "warn_lines": 20,
-   "warn_sample": [
-    "[in#0/hls @ 0000023c6e54e480] Could not find codec parameters for stream 2 (Video: h264 (avc1 / 0x31637661), none(tv, smpte170m), 384x216, 277 kb/s): unspecified pixel format",
-    "Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options",
-    "[in#0/hls @ 0000023c6e54e480] Could not find codec parameters for stream 3 (Video: h264 (avc1 / 0x31637661), none(tv, smpte170m), 640x360, 491 kb/s): unspecified pixel format"
-   ],
+   "frames": 1799,
+   "wall_s": 56.2,
    "ratio": 1.0
   }
  },
  "23a4d039ce": {
   "s60": {
-   "seconds_requested": 60,
-   "frames": 598,
-   "out_s": 19.99,
-   "wall_s": 27.3,
-   "rc": 0,
-   "stalls": 0,
-   "max_gap_s": 0.0,
-   "warn_lines": 14,
-   "warn_sample": [
-    "[mpegts @ 0000019543c63d00] PES packet size mismatch",
-    "[mpegts @ 0000019543c63d00] Packet corrupt (stream = 1, dts = 106604669).",
-    "[in#0/hls @ 00000195410261c0] Packet corrupt (stream = 5, dts = 106604669)."
-   ],
-   "ratio": 0.333
+   "seconds": 60,
+   "out_s": 60.03,
+   "frames": 1799,
+   "wall_s": 62.1,
+   "ratio": 1.0
   }
  },
  "df911a2f5e": {
   "s60": {
-   "seconds_requested": 60,
-   "frames": 597,
-   "out_s": 19.92,
-   "wall_s": 105.5,
-   "rc": 1,
-   "stalls": 0,
-   "max_gap_s": 0.0,
-   "warn_lines": 5414,
-   "warn_sample": [
-    "[mpegts @ 0000020ab0535b40] PES packet size mismatch",
-    "[mpegts @ 0000020ab0535b40] Packet corrupt (stream = 1, dts = 4933934).",
-    "[in#0/hls @ 0000020aae2ee040] Packet corrupt (stream = 4, dts = 4930931)."
-   ],
-   "ratio": 0.332
+   "seconds": 60,
+   "out_s": 60.03,
+   "frames": 1799,
+   "wall_s": 63.6,
+   "ratio": 1.0
   }
  },
  "e26252618e": {
   "s60": {
-   "seconds_requested": 60,
-   "frames": 1799,
+   "seconds": 60,
    "out_s": 60.03,
-   "wall_s": 66.0,
-   "rc": 0,
-   "stalls": 0,
-   "max_gap_s": 0.0,
-   "warn_lines": 1,
-   "warn_sample": [
-    "mime type is not rfc8216 compliant"
-   ],
+   "frames": 1799,
+   "wall_s": 65.6,
    "ratio": 1.0
   }
  },
  "925bb01aa0": {
-  "s60": {
-   "seconds_requested": 60,
-   "frames": 3597,
-   "out_s": 60.01,
-   "wall_s": 64.7,
-   "rc": 0,
-   "stalls": 0,
-   "max_gap_s": 0.0,
-   "warn_lines": 2,
-   "warn_sample": [
-    "[mov,mp4,m4a,3gp,3g2,mj2 @ 00000240e8976c00] Found duplicated MOOV Atom. Skipped it",
-    "Last message repeated 17 times"
-   ],
-   "ratio": 1.0
-  },
   "s300": {
    "seconds_requested": 300,
    "frames": 17983,
@@ -296,133 +196,70 @@
     "Last message repeated 86 times"
    ],
    "ratio": 1.0
+  },
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.01,
+   "frames": 3597,
+   "wall_s": 65.4,
+   "ratio": 1.0
   }
  },
  "f63c6b5164": {
   "s60": {
-   "seconds_requested": 60,
-   "frames": 1799,
+   "seconds": 60,
    "out_s": 60.03,
-   "wall_s": 59.3,
-   "rc": 0,
-   "stalls": 0,
-   "max_gap_s": 0.0,
-   "warn_lines": 7,
-   "warn_sample": [
-    "[in#0/hls @ 00000258209c6540] Stream #20: not enough frames to estimate rate; consider increasing probesize",
-    "[in#0/hls @ 00000258209c6540] Could not find codec parameters for stream 20 (Video: h264 ([27][0][0][0] / 0x001B), none): unspecified size",
-    "Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options"
-   ],
+   "frames": 1799,
+   "wall_s": 60.9,
    "ratio": 1.0
   }
  },
  "b6a531d81e": {
   "s60": {
-   "seconds_requested": 60,
-   "frames": 1799,
+   "seconds": 60,
    "out_s": 60.03,
-   "wall_s": 62.5,
-   "rc": 0,
-   "stalls": 0,
-   "max_gap_s": 0.0,
-   "warn_lines": 12,
-   "warn_sample": [
-    "[mov,mp4,m4a,3gp,3g2,mj2 @ 000002189d3cb100] Packet corrupt (stream = 0, dts = 56723252586).",
-    "[NULL @ 000002189d5bb280] Invalid NAL unit size (6395 > 4955).",
-    "[NULL @ 000002189d5bb280] missing picture in access unit with size 4981"
-   ],
+   "frames": 1799,
+   "wall_s": 63.1,
    "ratio": 1.0
   }
  },
  "942ae28d7f": {
   "s60": {
-   "seconds_requested": 60,
-   "frames": 3597,
+   "seconds": 60,
    "out_s": 60.01,
-   "wall_s": 64.1,
-   "rc": 0,
-   "stalls": 0,
-   "max_gap_s": 0.0,
-   "warn_lines": 4,
-   "warn_sample": [
-    "[mov,mp4,m4a,3gp,3g2,mj2 @ 000002238bdb6000] Packet corrupt (stream = 0, dts = 12404672).",
-    "[in#0/hls @ 0000022389bb5e40] Packet corrupt (stream = 0, dts = 12404672).",
-    "[mov,mp4,m4a,3gp,3g2,mj2 @ 0000022389c846c0] Found duplicated MOOV Atom. Skipped it"
-   ],
+   "frames": 3597,
+   "wall_s": 63.9,
    "ratio": 1.0
   }
  },
  "4a6b93031f": {
   "s60": {
-   "seconds_requested": 60,
-   "frames": 1799,
+   "seconds": 60,
    "out_s": 60.03,
-   "wall_s": 63.5,
-   "rc": 0,
-   "stalls": 0,
-   "max_gap_s": 0.0,
-   "warn_lines": 19,
-   "warn_sample": [
-    "[in#0/hls @ 000002d629486400] Could not find codec parameters for stream 5 (Video: h264 (avc1 / 0x31637661), none, 640x360, 549 kb/s): unspecified pixel format",
-    "Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options",
-    "[in#0/hls @ 000002d629486400] Could not find codec parameters for stream 6 (Video: h264 (avc1 / 0x31637661), none, 320x180, 211 kb/s): unspecified pixel format"
-   ],
+   "frames": 1799,
+   "wall_s": 62.2,
    "ratio": 1.0
   }
  },
  "ee442fea75": {
   "s60": {
-   "seconds_requested": 60,
-   "frames": 1500,
+   "seconds": 60,
    "out_s": 60.0,
-   "wall_s": 62.5,
-   "rc": 0,
-   "stalls": 0,
-   "max_gap_s": 0.0,
-   "warn_lines": 7,
-   "warn_sample": [
-    "[in#0/hls @ 0000021c0b059280] Stream #8: not enough frames to estimate rate; consider increasing probesize",
-    "[in#0/hls @ 0000021c0b059280] Could not find codec parameters for stream 8 (Video: h264 ([27][0][0][0] / 0x001B), none): unspecified size",
-    "Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options"
-   ],
+   "frames": 1500,
+   "wall_s": 63.1,
    "ratio": 1.0
   }
  },
  "485b6ccf7d": {
   "s60": {
-   "seconds_requested": 60,
-   "frames": 1799,
+   "seconds": 60,
    "out_s": 60.03,
-   "wall_s": 69.7,
-   "rc": 0,
-   "stalls": 0,
-   "max_gap_s": 0.0,
-   "warn_lines": 24,
-   "warn_sample": [
-    "[in#0/hls @ 0000021dd45b8280] Could not find codec parameters for stream 3 (Video: h264 (avc1 / 0x31637661), none, 1280x720, 960 kb/s): unspecified pixel format",
-    "Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options",
-    "[in#0/hls @ 0000021dd45b8280] Could not find codec parameters for stream 4 (Video: h264 (avc1 / 0x31637661), none, 1280x720, 1911 kb/s): unspecified pixel format"
-   ],
+   "frames": 1799,
+   "wall_s": 67.7,
    "ratio": 1.0
   }
  },
  "0bfa9258c5": {
-  "s60": {
-   "seconds_requested": 60,
-   "frames": 3597,
-   "out_s": 60.01,
-   "wall_s": 61.8,
-   "rc": 0,
-   "stalls": 0,
-   "max_gap_s": 0.0,
-   "warn_lines": 21,
-   "warn_sample": [
-    "[mov,mp4,m4a,3gp,3g2,mj2 @ 000001d43130d740] Found duplicated MOOV Atom. Skipped it",
-    "[in#0/hls @ 000001d42f2592c0] Could not find codec parameters for stream 2 (Video: mpeg2video ([2][0][0][0] / 0x0002), none(tv)): unspecified size",
-    "Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options"
-   ],
-   "ratio": 1.0
-  },
   "s300": {
    "seconds_requested": 300,
    "frames": 17983,
@@ -438,53 +275,34 @@
     "Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options"
    ],
    "ratio": 1.0
+  },
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.01,
+   "frames": 3597,
+   "wall_s": 62.2,
+   "ratio": 1.0
   }
  },
  "f6ad99e696": {
   "s60": {
-   "seconds_requested": 60,
-   "frames": 1800,
+   "seconds": 60,
    "out_s": 60.0,
-   "wall_s": 63.4,
-   "rc": 0,
-   "stalls": 0,
-   "max_gap_s": 0.0,
-   "warn_lines": 0,
-   "warn_sample": [],
+   "frames": 1800,
+   "wall_s": 67.8,
    "ratio": 1.0
   }
  },
  "b0a6797a9b": {
   "s60": {
-   "seconds_requested": 60,
-   "frames": 1800,
+   "seconds": 60,
    "out_s": 60.0,
-   "wall_s": 66.4,
-   "rc": 0,
-   "stalls": 0,
-   "max_gap_s": 0.0,
-   "warn_lines": 0,
-   "warn_sample": [],
+   "frames": 1800,
+   "wall_s": 64.0,
    "ratio": 1.0
   }
  },
  "783749f575": {
-  "s60": {
-   "seconds_requested": 60,
-   "frames": 3595,
-   "out_s": 60.01,
-   "wall_s": 60.6,
-   "rc": 0,
-   "stalls": 0,
-   "max_gap_s": 0.0,
-   "warn_lines": 96,
-   "warn_sample": [
-    "[NULL @ 00000231e426f940] non-existing PPS 0 referenced",
-    "Last message repeated 3 times",
-    "[h264 @ 00000231e4d3fa40] non-existing PPS 0 referenced"
-   ],
-   "ratio": 1.0
-  },
   "s300": {
    "seconds_requested": 300,
    "frames": 17981,
@@ -500,61 +318,33 @@
     "[h264 @ 000002a156ac1380] non-existing PPS 0 referenced"
    ],
    "ratio": 1.0
+  },
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.01,
+   "frames": 3595,
+   "wall_s": 63.7,
+   "ratio": 1.0
   }
  },
  "01bb1b0039": {
   "s60": {
-   "seconds_requested": 60,
+   "seconds": 60,
+   "out_s": 60.0,
    "frames": 1500,
-   "out_s": 60.04,
-   "wall_s": 62.2,
-   "rc": 0,
-   "stalls": 0,
-   "max_gap_s": 0.0,
-   "warn_lines": 17,
-   "warn_sample": [
-    "[in#0/hls @ 0000022eaa206540] Could not find codec parameters for stream 0 (Video: h264 ([27][0][0][0] / 0x001B), none): unspecified size",
-    "Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options",
-    "[in#0/hls @ 0000022eaa206540] Could not find codec parameters for stream 1 (Audio: aac ([15][0][0][0] / 0x000F), 0 channels, fltp): unspecified sample rate"
-   ],
-   "ratio": 1.001
+   "wall_s": 58.7,
+   "ratio": 1.0
   }
  },
  "aba007ed2d": {
   "s60": {
-   "seconds_requested": 60,
-   "frames": 1500,
-   "out_s": 60.0,
-   "wall_s": 63.5,
-   "rc": 0,
-   "stalls": 0,
-   "max_gap_s": 0.0,
-   "warn_lines": 7,
-   "warn_sample": [
-    "[in#0/hls @ 000001cef37d62c0] Stream #8: not enough frames to estimate rate; consider increasing probesize",
-    "[in#0/hls @ 000001cef37d62c0] Could not find codec parameters for stream 8 (Video: h264 ([27][0][0][0] / 0x001B), none): unspecified size",
-    "Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options"
-   ],
-   "ratio": 1.0
+   "seconds": 60,
+   "out_s": 0,
+   "frames": 0,
+   "ratio": 0
   }
  },
  "697b44a673": {
-  "s60": {
-   "seconds_requested": 60,
-   "frames": 1799,
-   "out_s": 60.03,
-   "wall_s": 68.3,
-   "rc": 0,
-   "stalls": 0,
-   "max_gap_s": 0.0,
-   "warn_lines": 16,
-   "warn_sample": [
-    "[in#0/hls @ 000001c7d0b96400] Could not find codec parameters for stream 4 (Video: h264 (avc1 / 0x31637661), none(tv, bt709), 1280x720, 1495 kb/s): unspecified pixel format",
-    "Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options",
-    "[in#0/hls @ 000001c7d0b96400] Could not find codec parameters for stream 5 (Video: h264 (avc1 / 0x31637661), none(tv, bt709), 640x360, 951 kb/s): unspecified pixel format"
-   ],
-   "ratio": 1.0
-  },
   "s300": {
    "seconds_requested": 300,
    "frames": 8992,
@@ -570,59 +360,34 @@
     "[NULL @ 000002af1eda5300] missing picture in access unit with size 626"
    ],
    "ratio": 1.0
+  },
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.03,
+   "frames": 1799,
+   "wall_s": 67.8,
+   "ratio": 1.0
   }
  },
  "696f07034f": {
   "s60": {
-   "seconds_requested": 60,
-   "frames": 1500,
+   "seconds": 60,
    "out_s": 60.0,
-   "wall_s": 63.9,
-   "rc": 0,
-   "stalls": 0,
-   "max_gap_s": 0.0,
-   "warn_lines": 2,
-   "warn_sample": [
-    "[in#0/hls @ 000002c385c363c0] keepalive request failed for 'https://cdn-uw2-prod.tsv2.amagi.tv/beacon?streamId=amg01076-lightningintern-lightningnowrock-rakutenjp&variant=1920x1080_4716800_25&n=4540077&rp=https%3A%2F%2Famg01076-lightningintern-lightningnowrock-rakutenjp-0yps7.amagi.tv%2Fplaylist1080_4540077.ts&sessionId=a00b36ad-0074-4c64-85da-60ea0a79450c' with error: 'Invalid argument' when opening url, retrying with new connection",
-    "[in#0/hls @ 000002c385c363c0] keepalive request failed for 'https://cdn-uw2-prod.tsv2.amagi.tv/beacon?streamId=amg01076-lightningintern-lightningnowrock-rakutenjp&variant=1920x1080_4716800_25&n=4540082&rp=https%3A%2F%2Famg01076-lightningintern-lightningnowrock-rakutenjp-0yps7.amagi.tv%2Fplaylist1080_4540082.ts&sessionId=a00b36ad-0074-4c64-85da-60ea0a79450c' with error: 'Invalid argument' when opening url, retrying with new connection"
-   ],
+   "frames": 1500,
+   "wall_s": 57.6,
    "ratio": 1.0
   }
  },
  "41d9679e4b": {
   "s60": {
-   "seconds_requested": 60,
-   "frames": 1500,
+   "seconds": 60,
    "out_s": 60.0,
-   "wall_s": 64.0,
-   "rc": 0,
-   "stalls": 0,
-   "max_gap_s": 0.0,
-   "warn_lines": 2,
-   "warn_sample": [
-    "[in#0/hls @ 0000020f01b97780] keepalive request failed for 'https://cdn-uw2-prod.tsv2.amagi.tv/beacon?streamId=amg01076-lightningintern-lightning-now90s00s-rakutenjp&variant=1920x1080_4716800_25&n=746120&rp=https%3A%2F%2Famg01076-lightningintern-lightning-now90s00s-rakutenjp-x22eq.amagi.tv%2Fplaylist1080_746120.ts&sessionId=955d0ae9-2cec-4c0d-b395-45f10c0b29c9' with error: 'Invalid argument' when opening url, retrying with new connection",
-    "[in#0/hls @ 0000020f01b97780] keepalive request failed for 'https://cdn-uw2-prod.tsv2.amagi.tv/beacon?streamId=amg01076-lightningintern-lightning-now90s00s-rakutenjp&variant=1920x1080_4716800_25&n=746125&rp=https%3A%2F%2Famg01076-lightningintern-lightning-now90s00s-rakutenjp-x22eq.amagi.tv%2Fplaylist1080_746125.ts&sessionId=955d0ae9-2cec-4c0d-b395-45f10c0b29c9' with error: 'Invalid argument' when opening url, retrying with new connection"
-   ],
+   "frames": 1500,
+   "wall_s": 60.9,
    "ratio": 1.0
   }
  },
  "de01cf11ac": {
-  "s60": {
-   "seconds_requested": 60,
-   "frames": 3597,
-   "out_s": 60.01,
-   "wall_s": 63.9,
-   "rc": 0,
-   "stalls": 0,
-   "max_gap_s": 0.0,
-   "warn_lines": 21,
-   "warn_sample": [
-    "[mov,mp4,m4a,3gp,3g2,mj2 @ 000002b204393d00] Found duplicated MOOV Atom. Skipped it",
-    "[in#0/hls @ 000002b2022a6780] Could not find codec parameters for stream 2 (Video: mpeg2video ([2][0][0][0] / 0x0002), none(tv)): unspecified size",
-    "Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options"
-   ],
-   "ratio": 1.0
-  },
   "s300": {
    "seconds_requested": 300,
    "frames": 17983,
@@ -638,197 +403,104 @@
     "Consider increasing the value for the 'analyzeduration' (0) and 'probesize' (5000000) options"
    ],
    "ratio": 1.0
+  },
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.01,
+   "frames": 3597,
+   "wall_s": 65.0,
+   "ratio": 1.0
   }
  },
  "ff1baa64e0": {
   "s60": {
-   "seconds_requested": 60,
-   "frames": 1799,
-   "out_s": 60.03,
-   "wall_s": 61.5,
-   "rc": 0,
-   "stalls": 0,
-   "max_gap_s": 0.0,
-   "warn_lines": 12,
-   "warn_sample": [
-    "[mpegts @ 000001bd47848bc0] PES packet size mismatch",
-    "[mpegts @ 000001bd47848bc0] Packet corrupt (stream = 0, dts = 15732732).",
-    "[mpegts @ 000001bd47669f40] PES packet size mismatch"
-   ],
-   "ratio": 1.0
+   "seconds": 60,
+   "out_s": 32.0,
+   "frames": 958,
+   "wall_s": 36.3,
+   "ratio": 0.533
   }
  },
  "8b24884b6f": {
   "s60": {
-   "seconds_requested": 60,
-   "frames": 1509,
+   "seconds": 60,
    "out_s": 60.03,
-   "wall_s": 64.1,
-   "rc": 0,
-   "stalls": 0,
-   "max_gap_s": 0.0,
-   "warn_lines": 1,
-   "warn_sample": [
-    "mime type is not rfc8216 compliant"
-   ],
+   "frames": 1799,
+   "wall_s": 65.9,
    "ratio": 1.0
   }
  },
  "680b2fd634": {
   "s60": {
-   "seconds_requested": 60,
-   "frames": 1575,
+   "seconds": 60,
    "out_s": 60.03,
-   "wall_s": 57.1,
-   "rc": 0,
-   "stalls": 0,
-   "max_gap_s": 0.0,
-   "warn_lines": 28,
-   "warn_sample": [
-    "[mov,mp4,m4a,3gp,3g2,mj2 @ 00000202aa382000] Packet corrupt (stream = 0, dts = 977459392461).",
-    "[NULL @ 00000202a9c50ec0] Invalid NAL unit size (3777 > 3127).",
-    "[NULL @ 00000202a9c50ec0] missing picture in access unit with size 3145"
-   ],
+   "frames": 1799,
+   "wall_s": 66.2,
    "ratio": 1.0
   }
  },
  "b6131c19fa": {
   "s60": {
-   "seconds_requested": 60,
-   "frames": 1799,
+   "seconds": 60,
    "out_s": 60.03,
-   "wall_s": 63.9,
-   "rc": 0,
-   "stalls": 0,
-   "max_gap_s": 0.0,
-   "warn_lines": 1,
-   "warn_sample": [
-    "mime type is not rfc8216 compliant"
-   ],
+   "frames": 1799,
+   "wall_s": 62.6,
    "ratio": 1.0
   }
  },
  "f05eeceb42": {
   "s60": {
-   "seconds_requested": 60,
-   "frames": 1799,
-   "out_s": 60.03,
-   "wall_s": 62.8,
-   "rc": 0,
-   "stalls": 0,
-   "max_gap_s": 0.0,
-   "warn_lines": 12,
-   "warn_sample": [
-    "[mpegts @ 000001e848f97ac0] PES packet size mismatch",
-    "[mpegts @ 000001e848f97ac0] Packet corrupt (stream = 0, dts = 36795796).",
-    "[in#0/hls @ 000001e846286240] Packet corrupt (stream = 8, dts = 36792793)."
-   ],
-   "ratio": 1.0
+   "seconds": 60,
+   "out_s": 0,
+   "frames": 0,
+   "ratio": 0
   }
  },
  "7b806f7032": {
   "s60": {
-   "seconds_requested": 60,
-   "frames": 1799,
-   "out_s": 60.03,
-   "wall_s": 62.1,
-   "rc": 0,
-   "stalls": 0,
-   "max_gap_s": 0.0,
-   "warn_lines": 9,
-   "warn_sample": [
-    "[mpegts @ 000002bb25402080] PES packet size mismatch",
-    "[mpegts @ 000002bb25402080] Packet corrupt (stream = 0, dts = 36615615).",
-    "[mpegts @ 000002bb26c2db80] PES packet size mismatch"
-   ],
-   "ratio": 1.0
+   "seconds": 60,
+   "out_s": 0,
+   "frames": 0,
+   "ratio": 0
   }
  },
  "4c7f405deb": {
   "s60": {
-   "seconds_requested": 60,
-   "frames": 1799,
+   "seconds": 60,
    "out_s": 60.03,
-   "wall_s": 61.2,
-   "rc": 0,
-   "stalls": 0,
-   "max_gap_s": 0.0,
-   "warn_lines": 12,
-   "warn_sample": [
-    "[mpegts @ 0000025b2938a340] PES packet size mismatch",
-    "[mpegts @ 0000025b2938a340] Packet corrupt (stream = 0, dts = 26720721).",
-    "[mpegts @ 0000025b27733cc0] PES packet size mismatch"
-   ],
+   "frames": 1799,
+   "wall_s": 62.7,
    "ratio": 1.0
   }
  },
  "93e343836d": {
   "s60": {
-   "seconds_requested": 60,
-   "frames": 1799,
+   "seconds": 60,
    "out_s": 60.03,
-   "wall_s": 62.9,
-   "rc": 0,
-   "stalls": 0,
-   "max_gap_s": 0.0,
-   "warn_lines": 12,
-   "warn_sample": [
-    "[mpegts @ 000001d72d4e1840] PES packet size mismatch",
-    "[mpegts @ 000001d72d4e1840] Packet corrupt (stream = 0, dts = 35714715).",
-    "[mpegts @ 000001d72d601c00] PES packet size mismatch"
-   ],
+   "frames": 1799,
+   "wall_s": 61.4,
    "ratio": 1.0
   }
  },
  "ce097044f9": {
   "s60": {
-   "seconds_requested": 60,
-   "frames": 1799,
+   "seconds": 60,
    "out_s": 60.03,
-   "wall_s": 61.6,
-   "rc": 0,
-   "stalls": 0,
-   "max_gap_s": 0.0,
-   "warn_lines": 9,
-   "warn_sample": [
-    "[mpegts @ 000001253824c3c0] PES packet size mismatch",
-    "[mpegts @ 000001253824c3c0] Packet corrupt (stream = 0, dts = 317237237).",
-    "[mpegts @ 0000012539288340] PES packet size mismatch"
-   ],
+   "frames": 1799,
+   "wall_s": 65.3,
    "ratio": 1.0
   }
  },
  "45dd0c6bd9": {
   "s60": {
-   "seconds_requested": 60,
-   "frames": 1799,
-   "out_s": 60.03,
-   "wall_s": 60.7,
-   "rc": 0,
-   "stalls": 0,
-   "max_gap_s": 0.0,
-   "warn_lines": 9,
-   "warn_sample": [
-    "[mpegts @ 000001c9bf807dc0] PES packet size mismatch",
-    "[mpegts @ 000001c9bf807dc0] Packet corrupt (stream = 1, dts = 249734791).",
-    "[in#0/hls @ 000001c9bd396340] Packet corrupt (stream = 5, dts = 249734791)."
-   ],
-   "ratio": 1.0
+   "seconds": 60,
+   "out_s": 57.99,
+   "frames": 1737,
+   "wall_s": 59.4,
+   "ratio": 0.967
   }
  },
  "134c4ca8ba": {
-  "s60": {
-   "seconds_requested": 60,
-   "frames": 1800,
-   "out_s": 60.0,
-   "wall_s": 59.5,
-   "rc": 0,
-   "stalls": 0,
-   "max_gap_s": 0.0,
-   "warn_lines": 0,
-   "warn_sample": [],
-   "ratio": 1.0
-  },
   "s300": {
    "seconds_requested": 300,
    "frames": 9000,
@@ -840,23 +512,16 @@
    "warn_lines": 0,
    "warn_sample": [],
    "ratio": 1.0
+  },
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1800,
+   "wall_s": 55.9,
+   "ratio": 1.0
   }
  },
  "03d8e1c589": {
-  "s60": {
-   "seconds_requested": 60,
-   "frames": 1799,
-   "out_s": 60.03,
-   "wall_s": 60.7,
-   "rc": 0,
-   "stalls": 0,
-   "max_gap_s": 0.0,
-   "warn_lines": 1,
-   "warn_sample": [
-    "mime type is not rfc8216 compliant"
-   ],
-   "ratio": 1.0
-  },
   "s300": {
    "seconds_requested": 300,
    "frames": 8992,
@@ -870,23 +535,16 @@
     "mime type is not rfc8216 compliant"
    ],
    "ratio": 1.0
+  },
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.03,
+   "frames": 1799,
+   "wall_s": 60.3,
+   "ratio": 1.0
   }
  },
  "184c3e87cc": {
-  "s60": {
-   "seconds_requested": 60,
-   "frames": 1799,
-   "out_s": 60.03,
-   "wall_s": 61.5,
-   "rc": 0,
-   "stalls": 0,
-   "max_gap_s": 0.0,
-   "warn_lines": 1,
-   "warn_sample": [
-    "mime type is not rfc8216 compliant"
-   ],
-   "ratio": 1.0
-  },
   "s300": {
    "seconds_requested": 300,
    "frames": 8992,
@@ -900,23 +558,16 @@
     "mime type is not rfc8216 compliant"
    ],
    "ratio": 1.0
+  },
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.03,
+   "frames": 1799,
+   "wall_s": 60.6,
+   "ratio": 1.0
   }
  },
  "778512a092": {
-  "s60": {
-   "seconds_requested": 60,
-   "frames": 1799,
-   "out_s": 60.03,
-   "wall_s": 62.7,
-   "rc": 0,
-   "stalls": 0,
-   "max_gap_s": 0.0,
-   "warn_lines": 1,
-   "warn_sample": [
-    "mime type is not rfc8216 compliant"
-   ],
-   "ratio": 1.0
-  },
   "s300": {
    "seconds_requested": 300,
    "frames": 8992,
@@ -930,24 +581,16 @@
     "mime type is not rfc8216 compliant"
    ],
    "ratio": 1.0
+  },
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.03,
+   "frames": 1799,
+   "wall_s": 59.2,
+   "ratio": 1.0
   }
  },
  "e04c24c2ef": {
-  "s60": {
-   "seconds_requested": 60,
-   "frames": 1799,
-   "out_s": 60.03,
-   "wall_s": 63.5,
-   "rc": 0,
-   "stalls": 0,
-   "max_gap_s": 0.0,
-   "warn_lines": 2,
-   "warn_sample": [
-    "mime type is not rfc8216 compliant",
-    "[in#0/hls @ 00000298fe716280] Media sequence changed unexpectedly: 20669056 -> 20669054"
-   ],
-   "ratio": 1.0
-  },
   "s300": {
    "seconds_requested": 300,
    "frames": 8992,
@@ -961,23 +604,16 @@
     "mime type is not rfc8216 compliant"
    ],
    "ratio": 1.0
+  },
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.03,
+   "frames": 1799,
+   "wall_s": 59.9,
+   "ratio": 1.0
   }
  },
  "fc6b56dd46": {
-  "s60": {
-   "seconds_requested": 60,
-   "frames": 1799,
-   "out_s": 60.03,
-   "wall_s": 63.5,
-   "rc": 0,
-   "stalls": 0,
-   "max_gap_s": 0.0,
-   "warn_lines": 1,
-   "warn_sample": [
-    "mime type is not rfc8216 compliant"
-   ],
-   "ratio": 1.0
-  },
   "s300": {
    "seconds_requested": 300,
    "frames": 8992,
@@ -991,23 +627,16 @@
     "mime type is not rfc8216 compliant"
    ],
    "ratio": 1.0
+  },
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.03,
+   "frames": 1799,
+   "wall_s": 59.6,
+   "ratio": 1.0
   }
  },
  "3b662f15d3": {
-  "s60": {
-   "seconds_requested": 60,
-   "frames": 1799,
-   "out_s": 60.03,
-   "wall_s": 63.8,
-   "rc": 0,
-   "stalls": 0,
-   "max_gap_s": 0.0,
-   "warn_lines": 1,
-   "warn_sample": [
-    "mime type is not rfc8216 compliant"
-   ],
-   "ratio": 1.0
-  },
   "s300": {
    "seconds_requested": 300,
    "frames": 8992,
@@ -1021,23 +650,16 @@
     "mime type is not rfc8216 compliant"
    ],
    "ratio": 1.0
+  },
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.03,
+   "frames": 1799,
+   "wall_s": 59.8,
+   "ratio": 1.0
   }
  },
  "172ccfe38c": {
-  "s60": {
-   "seconds_requested": 60,
-   "frames": 1799,
-   "out_s": 60.03,
-   "wall_s": 64.2,
-   "rc": 0,
-   "stalls": 0,
-   "max_gap_s": 0.0,
-   "warn_lines": 1,
-   "warn_sample": [
-    "mime type is not rfc8216 compliant"
-   ],
-   "ratio": 1.0
-  },
   "s300": {
    "seconds_requested": 300,
    "frames": 8992,
@@ -1050,6 +672,13 @@
    "warn_sample": [
     "mime type is not rfc8216 compliant"
    ],
+   "ratio": 1.0
+  },
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.03,
+   "frames": 1799,
+   "wall_s": 64.0,
    "ratio": 1.0
   }
  },
@@ -1067,6 +696,1023 @@
     "[out#0/null @ 000001768b3fda40] Output file is empty, nothing was encoded(check -ss / -t / -frames parameters if used)"
    ],
    "ratio": 0.0
+  },
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 59.2,
+   "ratio": 1.0
+  }
+ },
+ "4a5480a331": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1800,
+   "wall_s": 62.3,
+   "ratio": 1.0
+  }
+ },
+ "12ed22ac2a": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 65.0,
+   "ratio": 1.0
+  }
+ },
+ "2428b8a169": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.03,
+   "frames": 1799,
+   "wall_s": 61.7,
+   "ratio": 1.0
+  }
+ },
+ "53bf0dd8eb": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 59.98,
+   "frames": 1500,
+   "wall_s": 67.0,
+   "ratio": 1.0
+  }
+ },
+ "9eaf4760d8": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.03,
+   "frames": 1799,
+   "wall_s": 60.4,
+   "ratio": 1.0
+  }
+ },
+ "236c2ac8f7": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 0.0,
+   "frames": 0,
+   "wall_s": 1.3,
+   "ratio": 0.0
+  }
+ },
+ "79dc7c5c87": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 10.03,
+   "frames": 300,
+   "wall_s": 12.9,
+   "ratio": 0.167
+  }
+ },
+ "b2b0822934": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 16.98,
+   "frames": 508,
+   "wall_s": 24.8,
+   "ratio": 0.283
+  }
+ },
+ "779bc7066e": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.03,
+   "frames": 1799,
+   "wall_s": 65.5,
+   "ratio": 1.0
+  }
+ },
+ "cae811d0d8": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.03,
+   "frames": 1799,
+   "wall_s": 62.0,
+   "ratio": 1.0
+  }
+ },
+ "e06a0b297c": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.03,
+   "frames": 1799,
+   "wall_s": 62.7,
+   "ratio": 1.0
+  }
+ },
+ "163ddc6719": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.03,
+   "frames": 1799,
+   "wall_s": 64.5,
+   "ratio": 1.0
+  }
+ },
+ "c68c18db18": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.03,
+   "frames": 1799,
+   "wall_s": 62.8,
+   "ratio": 1.0
+  }
+ },
+ "622c533547": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.03,
+   "frames": 1799,
+   "wall_s": 62.4,
+   "ratio": 1.0
+  }
+ },
+ "20b14f1d96": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.03,
+   "frames": 1797,
+   "wall_s": 88.6,
+   "ratio": 1.0
+  }
+ },
+ "bd3bc85a97": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.03,
+   "frames": 1799,
+   "wall_s": 63.7,
+   "ratio": 1.0
+  }
+ },
+ "869af299e0": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.03,
+   "frames": 1799,
+   "wall_s": 65.5,
+   "ratio": 1.0
+  }
+ },
+ "3179f028c3": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.03,
+   "frames": 1799,
+   "wall_s": 63.5,
+   "ratio": 1.0
+  }
+ },
+ "3ececf1853": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 57.4,
+   "ratio": 1.0
+  }
+ },
+ "2dc7503788": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 63.5,
+   "ratio": 1.0
+  }
+ },
+ "e0856b3b5a": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 64.3,
+   "ratio": 1.0
+  }
+ },
+ "f04766f713": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 62.9,
+   "ratio": 1.0
+  }
+ },
+ "84c25400d2": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 68.2,
+   "ratio": 1.0
+  }
+ },
+ "10bf2bdaeb": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 74.2,
+   "ratio": 1.0
+  }
+ },
+ "4e412d5ba8": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1475,
+   "wall_s": 64.2,
+   "ratio": 1.0
+  }
+ },
+ "15ff3db72c": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.03,
+   "frames": 1799,
+   "wall_s": 70.3,
+   "ratio": 1.0
+  }
+ },
+ "30ca97af0d": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1300,
+   "wall_s": 68.0,
+   "ratio": 1.0
+  }
+ },
+ "92bf3f080f": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 0,
+   "frames": 0,
+   "ratio": 0
+  }
+ },
+ "d35f809f1c": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 2850,
+   "wall_s": 114.9,
+   "ratio": 1.0
+  }
+ },
+ "bb18da8a9c": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 0,
+   "frames": 0,
+   "ratio": 0
+  }
+ },
+ "231bd9246e": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 0.0,
+   "frames": 0,
+   "wall_s": 13.5,
+   "ratio": 0.0
+  }
+ },
+ "b3684be86b": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 67.0,
+   "ratio": 1.0
+  }
+ },
+ "797cc74ef3": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 0,
+   "frames": 0,
+   "ratio": 0
+  }
+ },
+ "9f8d143f53": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 979,
+   "wall_s": 99.0,
+   "ratio": 1.0
+  }
+ },
+ "fb155bed51": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 64.4,
+   "ratio": 1.0
+  }
+ },
+ "5870fa3078": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1260,
+   "wall_s": 97.7,
+   "ratio": 1.0
+  }
+ },
+ "e5a53efb24": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 0,
+   "frames": 0,
+   "ratio": 0
+  }
+ },
+ "61472e62ee": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 59.2,
+   "ratio": 1.0
+  }
+ },
+ "bdce75b020": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1800,
+   "wall_s": 67.9,
+   "ratio": 1.0
+  }
+ },
+ "4203a2c48f": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 3000,
+   "wall_s": 62.2,
+   "ratio": 1.0
+  }
+ },
+ "847e907a77": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 66.0,
+   "ratio": 1.0
+  }
+ },
+ "082faaba17": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 64.0,
+   "ratio": 1.0
+  }
+ },
+ "82b756dc53": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 56.6,
+   "ratio": 1.0
+  }
+ },
+ "c0f3424c8d": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 59.97,
+   "frames": 1500,
+   "wall_s": 64.4,
+   "ratio": 0.999
+  }
+ },
+ "2f571e234f": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1800,
+   "wall_s": 66.1,
+   "ratio": 1.0
+  }
+ },
+ "240f1adfda": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 57.1,
+   "ratio": 1.0
+  }
+ },
+ "1c3571d1fa": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 58.2,
+   "ratio": 1.0
+  }
+ },
+ "d36a733828": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1230,
+   "wall_s": 62.6,
+   "ratio": 1.0
+  }
+ },
+ "961b955749": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1400,
+   "wall_s": 67.0,
+   "ratio": 1.0
+  }
+ },
+ "a783b15e2d": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 63.7,
+   "ratio": 1.0
+  }
+ },
+ "38e6543641": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1800,
+   "wall_s": 64.5,
+   "ratio": 1.0
+  }
+ },
+ "f3431520db": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1484,
+   "wall_s": 61.9,
+   "ratio": 1.0
+  }
+ },
+ "dfb523bc2a": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1400,
+   "wall_s": 66.9,
+   "ratio": 1.0
+  }
+ },
+ "4ce2f18af8": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 0,
+   "frames": 0,
+   "ratio": 0
+  }
+ },
+ "bcb2c920c7": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1484,
+   "wall_s": 61.6,
+   "ratio": 1.0
+  }
+ },
+ "d0ae8dfe49": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 57.4,
+   "ratio": 1.0
+  }
+ },
+ "0eda3430d1": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1410,
+   "wall_s": 76.2,
+   "ratio": 1.0
+  }
+ },
+ "50cd086a5f": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.03,
+   "frames": 1801,
+   "wall_s": 61.4,
+   "ratio": 1.0
+  }
+ },
+ "6a90fb5976": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 59.96,
+   "frames": 887,
+   "wall_s": 61.9,
+   "ratio": 0.999
+  }
+ },
+ "9a21ac71ef": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 64.6,
+   "ratio": 1.0
+  }
+ },
+ "fbd108d95b": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 59.96,
+   "frames": 887,
+   "wall_s": 68.2,
+   "ratio": 0.999
+  }
+ },
+ "e45ec33eb3": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1484,
+   "wall_s": 62.2,
+   "ratio": 1.0
+  }
+ },
+ "74262ef44d": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1800,
+   "wall_s": 76.1,
+   "ratio": 1.0
+  }
+ },
+ "432bcf7dab": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 0.0,
+   "frames": 0,
+   "wall_s": 11.3,
+   "ratio": 0.0
+  }
+ },
+ "bd4724264b": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 0.0,
+   "frames": 0,
+   "wall_s": 10.8,
+   "ratio": 0.0
+  }
+ },
+ "9c746f3d86": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 80.2,
+   "ratio": 1.0
+  }
+ },
+ "2ea624b2ae": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 0.0,
+   "frames": 0,
+   "wall_s": 11.3,
+   "ratio": 0.0
+  }
+ },
+ "2db9a02442": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 59.99,
+   "frames": 1800,
+   "wall_s": 54.6,
+   "ratio": 1.0
+  }
+ },
+ "97d3142348": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 69.2,
+   "ratio": 1.0
+  }
+ },
+ "71b3409f5a": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 0,
+   "frames": 0,
+   "ratio": 0
+  }
+ },
+ "ef06c7170d": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1499,
+   "wall_s": 65.9,
+   "ratio": 1.0
+  }
+ },
+ "5a0e039c4f": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 63.8,
+   "ratio": 1.0
+  }
+ },
+ "5a21fda0ce": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 66.6,
+   "ratio": 1.0
+  }
+ },
+ "82d582733d": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 65.0,
+   "ratio": 1.0
+  }
+ },
+ "53eaef7354": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1800,
+   "wall_s": 66.8,
+   "ratio": 1.0
+  }
+ },
+ "9ab24595b8": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 60.8,
+   "ratio": 1.0
+  }
+ },
+ "d789c2b747": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 64.0,
+   "ratio": 1.0
+  }
+ },
+ "5f080735e3": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 57.6,
+   "ratio": 1.0
+  }
+ },
+ "f52bcf5881": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1300,
+   "wall_s": 63.4,
+   "ratio": 1.0
+  }
+ },
+ "c0ed7b2cee": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 59.5,
+   "ratio": 1.0
+  }
+ },
+ "da1f1f9221": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 64.2,
+   "ratio": 1.0
+  }
+ },
+ "86ebfa2d93": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 58.6,
+   "ratio": 1.0
+  }
+ },
+ "a2329b00bf": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 68.4,
+   "ratio": 1.0
+  }
+ },
+ "2c394feba7": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 67.0,
+   "ratio": 1.0
+  }
+ },
+ "6febe03476": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 0,
+   "frames": 0,
+   "ratio": 0
+  }
+ },
+ "c75673a7d3": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 59.3,
+   "ratio": 1.0
+  }
+ },
+ "a1bbcc8769": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 61.6,
+   "ratio": 1.0
+  }
+ },
+ "c201dd8439": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 50.7,
+   "ratio": 1.0
+  }
+ },
+ "8c48313ba7": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1800,
+   "wall_s": 84.9,
+   "ratio": 1.0
+  }
+ },
+ "14a89ee267": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 64.6,
+   "ratio": 1.0
+  }
+ },
+ "616f896996": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1499,
+   "wall_s": 65.8,
+   "ratio": 1.0
+  }
+ },
+ "54b85d657f": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 61.5,
+   "ratio": 1.0
+  }
+ },
+ "bdcca1dcf4": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 63.0,
+   "ratio": 1.0
+  }
+ },
+ "5ec9b5f78a": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1484,
+   "wall_s": 62.6,
+   "ratio": 1.0
+  }
+ },
+ "81f50e83e6": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 63.7,
+   "ratio": 1.0
+  }
+ },
+ "2c1f854062": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1484,
+   "wall_s": 62.6,
+   "ratio": 1.0
+  }
+ },
+ "db649e1482": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 59.96,
+   "frames": 1500,
+   "wall_s": 69.1,
+   "ratio": 0.999
+  }
+ },
+ "cd11b8d167": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 8.2,
+   "frames": 60,
+   "wall_s": 17.4,
+   "ratio": 0.137
+  }
+ },
+ "beae3cafbd": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 56.4,
+   "ratio": 1.0
+  }
+ },
+ "274081b045": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 66.9,
+   "ratio": 1.0
+  }
+ },
+ "91e93aa6fe": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1484,
+   "wall_s": 62.3,
+   "ratio": 1.0
+  }
+ },
+ "7571dc2c5a": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 56.6,
+   "ratio": 1.0
+  }
+ },
+ "21a3e51f62": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1484,
+   "wall_s": 63.1,
+   "ratio": 1.0
+  }
+ },
+ "19305f7e21": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 58.1,
+   "ratio": 1.0
+  }
+ },
+ "a89fd7e81c": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1484,
+   "wall_s": 62.3,
+   "ratio": 1.0
+  }
+ },
+ "dd7275ae93": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 61.6,
+   "ratio": 1.0
+  }
+ },
+ "bcb67e8bf4": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1484,
+   "wall_s": 62.8,
+   "ratio": 1.0
+  }
+ },
+ "8e1d816c6c": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 67.5,
+   "ratio": 1.0
+  }
+ },
+ "73f5f97e28": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 57.4,
+   "ratio": 1.0
+  }
+ },
+ "4cb5e23385": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 62.3,
+   "ratio": 1.0
+  }
+ },
+ "f2caad085e": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 58.1,
+   "ratio": 1.0
+  }
+ },
+ "eb2ef87bb4": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 55.8,
+   "ratio": 1.0
+  }
+ },
+ "2cc17105a6": {
+  "s60": {
+   "seconds": 60,
+   "out_s": 60.0,
+   "frames": 1500,
+   "wall_s": 63.5,
+   "ratio": 1.0
   }
  }
 }

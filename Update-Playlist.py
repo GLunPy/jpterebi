@@ -836,12 +836,17 @@ def build_outputs(cands, tests, content, st, quick):
                 n_all += 1
     open(os.path.join(BASE, "Japan-All.m3u"), "w", encoding="utf-8").write("\n".join(all_lines) + "\n")
 
-    # ---- Japan-Smarters.m3u : IPTV Smarters Pro mirror of Japan-Best.m3u
+    # ---- Japan-Smarters.m3u : IPTV Smarters Pro list
+    # Smarters ignores #EXTVLCOPT: a stream that needs a Referer (mov3.co)
+    # cannot play there, so this list takes the best Referer-free stream per
+    # channel instead of Japan-Best's pick and drops channels that have none.
     sm_lines = ["#EXTM3U"]
     n_sm = 0
     for g in order:
         for k in [k for k in CH if CH[k][2] == g and best_map.get(k)]:
-            v3 = best_map[k]
+            v3 = next((r for r in per_key.get(k, []) if not r.get("referer")), None)
+            if not v3:
+                continue
             sm_lines.append(smarters_extinf(k, v3["title"], v3))
             sm_lines.append(smarters_url(v3["url"]))
             n_sm += 1
@@ -922,7 +927,8 @@ def build_report(cands, tests, content, st, quick, rows, per_key):
             if k in ("TOKYO_MX1", "TOKYO_MX2", "KANSAI", "YOMIURI", "MBS", "ABC", "TV_OSAKA", "CHUKYO", "HOKKAIDO", "NHK_E"):
                 why = ("sin fuente 地デジ estable desde esta red. Los candidatos están en el relay primehome "
                        "(master 200, redirector 403 sin token/IP japonés), en hosts caídos (NXDOMAIN / conexión rechazada), "
-                       "en Akamai/Amagi (403/504) o en coffee.linxei.biz.id (1080p HEVC pero 404 aleatorio: no conectó en 8 intentos). "
+                       "en Akamai/Amagi (403/504) o en coffee.linxei.biz.id (1080p HEVC, 404 aleatorio: en la "
+                       "verificación del 26/12 solo conectaron 2 de 18 URLs). "
                        "TVer/Amagi solo ofrecen canales FAST o pantallas de espera.")
             else:
                 why = "no verified stream"
@@ -952,13 +958,13 @@ th{{background:#f3f5f7;position:sticky;top:0}}
 <b>Test network:</b> direct home connection, no VPN &nbsp;|&nbsp; <b>Player:</b> VLC 3.0.24 (installed &amp; tested on this PC)</p>
 
 <div class="box">
-<b>Resumen (25/12/2026, 08:15–09:15 JST — fuera de prime time).</b> Las fuentes <b>TVer</b> resultaron ser pantallas de espera/promo la mayor parte del tiempo (NTV: tarjeta de 日テレNEWS24; TV Asahi: «次の番組開始までお待ちください»; Fuji: sello de emisora; TV Tokyo: promo de ガイアの夜明け; TBS alterna entre señal viva y «配信再開までしばらくお待ちください»). Por eso ahora <b>Japan-Best.m3u prioriza alimentaciones 地上波/地デジ reales</b> y Tver queda solo como respaldo:
+<b>Resumen (26/12/2026, 00:06–00:52 JST — madrugada en Japón).</b> Re-verificación completa: 1701 URLs candidatas, 641 streams probados a fondo, 162 chequeos de contenido y 161 pruebas de 60 s → <b>43 streams VERIFIED WORKING + 11 WORKING BUT UNSTABLE en 37 canales</b>. Por fuente:
 <ul>
-<li><b>山形の地デジ (ISDB-T 1440×1080, mpeg2):</b> <code>tv-stream-test.daydreamer-json.cc</code> — NHK総合・山形 (JOJG), YTS 山形テレビ (ANN), テレビユー山形 (JNN), さくらんぼテレビ (FNN). Verificados contra la EPG de JCOM: «あさイチ» con cartel L de 東北後発地震注意情報, «モーニングショー», «ラヴィット!», «めざましテレビ» y noticias locales de Yamagata.</li>
-<li><b>東京キー局 por <code>mov3.co</code> (960×540, requiere Referer):</b> NHK G, NTV (ZIP! y CM 小林製薬 a las 9:05), TV Asahi (モーニングショー en directo, reloj 9:05), TBS (ラヴィット!, intermitente), Fuji (めざまし, ~45 min de retraso), TV Tokyo (intermitente: a ratos negro).</li>
-<li><b><code>coffee.linxei.biz.id</code> («Zhen Streamer», 1080p HEVC, 10 s por segmento):</b> NHK G/E, NTV, TV Asahi, Fuji, 読売テレビ, MBS, 関西テレビ, テレビ大阪, サンテレビ, ABC, KBS京都, TOKYO MX2 — en directo (reloj 8:49) pero el manifiesto devuelve 404 aleatoriamente; hay que reintentar.</li>
-<li><b>EPG:</b> todos los feeds anteriores se comprobaron contra <code>dbghelp/JCOM-TV-EPG</code> (horarios en UTC+0, convertidos a JST) entre las 08:15 y las 09:15 JST del 25/12/2026.</li>
-<li><b>Sin fuente 地デジ fiable:</b> TV Tokyo (solo mov3 intermitente; TVer es promo), NHK E (linxei inestable), TOKYO MX1 (sin éxito), 中京テレビ y 北海道テレビ (sin fuente). El relay <code>primehome</code> sigue devolviendo 403.</li>
+<li><b>東京キー局 por <code>mov3.co</code> (960×540, requiere Referer):</b> los seis conectaron; NHK G (nhk4), NTV (ntv5), TV Asahi (tvasahi), Fuji (fujitv4) y TV Tokyo (tvtokyo) pasaron 60 s y 300 s y son el Best de su canal. TBS (tbs5) falló los 300 s → <code>[inestable]</code>.</li>
+<li><b>山形の地デジ (<code>tv-stream-test.daydreamer-json.cc</code>):</b> NHK総合 (JOJG) 1440×1080 HEVC 59.94, 300 s OK → Best de NHK G; さくらんぼテレビ y テレビユー山形 1440×1080 mpeg2, 300 s OK; YTS en 320×180. El YTS de <code>tv2.jptv.live</code> (1280×720) es el Best de YTS.</li>
+<li><b>TVer simulcast a medianoche (00:22–00:30 JST):</b> NTV y TV Tokyo en pantalla fija y silenciosa, TBS con pantalla fija y audio, TV Asahi sin audio → <code>[inestable]</code>; Fuji con movimiento y audio → VERIFIED WORKING. 日テレNEWS24 y TBS NEWS DIG en vivo (300 s OK). TVer queda como respaldo.</li>
+<li><b><code>coffee.linxei.biz.id</code> («Zhen Streamer», 1080p HEVC):</b> solo 2 de 18 URLs conectaron (NHK E, 10 s de 60 → <code>[inestable]</code>; Fuji, 0 s). Sin él quedan fuera 関西テレビ, 読売テレビ, MBS, ABC, テレビ大阪, KBS京都 y TOKYO MX2, que el 25/12 estaban como Best alternativo.</li>
+<li><b>FAST:</b> FASHIONPLUS y GOLF LIFE pasan los 60 s (VERIFIED WORKING); Lemino TV (32 s), ぴあ落語 (0 s), キャンプ・アウトドア (0 s) y that's 70s (0 s) quedan <code>[inestable]</code>. El relay <code>primehome</code> sigue en 403.</li>
 </ul>
 </div>
 
@@ -996,16 +1002,17 @@ th{{background:#f3f5f7;position:sticky;top:0}}
 <div class="box">
 <b>Notable findings</b>
 <ul>
-<li><b>TVer = simulcast con pantallas de espera.</b> Medido a las 08:17–08:56 JST del 25/12/2026: NTV mostraba la tarjeta de 日テレNEWS24 («24時間ニュース配信中»), TV Asahi «次の番組開始までお待ちください», Fuji el sello FUJI/JOCX-DTV, TV Tokyo una promo de ガイアの夜明け (18:55/22:00) y TBS alternaba entre ラヴィット! en vivo y «配信再開までしばらくお待ちください». Se conservan como respaldo, no como fuente principal.</li>
-<li><b><code>tv2.jptv.live</code> = YTS 山形テレビ (no TV Tokyo ni TBS).</b> A las 08:42 JST su fotograma era idéntico al del stream YTS de daydreamer-json (misma noticia local de Yamagata y mismo reloj 8:42); antes coincidía con programas de la red ANN (モーニングショー). Se mapea a YTS.</li>
-<li><b><code>mov3.co</code> es un relay 地デジ intermitente.</b> A las 08:17–09:06 JST: NHK G (あさイチ, reloj 8:20 → ~45 min de retraso), Fuji (めざまし, ~45 min), TV Asahi (モーニングショー, reloj 9:05 → en directo), NTV (ZIP! y luego CM de 小林製薬 a las 9:05 → en directo, prueba de que lleva la señal completa con publicidad), TBS (ラヴィット!, a ratos corta), TV Tokyo (a ratos negro). A las 22:47 del 24/12 NTV estaba congelado y silencioso. Por eso se marca WORKING BUT UNSTABLE cuando el chequeo de contenido lo detecta.</li>
-<li><b><code>coffee.linxei.biz.id</code> («Zhen Streamer») = 1080p HEVC.</b> Lista completa con Tokyo, Kansai, BS y CS; segmentos de 10 s con extensiones falsas (.js/.css/.webp/.jpg) y <code>#EXT-X-PLAYLIST-TYPE:EVENT</code>. El manifiesto responde HTTP 404 de forma aleatoria (~50–70 % de los intentos); con reintentos se obtuvieron NHK G, NHK E, NTV, TV Asahi, Fuji, Kansai TV, MBS, テレビ大阪, 読売テレビ, サンテレビ, ABC, KBS京都 y TOKYO MX2, todos con contenido real verificado contra EPG (reloj 8:49). TBS, TV Tokyo, MX1, ABC/KBS a veces fallan incluso con 8 intentos. Es lo mejor en calidad cuando conecta, pero VLC puede necesitar varios intentos.</li>
-<li><b>daydreamer-json (ISDB-T Yamagata)</b> sirve NHK G (JOJG, 1440×1080 mpeg2 y HEVC 59.94), YTS (ANN), テレビユー山形 (JNN) y さくらんぼテレビ (FNN). Verificado con cartel L de 東北後発地震注意情報, «News イット! やまがた», «ラヴィット!» y noticias locales de Yamagata. Tiene páginas de mantenimiento ocasionales; su <code>assets/static/channels.json</code> muestra que NHK E y YBC están deshabilitados (hash 000…).</li>
+<li><b>Re-verificación completa del 26/12/2026 (00:06–00:52 JST).</b> 24 listas públicas re-descargadas; 1701 URLs candidatas; 641 streams probados a fondo (manifiesto + segmento + avance en vivo + ffprobe + ffmpeg 10 s); 162 chequeos de contenido; 161 pruebas de estabilidad de 60 s. Resultado: 43 VERIFIED WORKING + 11 WORKING BUT UNSTABLE en 37 canales (eran 44).</li>
+<li><b>Los 6 canales de Tokio por <code>mov3.co</code> (960×540, Referer <code>https://mov3.co/</code>):</b> NHK G (nhk4), NTV (ntv5), TV Asahi (tvasahi), Fuji (fujitv4) y TV Tokyo (tvtokyo) VERIFIED WORKING con 60 s y 300 s completos; TBS (tbs5) cortó en la prueba de 300 s → <code>[inestable]</code>.</li>
+<li><b>daydreamer-json (ISDB-T Yamagata):</b> NHK総合 JOJG 1440×1080 HEVC 59.94fps (300 s OK, Best de NHK G); さくらんぼテレビ y テレビユー山形 1440×1080 mpeg2 (300 s OK); YTS salió en 320×180 y su Best pasó a <code>tv2.jptv.live</code> (1280×720, 300 s OK).</li>
+<li><b>TVer a medianoche (00:22–00:30 JST):</b> NTV y TV Tokyo (pantalla fija y silenciosa), TBS (pantalla fija con audio) y TV Asahi (sin audio) → <code>WORKING BUT UNSTABLE</code>; Fuji con movimiento y audio → VERIFIED WORKING. 日テレNEWS24 y TBS NEWS DIG siguen en vivo (300 s OK).</li>
+<li><b><code>coffee.linxei.biz.id</code> («Zhen Streamer», 1080p HEVC):</b> en esta prueba solo 2 de 18 URLs conectaron (NHK E, 10 s de 60 → inestable; Fuji, 0 s). El manifiesto sigue devolviendo 404 aleatorio; sin él no hay fuente para 関西テレビ, 読売テレビ, MBS, ABC, テレビ大阪, KBS京都 ni TOKYO MX2 (TOKYO MX1, 中京テレビ y 北海道テレビ nunca tuvieron fuente desde esta red).</li>
+<li><b>FAST:</b> FASHIONPLUS y GOLF LIFE pasan los 60 s (antes se cortaban a ~20 s) → VERIFIED WORKING; Lemino TV (32 s), ぴあ落語 (0 s), キャンプ・アウトドア (0 s) y that's 70s (0 s) → <code>[inestable]</code>.</li>
+<li><b>NHK WORLD-JAPAN</b> tiene ahora seis URLs verificadas (cdn.pishow.tv, masterpl/media-osa/media-tyo de nhkworld.jp, fta.ektv.in y 170.83.16.50); <b>NHK World Premium</b> 1280×720 verificado.</li>
 <li><b>primehome relay blocked.</b> <code>cdns.jp-primehome.com:8000</code> answers 200 for 112 URLs, but the redirector (<code>58.82.168.138:5002</code> / <code>103.248.105.3:5002</code>) returns 403 with empty <code>sign=</code> — needs a valid token/sign or a Japanese IP. This is why the Osaka/Nagoya/Hokkaido stations stayed unavailable.</li>
-<li><b>mov3.co requires a Referer.</b> Direct requests return 403; with <code>Referer: https://mov3.co/</code> they work. The playlists add <code>#EXTVLCOPT:http-referrer=https://mov3.co/</code> so VLC plays them.</li>
-<li><b>daydreamer-json.cc</b> segments use a <code>.json</code> extension. VLC plays the HEVC variant (<code>hevc/playlist.m3u8</code>, verified: 708 frames buffered, transcoded OK); the MPEG-2 variant (<code>master.m3u8</code>) gave only a few seconds in VLC although ffmpeg handles it for the full 5-minute test.</li>
-<li><b>Abema preview URLs</b> return Akamai 403 (Japanese IP required).</li>
-<li><b>DNS facts:</b> <code>www.news24.jp</code> and <code>movie.mcas.jp</code> are NXDOMAIN even via public DoH resolvers at test time; <code>akariko*.sankuria.sbs</code> / <code>naori-test.netgenx.site</code> do not resolve.</li>
+<li><b>mov3.co requires a Referer.</b> Direct requests return 403; with <code>Referer: https://mov3.co/</code> they work. The VLC playlists add <code>#EXTVLCOPT:http-referrer=https://mov3.co/</code>; <code>Japan-Smarters.m3u</code> skips those streams (Smarters ignores #EXTVLCOPT) and uses the best Referer-free source per channel instead.</li>
+<li><b>daydreamer-json.cc</b> segments use a <code>.json</code> extension; VLC plays the HEVC variant (<code>hevc/playlist.m3u8</code>) and ffmpeg handles both variants for the full 5-minute test.</li>
+<li><b>Abema preview URLs</b> return Akamai 403 (Japanese IP required). <b>DNS facts:</b> <code>www.news24.jp</code> and <code>movie.mcas.jp</code> are NXDOMAIN even via public DoH resolvers at test time.</li>
 </ul>
 </div>
 

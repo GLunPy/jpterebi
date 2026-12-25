@@ -14,28 +14,28 @@ th{background:#f3f5f7;position:sticky;top:0}
 .kpi b{font-size:22px;display:block} code{background:#eef1f4;padding:1px 4px;border-radius:4px}
 </style></head><body>
 <h1>🇯🇵 Japanese IPTV — Stream Report</h1>
-<p><b>Generated:</b> 2026-12-24 21:19:16 (local time, Paraguay UTC-3) &nbsp;|&nbsp; <b>Tool:</b> Update-Playlist.py v1.0 &nbsp;|&nbsp;
+<p><b>Generated:</b> 2026-12-25 12:54:04 (local time, Paraguay UTC-3) &nbsp;|&nbsp; <b>Tool:</b> Update-Playlist.py v1.0 &nbsp;|&nbsp;
 <b>Test network:</b> direct home connection, no VPN &nbsp;|&nbsp; <b>Player:</b> VLC 3.0.24 (installed &amp; tested on this PC)</p>
 
 <div class="box">
-<b>Resumen (25/12/2026, 08:15–09:15 JST — fuera de prime time).</b> Las fuentes <b>TVer</b> resultaron ser pantallas de espera/promo la mayor parte del tiempo (NTV: tarjeta de 日テレNEWS24; TV Asahi: «次の番組開始までお待ちください»; Fuji: sello de emisora; TV Tokyo: promo de ガイアの夜明け; TBS alterna entre señal viva y «配信再開までしばらくお待ちください»). Por eso ahora <b>Japan-Best.m3u prioriza alimentaciones 地上波/地デジ reales</b> y Tver queda solo como respaldo:
+<b>Resumen (26/12/2026, 00:06–00:52 JST — madrugada en Japón).</b> Re-verificación completa: 1701 URLs candidatas, 641 streams probados a fondo, 162 chequeos de contenido y 161 pruebas de 60 s → <b>43 streams VERIFIED WORKING + 11 WORKING BUT UNSTABLE en 37 canales</b>. Por fuente:
 <ul>
-<li><b>山形の地デジ (ISDB-T 1440×1080, mpeg2):</b> <code>tv-stream-test.daydreamer-json.cc</code> — NHK総合・山形 (JOJG), YTS 山形テレビ (ANN), テレビユー山形 (JNN), さくらんぼテレビ (FNN). Verificados contra la EPG de JCOM: «あさイチ» con cartel L de 東北後発地震注意情報, «モーニングショー», «ラヴィット!», «めざましテレビ» y noticias locales de Yamagata.</li>
-<li><b>東京キー局 por <code>mov3.co</code> (960×540, requiere Referer):</b> NHK G, NTV (ZIP! y CM 小林製薬 a las 9:05), TV Asahi (モーニングショー en directo, reloj 9:05), TBS (ラヴィット!, intermitente), Fuji (めざまし, ~45 min de retraso), TV Tokyo (intermitente: a ratos negro).</li>
-<li><b><code>coffee.linxei.biz.id</code> («Zhen Streamer», 1080p HEVC, 10 s por segmento):</b> NHK G/E, NTV, TV Asahi, Fuji, 読売テレビ, MBS, 関西テレビ, テレビ大阪, サンテレビ, ABC, KBS京都, TOKYO MX2 — en directo (reloj 8:49) pero el manifiesto devuelve 404 aleatoriamente; hay que reintentar.</li>
-<li><b>EPG:</b> todos los feeds anteriores se comprobaron contra <code>dbghelp/JCOM-TV-EPG</code> (horarios en UTC+0, convertidos a JST) entre las 08:15 y las 09:15 JST del 25/12/2026.</li>
-<li><b>Sin fuente 地デジ fiable:</b> TV Tokyo (solo mov3 intermitente; TVer es promo), NHK E (linxei inestable), TOKYO MX1 (sin éxito), 中京テレビ y 北海道テレビ (sin fuente). El relay <code>primehome</code> sigue devolviendo 403.</li>
+<li><b>東京キー局 por <code>mov3.co</code> (960×540, requiere Referer):</b> los seis conectaron; NHK G (nhk4), NTV (ntv5), TV Asahi (tvasahi), Fuji (fujitv4) y TV Tokyo (tvtokyo) pasaron 60 s y 300 s y son el Best de su canal. TBS (tbs5) falló los 300 s → <code>[inestable]</code>.</li>
+<li><b>山形の地デジ (<code>tv-stream-test.daydreamer-json.cc</code>):</b> NHK総合 (JOJG) 1440×1080 HEVC 59.94, 300 s OK → Best de NHK G; さくらんぼテレビ y テレビユー山形 1440×1080 mpeg2, 300 s OK; YTS en 320×180. El YTS de <code>tv2.jptv.live</code> (1280×720) es el Best de YTS.</li>
+<li><b>TVer simulcast a medianoche (00:22–00:30 JST):</b> NTV y TV Tokyo en pantalla fija y silenciosa, TBS con pantalla fija y audio, TV Asahi sin audio → <code>[inestable]</code>; Fuji con movimiento y audio → VERIFIED WORKING. 日テレNEWS24 y TBS NEWS DIG en vivo (300 s OK). TVer queda como respaldo.</li>
+<li><b><code>coffee.linxei.biz.id</code> («Zhen Streamer», 1080p HEVC):</b> solo 2 de 18 URLs conectaron (NHK E, 10 s de 60 → <code>[inestable]</code>; Fuji, 0 s). Sin él quedan fuera 関西テレビ, 読売テレビ, MBS, ABC, テレビ大阪, KBS京都 y TOKYO MX2, que el 25/12 estaban como Best alternativo.</li>
+<li><b>FAST:</b> FASHIONPLUS y GOLF LIFE pasan los 60 s (VERIFIED WORKING); Lemino TV (32 s), ぴあ落語 (0 s), キャンプ・アウトドア (0 s) y that's 70s (0 s) quedan <code>[inestable]</code>. El relay <code>primehome</code> sigue en 403.</li>
 </ul>
 </div>
 
 <div class="kpi">
-<div><b>7</b>verified 地デジ streams</div>
-<div><b>37</b>verified working streams</div>
-<div><b>18</b>working but unstable</div>
-<div><b>44</b>channels with ≥1 working source</div>
-<div><b>3/6</b>priority channels verified</div>
+<div><b>11</b>verified 地デジ streams</div>
+<div><b>43</b>verified working streams</div>
+<div><b>11</b>working but unstable</div>
+<div><b>37</b>channels with ≥1 working source</div>
+<div><b>5/6</b>priority channels verified</div>
 <div><b>0/9</b>secondary targets verified</div>
-<div><b>14</b>streams passed 5-min test</div>
+<div><b>18</b>streams passed 5-min test</div>
 </div>
 
 <h2>1. Priority channels (Tokyo key stations)</h2>
@@ -46,38 +46,26 @@ th{background:#f3f5f7;position:sticky;top:0}
 <td><span class=mono>https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/hevc/playlist.m3u8</span></td><td>2</td></tr><tr><td><b>NTV (Nippon TV)</b><br><span class=jp>日本テレビ</span></td>
 <td class=ok>VERIFIED WORKING · 地デジ</td><td>960×540 25.0fps<br><span class=mono>h264/aac</span></td>
 <td>60.0s / 60s<br>score 9.8</td><td>Referer: https://mov3.co/</td>
-<td><span class=mono>https://ntv5.mov3.co/hls/ntv.m3u8</span></td><td>2</td></tr><tr><td><b>TV Asahi</b><br><span class=jp>テレビ朝日</span></td>
-<td class=warn>WORKING BUT UNSTABLE · 地デジ</td><td>1920×1080 30.0fps<br><span class=mono>hevc/aac</span></td>
-<td>no long test<br>score 11.8</td><td>No</td>
-<td><span class=mono>https://coffee.linxei.biz.id/stream/jp/b7a7ab7e6e98638a/stream-output.m3u8?mode=hls</span></td><td>1</td></tr><tr><td><b>TBS TV</b><br><span class=jp>TBSテレビ</span></td>
-<td class=ok>VERIFIED WORKING · TVer/otro</td><td>1280×720 29.97fps<br><span class=mono>h264/aac</span></td>
-<td>300.03s / 300s ✓<br>score 12.7</td><td>No</td>
-<td><span class=mono>https://live-tver-simul-tbs.streaks.jp/8e4c80725b9842cdb0f6f91260945222/b72f7e116957436b824f95d</span></td><td>0</td></tr><tr><td><b>Fuji TV</b><br><span class=jp>フジテレビ</span></td>
-<td class=warn>WORKING BUT UNSTABLE · 地デジ</td><td>1920×1080 30.0fps<br><span class=mono>hevc/aac</span></td>
-<td>no long test<br>score 11.8</td><td>No</td>
-<td><span class=mono>https://coffee.linxei.biz.id/stream/jp/53d6995b86d9f774/stream-output.m3u8?mode=hls</span></td><td>1</td></tr><tr><td><b>TV Tokyo</b><br><span class=jp>テレビ東京</span></td>
-<td class=warn>WORKING BUT UNSTABLE · TVer/otro</td><td>1280×720 29.97fps<br><span class=mono>h264/aac</span></td>
-<td>300.03s / 300s ✓<br>score 12.7</td><td>No</td>
-<td><span class=mono>https://live-tver-simul-tx.streaks.jp/035622a82bcb46bc8e41ca5351f95a00/3887c96991ce4ae1bec43ea1</span></td><td>0</td></tr><tr><td><b>TOKYO MX1</b><br><span class=jp>TOKYO MX1</span></td>
+<td><span class=mono>https://ntv5.mov3.co/hls/ntv.m3u8</span></td><td>1</td></tr><tr><td><b>TV Asahi</b><br><span class=jp>テレビ朝日</span></td>
+<td class=ok>VERIFIED WORKING · 地デジ</td><td>960×540 25.0fps<br><span class=mono>h264/aac</span></td>
+<td>300.0s / 300s ✓<br>score 11.3</td><td>Referer: https://mov3.co/</td>
+<td><span class=mono>https://tvasahi.mov3.co/hls/tvasahi.m3u8</span></td><td>1</td></tr><tr><td><b>TBS TV</b><br><span class=jp>TBSテレビ</span></td>
+<td class=warn>WORKING BUT UNSTABLE · 地デジ</td><td>960×540 25.0fps<br><span class=mono>h264/aac</span></td>
+<td>60.0s / 60s<br>score 9.8</td><td>Referer: https://mov3.co/</td>
+<td><span class=mono>https://tbs5.mov3.co/hls/tbs.m3u8</span></td><td>1</td></tr><tr><td><b>Fuji TV</b><br><span class=jp>フジテレビ</span></td>
+<td class=ok>VERIFIED WORKING · 地デジ</td><td>960×540 25.0fps<br><span class=mono>h264/aac</span></td>
+<td>300.0s / 300s ✓<br>score 11.3</td><td>Referer: https://mov3.co/</td>
+<td><span class=mono>https://fujitv4.mov3.co/hls/fujitv.m3u8</span></td><td>2</td></tr><tr><td><b>TV Tokyo</b><br><span class=jp>テレビ東京</span></td>
+<td class=ok>VERIFIED WORKING · 地デジ</td><td>960×540 25.0fps<br><span class=mono>h264/aac</span></td>
+<td>300.0s / 300s ✓<br>score 11.3</td><td>Referer: https://mov3.co/</td>
+<td><span class=mono>https://tvtokyo.mov3.co/hls/tvtokyo.m3u8</span></td><td>1</td></tr><tr><td><b>TOKYO MX1</b><br><span class=jp>TOKYO MX1</span></td>
 <td class=bad>NOT AVAILABLE</td><td>—</td><td>—</td><td>—</td><td><i>see “Unavailable channels” below</i></td><td>0</td></tr><tr><td><b>TOKYO MX2</b><br><span class=jp>TOKYO MX2</span></td>
-<td class=warn>WORKING BUT UNSTABLE · 地デジ</td><td>1280×720 25.0fps<br><span class=mono>h264/aac</span></td>
-<td>no long test<br>score 8.1</td><td>No</td>
-<td><span class=mono>https://coffee.linxei.biz.id/stream/jp/7df7b52cf6ec9fc1/stream-output.m3u8?mode=hls</span></td><td>0</td></tr><tr><td><b>Kansai TV (Kantele)</b><br><span class=jp>関西テレビ</span></td>
-<td class=warn>WORKING BUT UNSTABLE · 地デジ</td><td>1920×1080 30.0fps<br><span class=mono>hevc/aac</span></td>
-<td>no long test<br>score 11.8</td><td>No</td>
-<td><span class=mono>https://coffee.linxei.biz.id/stream/jp/8cb52074f1e647f3/stream-output.m3u8?mode=hls</span></td><td>0</td></tr><tr><td><b>Yomiuri TV (ytv)</b><br><span class=jp>読売テレビ</span></td>
-<td class=warn>WORKING BUT UNSTABLE · 地デジ</td><td>1920×1080 30.0fps<br><span class=mono>hevc/aac</span></td>
-<td>no long test<br>score 11.8</td><td>No</td>
-<td><span class=mono>https://coffee.linxei.biz.id/stream/jp/c61f4266deb75157/stream-output.m3u8?mode=hls</span></td><td>0</td></tr><tr><td><b>MBS TV</b><br><span class=jp>毎日放送</span></td>
-<td class=warn>WORKING BUT UNSTABLE · 地デジ</td><td>1920×1080 30.0fps<br><span class=mono>hevc/aac</span></td>
-<td>no long test<br>score 11.8</td><td>No</td>
-<td><span class=mono>https://coffee.linxei.biz.id/stream/jp/1724a118a1d341e2/stream-output.m3u8?mode=hls</span></td><td>0</td></tr><tr><td><b>ABC TV (Asahi Hoso)</b><br><span class=jp>朝日放送テレビ</span></td>
-<td class=warn>WORKING BUT UNSTABLE · 地デジ</td><td>1920×1080 30.0fps<br><span class=mono>hevc/aac</span></td>
-<td>no long test<br>score 11.8</td><td>No</td>
-<td><span class=mono>https://coffee.linxei.biz.id/stream/jp/d6464424787893ae/stream-output.m3u8?mode=hls</span></td><td>0</td></tr><tr><td><b>TV Osaka</b><br><span class=jp>テレビ大阪</span></td>
-<td class=warn>WORKING BUT UNSTABLE · 地デジ</td><td>1920×1080 30.0fps<br><span class=mono>hevc/aac</span></td>
-<td>no long test<br>score 11.8</td><td>No</td>
-<td><span class=mono>https://coffee.linxei.biz.id/stream/jp/11aa64a757e1b633/stream-output.m3u8?mode=hls</span></td><td>0</td></tr><tr><td><b>Chukyo TV</b><br><span class=jp>中京テレビ</span></td>
+<td class=bad>NOT AVAILABLE</td><td>—</td><td>—</td><td>—</td><td><i>see “Unavailable channels” below</i></td><td>0</td></tr><tr><td><b>Kansai TV (Kantele)</b><br><span class=jp>関西テレビ</span></td>
+<td class=bad>NOT AVAILABLE</td><td>—</td><td>—</td><td>—</td><td><i>see “Unavailable channels” below</i></td><td>0</td></tr><tr><td><b>Yomiuri TV (ytv)</b><br><span class=jp>読売テレビ</span></td>
+<td class=bad>NOT AVAILABLE</td><td>—</td><td>—</td><td>—</td><td><i>see “Unavailable channels” below</i></td><td>0</td></tr><tr><td><b>MBS TV</b><br><span class=jp>毎日放送</span></td>
+<td class=bad>NOT AVAILABLE</td><td>—</td><td>—</td><td>—</td><td><i>see “Unavailable channels” below</i></td><td>0</td></tr><tr><td><b>ABC TV (Asahi Hoso)</b><br><span class=jp>朝日放送テレビ</span></td>
+<td class=bad>NOT AVAILABLE</td><td>—</td><td>—</td><td>—</td><td><i>see “Unavailable channels” below</i></td><td>0</td></tr><tr><td><b>TV Osaka</b><br><span class=jp>テレビ大阪</span></td>
+<td class=bad>NOT AVAILABLE</td><td>—</td><td>—</td><td>—</td><td><i>see “Unavailable channels” below</i></td><td>0</td></tr><tr><td><b>Chukyo TV</b><br><span class=jp>中京テレビ</span></td>
 <td class=bad>NOT AVAILABLE</td><td>—</td><td>—</td><td>—</td><td><i>see “Unavailable channels” below</i></td><td>0</td></tr><tr><td><b>Hokkaido TV (HTB)</b><br><span class=jp>北海道テレビ</span></td>
 <td class=bad>NOT AVAILABLE</td><td>—</td><td>—</td><td>—</td><td><i>see “Unavailable channels” below</i></td><td>0</td></tr>
 </table>
@@ -89,248 +77,245 @@ th{background:#f3f5f7;position:sticky;top:0}
 <td>VERIFIED WORKING</td><td>1440×1080 59.94fps</td><td>hevc/aac</td>
 <td>✓ 60.01s / ✓ 300.02s</td>
 <td>No</td><td>19.5</td><td class=mono>https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/hevc/playlist.m</td>
-<td><span class=mono>iptvorg_streams_jp.m3u</span></td><td>2026-12-24 21:04:27</td></tr><tr><td>NHK G (Tokyo)</td><td>NHK General TV JOJG-DTV (1080i)</td>
-<td>VERIFIED WORKING</td><td>1440×1080 29.97fps</td><td>mpeg2video/aac</td>
-<td>✓ 60.01s / ✓ 300.02s</td>
-<td>No</td><td>18.9</td><td class=mono>https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/master.m3u8</td>
-<td><span class=mono>iptvorg_jp.m3u, iptvorg_streams_jp.m3u</span></td><td>2026-12-24 21:04:16</td></tr><tr><td>Fuji TV</td><td>フジテレビ</td>
-<td>WORKING BUT UNSTABLE</td><td>1280×720 29.97fps</td><td>h264/aac</td>
+<td><span class=mono>iptv-org_streams_jp.m3u, iptvorg_streams_jp.m3u</span></td><td>2026-12-25 12:09:50</td></tr><tr><td>Fuji TV</td><td>フジテレビ</td>
+<td>VERIFIED WORKING</td><td>1280×720 29.97fps</td><td>h264/aac</td>
 <td>✓ 60.03s / ✓ 300.03s</td>
 <td>No</td><td>12.7</td><td class=mono>https://live-tver-simul-cx.streaks.jp/a78ebf1910144ba287907ec691bdc863/4817bf371f214463a36</td>
-<td><span class=mono></span></td><td>2026-12-24 10:11:45</td></tr><tr><td>NTV (Nippon TV)</td><td>日テレ</td>
+<td><span class=mono>dbghelp_japan.m3u8</span></td><td>2026-12-25 12:09:18</td></tr><tr><td>NTV (Nippon TV)</td><td>日テレ</td>
 <td>WORKING BUT UNSTABLE</td><td>1280×720 29.97fps</td><td>h264/aac</td>
 <td>✓ 60.03s / ✓ 300.03s</td>
 <td>No</td><td>12.7</td><td class=mono>https://live-tver-simul-ntv.streaks.jp/938232e586b34196b704a5839663984b/cb593b5eafbb464590</td>
-<td><span class=mono></span></td><td>2026-12-24 10:12:02</td></tr><tr><td>TBS TV</td><td>TBS</td>
-<td>VERIFIED WORKING</td><td>1280×720 29.97fps</td><td>h264/aac</td>
+<td><span class=mono>dbghelp_japan.m3u8</span></td><td>2026-12-25 12:09:16</td></tr><tr><td>TBS TV</td><td>TBS</td>
+<td>WORKING BUT UNSTABLE</td><td>1280×720 29.97fps</td><td>h264/aac</td>
 <td>✓ 60.03s / ✓ 300.03s</td>
 <td>No</td><td>12.7</td><td class=mono>https://live-tver-simul-tbs.streaks.jp/8e4c80725b9842cdb0f6f91260945222/b72f7e116957436b82</td>
-<td><span class=mono></span></td><td>2026-12-24 10:12:43</td></tr><tr><td>TV Asahi</td><td>テレビ朝日</td>
+<td><span class=mono>dbghelp_japan.m3u8</span></td><td>2026-12-25 12:09:18</td></tr><tr><td>TV Asahi</td><td>テレビ朝日</td>
 <td>WORKING BUT UNSTABLE</td><td>1280×720 29.97fps</td><td>h264/aac</td>
 <td>✓ 60.03s / ✓ 300.03s</td>
 <td>No</td><td>12.7</td><td class=mono>https://live-tver-simul-ex.streaks.jp/498c4512f66846f1b0a5a3320ee035c3/ce98cb0b48994b50a76</td>
-<td><span class=mono></span></td><td>2026-12-24 10:13:24</td></tr><tr><td>TV Tokyo</td><td>テレ東</td>
+<td><span class=mono>dbghelp_japan.m3u8</span></td><td>2026-12-25 12:09:17</td></tr><tr><td>TV Tokyo</td><td>テレ東</td>
 <td>WORKING BUT UNSTABLE</td><td>1280×720 29.97fps</td><td>h264/aac</td>
 <td>✓ 60.03s / ✓ 300.03s</td>
 <td>No</td><td>12.7</td><td class=mono>https://live-tver-simul-tx.streaks.jp/035622a82bcb46bc8e41ca5351f95a00/3887c96991ce4ae1bec</td>
-<td><span class=mono></span></td><td>2026-12-24 10:14:01</td></tr><tr><td>Fuji TV</td><td>Fuji TV</td>
+<td><span class=mono>dbghelp_japan.m3u8</span></td><td>2026-12-25 12:09:18</td></tr><tr><td>Fuji TV</td><td>Fuji TV</td>
 <td>WORKING BUT UNSTABLE</td><td>1920×1080 30.0fps</td><td>hevc/aac</td>
 <td>— / —</td>
 <td>No</td><td>11.8</td><td class=mono>https://coffee.linxei.biz.id/stream/jp/53d6995b86d9f774/stream-output.m3u8?mode=hls</td>
-<td><span class=mono>linxei_master.m3u</span></td><td>2026-12-24 20:54:54</td></tr><tr><td>NHK G (Tokyo)</td><td>NHK G SUB</td>
-<td>WORKING BUT UNSTABLE</td><td>1920×1080 30.0fps</td><td>h264/aac</td>
-<td>— / —</td>
-<td>No</td><td>11.8</td><td class=mono>https://coffee.linxei.biz.id/stream/jp/f43c84e97fe14a66/stream-output.m3u8?mode=hls</td>
-<td><span class=mono>linxei_master.m3u</span></td><td>2026-12-24 20:55:28</td></tr><tr><td>NTV (Nippon TV)</td><td>NTV</td>
-<td>WORKING BUT UNSTABLE</td><td>1920×1080 30.0fps</td><td>hevc/aac</td>
-<td>— / —</td>
-<td>No</td><td>11.8</td><td class=mono>https://coffee.linxei.biz.id/stream/jp/ae6184e2eb93cf9e/stream-output.m3u8?mode=hls</td>
-<td><span class=mono>linxei_master.m3u</span></td><td>2026-12-24 20:55:58</td></tr><tr><td>TV Asahi</td><td>TV Asahi</td>
-<td>WORKING BUT UNSTABLE</td><td>1920×1080 30.0fps</td><td>hevc/aac</td>
-<td>— / —</td>
-<td>No</td><td>11.8</td><td class=mono>https://coffee.linxei.biz.id/stream/jp/b7a7ab7e6e98638a/stream-output.m3u8?mode=hls</td>
-<td><span class=mono>linxei_master.m3u</span></td><td>2026-12-24 20:56:38</td></tr><tr><td>NTV (Nippon TV)</td><td>日本テレビ Ⓖ</td>
+<td><span class=mono>linxei_master.m3u</span></td><td>2026-12-25 12:10:14</td></tr><tr><td>Fuji TV</td><td>フジテレビ Ⓖ</td>
+<td>VERIFIED WORKING</td><td>960×540 25.0fps</td><td>h264/aac</td>
+<td>✓ 60.0s / ✓ 300.0s</td>
+<td>Yes</td><td>11.3</td><td class=mono>https://fujitv4.mov3.co/hls/fujitv.m3u8</td>
+<td><span class=mono>Free-TV-IPTV_japan.m3u8, freetv_japan.m3u8</span></td><td>2026-12-25 12:07:33</td></tr><tr><td>NHK G (Tokyo)</td><td>NHK総合 (東京) Ⓖ</td>
+<td>VERIFIED WORKING</td><td>960×540 25.0fps</td><td>h264/aac</td>
+<td>✓ 60.0s / ✓ 300.0s</td>
+<td>Yes</td><td>11.3</td><td class=mono>https://nhk4.mov3.co/hls/nhk.m3u8</td>
+<td><span class=mono>Free-TV-IPTV_japan.m3u8, freetv_japan.m3u8</span></td><td>2026-12-25 12:07:32</td></tr><tr><td>TV Asahi</td><td>テレビ朝日 Ⓖ</td>
+<td>VERIFIED WORKING</td><td>960×540 25.0fps</td><td>h264/aac</td>
+<td>✓ 60.0s / ✓ 300.0s</td>
+<td>Yes</td><td>11.3</td><td class=mono>https://tvasahi.mov3.co/hls/tvasahi.m3u8</td>
+<td><span class=mono>Free-TV-IPTV_japan.m3u8, freetv_japan.m3u8</span></td><td>2026-12-25 12:07:33</td></tr><tr><td>TV Tokyo</td><td>テレビ東京 Ⓖ</td>
+<td>VERIFIED WORKING</td><td>960×540 25.0fps</td><td>h264/aac</td>
+<td>✓ 60.0s / ✓ 300.0s</td>
+<td>Yes</td><td>11.3</td><td class=mono>https://tvtokyo.mov3.co/hls/tvtokyo.m3u8</td>
+<td><span class=mono>Free-TV-IPTV_japan.m3u8, freetv_japan.m3u8</span></td><td>2026-12-25 12:07:33</td></tr><tr><td>NTV (Nippon TV)</td><td>日本テレビ Ⓖ</td>
 <td>VERIFIED WORKING</td><td>960×540 25.0fps</td><td>h264/aac</td>
 <td>✓ 60.0s / —</td>
 <td>Yes</td><td>9.8</td><td class=mono>https://ntv5.mov3.co/hls/ntv.m3u8</td>
-<td><span class=mono>freetv_japan.m3u8, iptvorg_jp.m3u</span></td><td>2026-12-24 21:03:48</td></tr><tr><td>Reuters 60</td><td>Reuters 60</td>
+<td><span class=mono>Free-TV-IPTV_japan.m3u8, freetv_japan.m3u8</span></td><td>2026-12-25 12:07:32</td></tr><tr><td>TBS TV</td><td>TBSテレビ Ⓖ</td>
+<td>WORKING BUT UNSTABLE</td><td>960×540 25.0fps</td><td>h264/aac</td>
+<td>✓ 60.0s / —</td>
+<td>Yes</td><td>9.8</td><td class=mono>https://tbs5.mov3.co/hls/tbs.m3u8</td>
+<td><span class=mono>Free-TV-IPTV_japan.m3u8, freetv_japan.m3u8</span></td><td>2026-12-25 12:07:33</td></tr><tr><td>NHK G (Tokyo)</td><td>NHK General TV JOJG-DTV (1080i)</td>
+<td>VERIFIED WORKING</td><td>320×180 14.985fps</td><td>h264/aac</td>
+<td>✓ 60.01s / ✓ 300.02s</td>
+<td>No</td><td>9.6</td><td class=mono>https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/master.m3u8</td>
+<td><span class=mono>iptv-org_jp.m3u, iptv-org_streams_jp.m3u</span></td><td>2026-12-25 12:09:37</td></tr><tr><td>Fashion Plus (FAST)</td><td>FASHIONPLUS (FAST)</td>
+<td>VERIFIED WORKING</td><td>1920×1080 29.97fps</td><td>h264/aac</td>
+<td>✓ 60.03s / —</td>
+<td>No</td><td>15.2</td><td class=mono>https://livetv.fastv.jp/channel_assembly/69609952725E0FA3B987/master.m3u8</td>
+<td><span class=mono>MrKagesan_jp.m3u, mrkagesan.m3u</span></td><td>2026-12-25 12:08:56</td></tr><tr><td>Golf Life (FAST)</td><td>GOLF LIFE (FAST)</td>
+<td>VERIFIED WORKING</td><td>1920×1080 29.97fps</td><td>h264/aac</td>
+<td>✓ 60.03s / —</td>
+<td>No</td><td>15.2</td><td class=mono>https://livetv.fastv.jp/channel_assembly/69607D5C725E103DDF9D/master.m3u8</td>
+<td><span class=mono>MrKagesan_jp.m3u, mrkagesan.m3u</span></td><td>2026-12-25 12:08:20</td></tr><tr><td>Reuters 60</td><td>Reuters 60</td>
 <td>VERIFIED WORKING</td><td>1920×1080 29.97fps</td><td>h264/aac</td>
 <td>✓ 60.03s / —</td>
 <td>No</td><td>15.2</td><td class=mono>https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00453-reuters-reuters-hls-rakutenjp/playlist.</td>
-<td><span class=mono></span></td><td>2026-12-24 09:51:06</td></tr><tr><td>Lemino TV (FAST)</td><td>LeminoTV (FAST)</td>
-<td>VERIFIED WORKING</td><td>1920×1080 29.97fps</td><td>h264/aac</td>
-<td>✓ 60.03s / —</td>
-<td>No</td><td>15.2</td><td class=mono>https://livetv.fastv.jp/channel_assembly/696082290000105F1525/master.m3u8</td>
-<td><span class=mono></span></td><td>2026-12-24 09:50:50</td></tr><tr><td>Pureiba! (FAST)</td><td>ぷれいば！</td>
+<td><span class=mono>MrKagesan_jp.m3u, mrkagesan.m3u</span></td><td>2026-12-25 12:08:14</td></tr><tr><td>Pureiba! (FAST)</td><td>ぷれいば！</td>
 <td>VERIFIED WORKING</td><td>1920×1080 29.97fps</td><td>h264/None</td>
 <td>✓ 60.03s / —</td>
 <td>No</td><td>15.2</td><td class=mono>https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-game-cmaf-rakutenjp/play</td>
-<td><span class=mono></span></td><td>2026-12-24 09:51:35</td></tr><tr><td>Pia Rakugo (FAST)</td><td>ぴあ落語ざんまい (FAST)</td>
-<td>VERIFIED WORKING</td><td>1920×1080 29.97fps</td><td>h264/aac</td>
-<td>✓ 60.03s / —</td>
-<td>No</td><td>15.2</td><td class=mono>https://livetv.fastv.jp/channel_assembly/69608EE9725E0F73BF30/master.m3u8</td>
-<td><span class=mono></span></td><td>2026-12-24 09:51:30</td></tr><tr><td>Business Premium (FAST)</td><td>ビジネス・プレミアム (FAST)</td>
+<td><span class=mono>MrKagesan_jp.m3u, mrkagesan.m3u</span></td><td>2026-12-25 12:08:53</td></tr><tr><td>Business Premium (FAST)</td><td>ビジネス・プレミアム (FAST)</td>
 <td>VERIFIED WORKING</td><td>1920×1080 29.97fps</td><td>h264/aac</td>
 <td>✓ 60.03s / —</td>
 <td>No</td><td>15.2</td><td class=mono>https://livetv.fastv.jp/channel_assembly/69607EBD725E0F65BEE4/master.m3u8</td>
-<td><span class=mono></span></td><td>2026-12-24 09:51:41</td></tr><tr><td>Animax FREE (FAST)</td><td>アニマックス FREE (FAST)</td>
+<td><span class=mono>MrKagesan_jp.m3u, mrkagesan.m3u</span></td><td>2026-12-25 12:08:14</td></tr><tr><td>Animax FREE (FAST)</td><td>アニマックス FREE (FAST)</td>
 <td>VERIFIED WORKING</td><td>1920×1080 29.97fps</td><td>h264/aac</td>
 <td>✓ 60.03s / —</td>
 <td>No</td><td>15.2</td><td class=mono>https://livetv.fastv.jp/channel_assembly/69608FB2725E0FA3B972/master.m3u8</td>
-<td><span class=mono></span></td><td>2026-12-24 09:51:35</td></tr><tr><td>Igo &amp; Shogi Light (FAST)</td><td>囲碁・将棋ライト (FAST)</td>
+<td><span class=mono>MrKagesan_jp.m3u, mrkagesan.m3u</span></td><td>2026-12-25 12:08:35</td></tr><tr><td>Igo &amp; Shogi Light (FAST)</td><td>囲碁・将棋ライト (FAST)</td>
 <td>VERIFIED WORKING</td><td>1920×1080 29.97fps</td><td>h264/aac</td>
 <td>✓ 60.03s / —</td>
 <td>No</td><td>15.2</td><td class=mono>https://livetv.fastv.jp/channel_assembly/69998C7B725E30DA4170/master.m3u8</td>
-<td><span class=mono></span></td><td>2026-12-24 09:51:44</td></tr><tr><td>NewsWorld</td><td>NewsWorld</td>
+<td><span class=mono>MrKagesan_jp.m3u, mrkagesan.m3u</span></td><td>2026-12-25 12:08:57</td></tr><tr><td>NewsWorld</td><td>NewsWorld</td>
 <td>VERIFIED WORKING</td><td>1920×1080 25.0fps</td><td>h264/aac</td>
 <td>✓ 60.0s / —</td>
 <td>No</td><td>15.1</td><td class=mono>https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-newsworld-rakutenjp/pla</td>
-<td><span class=mono></span></td><td>2026-12-24 09:51:04</td></tr><tr><td>that&#x27;s 70s</td><td>that’s 70s</td>
+<td><span class=mono>MrKagesan_jp.m3u, mrkagesan.m3u</span></td><td>2026-12-25 12:08:13</td></tr><tr><td>that&#x27;s 80s</td><td>that’s 80s</td>
 <td>VERIFIED WORKING</td><td>1920×1080 25.0fps</td><td>h264/aac</td>
 <td>✓ 60.0s / —</td>
-<td>No</td><td>15.1</td><td class=mono>https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightningnow70s-rakuten</td>
-<td><span class=mono></span></td><td>2026-12-24 09:51:25</td></tr><tr><td>that&#x27;s 80s</td><td>that’s 80s</td>
-<td>VERIFIED WORKING</td><td>1920×1080 25.0fps</td><td>h264/aac</td>
-<td>✓ 60.04s / —</td>
 <td>No</td><td>15.1</td><td class=mono>https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightningnow80s-rakuten</td>
-<td><span class=mono></span></td><td>2026-12-24 09:51:25</td></tr><tr><td>that&#x27;s 90s00s</td><td>that’s 90s00s</td>
+<td><span class=mono>MrKagesan_jp.m3u, mrkagesan.m3u</span></td><td>2026-12-25 12:08:38</td></tr><tr><td>that&#x27;s 90s00s</td><td>that’s 90s00s</td>
 <td>VERIFIED WORKING</td><td>1920×1080 25.0fps</td><td>h264/aac</td>
 <td>✓ 60.0s / —</td>
 <td>No</td><td>15.1</td><td class=mono>https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightning-now90s00s-rak</td>
-<td><span class=mono></span></td><td>2026-12-24 09:51:26</td></tr><tr><td>CGNTV Japan</td><td>CGNTV Japan (1080p)</td>
+<td><span class=mono>MrKagesan_jp.m3u, mrkagesan.m3u</span></td><td>2026-12-25 12:08:39</td></tr><tr><td>CGNTV Japan</td><td>CGNTV Japan (1080p)</td>
 <td>VERIFIED WORKING</td><td>1920×1080 29.97fps</td><td>h264/aac</td>
 <td>✓ 60.03s / —</td>
 <td>No</td><td>14.4</td><td class=mono>https://d2p4mrcwl6ly4.cloudfront.net/out/v1/8d50f69fdbbf411a8d302743e4263716/CGNWebLiveJP.</td>
-<td><span class=mono></span></td><td>2026-12-24 09:50:16</td></tr><tr><td>Fashion Plus (FAST)</td><td>FASHIONPLUS (FAST)</td>
+<td><span class=mono>iptv-org_jp.m3u, iptv-org_streams_jp.m3u</span></td><td>2026-12-25 12:09:34</td></tr><tr><td>Pia Rakugo (FAST)</td><td>ぴあ落語ざんまい (FAST)</td>
 <td>WORKING BUT UNSTABLE</td><td>1920×1080 29.97fps</td><td>h264/aac</td>
-<td>✓ 19.92s / —</td>
-<td>No</td><td>13.7</td><td class=mono>https://livetv.fastv.jp/channel_assembly/69609952725E0FA3B987/master.m3u8</td>
-<td><span class=mono></span></td><td>2026-12-24 09:50:19</td></tr><tr><td>Camp &amp; Outdoor (FAST)</td><td>キャンプ・アウトドア (FAST)</td>
-<td>VERIFIED WORKING</td><td>1280×720 29.97fps</td><td>h264/aac</td>
-<td>✓ 60.03s / —</td>
-<td>No</td><td>11.6</td><td class=mono>https://livetv.fastv.jp/channel_assembly/69607E1D725E0FB5AC23/master.m3u8</td>
-<td><span class=mono></span></td><td>2026-12-24 09:51:38</td></tr><tr><td>K-Culture Channel (FAST)</td><td>韓流チャンネル (FAST)</td>
-<td>VERIFIED WORKING</td><td>1280×720 29.97fps</td><td>h264/aac</td>
-<td>✓ 60.03s / —</td>
-<td>No</td><td>11.6</td><td class=mono>https://livetv.fastv.jp/channel_assembly/6960905473F5101B6A17/master.m3u8</td>
-<td><span class=mono></span></td><td>2026-12-24 09:51:47</td></tr><tr><td>GSTV (Golf)</td><td>GSTV (720p)</td>
+<td>— / —</td>
+<td>No</td><td>13.7</td><td class=mono>https://livetv.fastv.jp/channel_assembly/69608EE9725E0F73BF30/master.m3u8</td>
+<td><span class=mono>MrKagesan_jp.m3u, mrkagesan.m3u</span></td><td>2026-12-25 12:08:56</td></tr><tr><td>Camp &amp; Outdoor (FAST)</td><td>キャンプ・アウトドア (FAST)</td>
+<td>WORKING BUT UNSTABLE</td><td>1920×1080 29.97fps</td><td>h264/aac</td>
+<td>— / —</td>
+<td>No</td><td>13.7</td><td class=mono>https://livetv.fastv.jp/channel_assembly/69607E1D725E0FB5AC23/master.m3u8</td>
+<td><span class=mono>MrKagesan_jp.m3u, mrkagesan.m3u</span></td><td>2026-12-25 12:08:47</td></tr><tr><td>that&#x27;s 70s</td><td>that’s 70s</td>
+<td>WORKING BUT UNSTABLE</td><td>1920×1080 25.0fps</td><td>h264/aac</td>
+<td>— / —</td>
+<td>No</td><td>13.6</td><td class=mono>https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightningnow70s-rakuten</td>
+<td><span class=mono>MrKagesan_jp.m3u, mrkagesan.m3u</span></td><td>2026-12-25 12:08:38</td></tr><tr><td>GSTV (Golf)</td><td>GSTV (720p)</td>
 <td>VERIFIED WORKING</td><td>1280×720 59.94fps</td><td>h264/None</td>
 <td>✓ 60.01s / —</td>
 <td>No</td><td>11.4</td><td class=mono>https://japaneast.av.mk.io/mediakindcdn-mediakind/ca01a143-f823-4432-b670-c22ff9643ce4/ind</td>
-<td><span class=mono></span></td><td>2026-12-24 09:50:21</td></tr><tr><td>GSTV (Golf)</td><td>GSTV</td>
+<td><span class=mono>iptv-org_jp.m3u, iptv-org_streams_jp.m3u</span></td><td>2026-12-25 12:09:35</td></tr><tr><td>GSTV (Golf)</td><td>GSTV</td>
 <td>VERIFIED WORKING</td><td>1280×720 29.97fps</td><td>h264/None</td>
 <td>✓ 60.03s / —</td>
 <td>No</td><td>10.8</td><td class=mono>https://rch01e-alive-hls.akamaized.net/15bcd044c531aa99/out/v1/339db39dc83c421f94a8cebb777</td>
-<td><span class=mono></span></td><td>2026-12-24 09:50:21</td></tr><tr><td>Golf Life (FAST)</td><td>GOLF LIFE (FAST)</td>
-<td>WORKING BUT UNSTABLE</td><td>1280×720 29.97fps</td><td>h264/aac</td>
-<td>✓ 19.99s / —</td>
-<td>No</td><td>10.1</td><td class=mono>https://livetv.fastv.jp/channel_assembly/69607D5C725E103DDF9D/master.m3u8</td>
-<td><span class=mono></span></td><td>2026-12-24 09:50:21</td></tr><tr><td>that&#x27;s Rock</td><td>that’s Rock</td>
+<td><span class=mono>MrKagesan_jp.m3u, mrkagesan.m3u</span></td><td>2026-12-25 12:09:10</td></tr><tr><td>K-Culture Channel (FAST)</td><td>韓流チャンネル (FAST)</td>
+<td>VERIFIED WORKING</td><td>1280×720 29.97fps</td><td>h264/aac</td>
+<td>✓ 57.99s / —</td>
+<td>No</td><td>10.1</td><td class=mono>https://livetv.fastv.jp/channel_assembly/6960905473F5101B6A17/master.m3u8</td>
+<td><span class=mono>MrKagesan_jp.m3u, mrkagesan.m3u</span></td><td>2026-12-25 12:09:08</td></tr><tr><td>Lemino TV (FAST)</td><td>LeminoTV (FAST)</td>
+<td>WORKING BUT UNSTABLE</td><td>852×480 29.97fps</td><td>h264/aac</td>
+<td>✓ 32.0s / —</td>
+<td>No</td><td>7.7</td><td class=mono>https://livetv.fastv.jp/channel_assembly/696082290000105F1525/master.m3u8</td>
+<td><span class=mono>MrKagesan_jp.m3u, mrkagesan.m3u</span></td><td>2026-12-25 12:08:25</td></tr><tr><td>that&#x27;s Rock</td><td>that’s Rock</td>
 <td>VERIFIED WORKING</td><td>426×240 25.0fps</td><td>h264/aac</td>
 <td>✓ 60.0s / —</td>
 <td>No</td><td>6.7</td><td class=mono>https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightningnowrock-rakute</td>
-<td><span class=mono></span></td><td>2026-12-24 09:51:27</td></tr><tr><td>NHK WORLD-JAPAN</td><td>NHK World-Japan (1080p)</td>
+<td><span class=mono>MrKagesan_jp.m3u, mrkagesan.m3u</span></td><td>2026-12-25 12:08:39</td></tr><tr><td>NHK WORLD-JAPAN</td><td>NHK World-Japan (576p)</td>
+<td>VERIFIED WORKING</td><td>1920×1080 50.0fps</td><td>h264/None</td>
+<td>✓ 59.98s / —</td>
+<td>No</td><td>14.8</td><td class=mono>https://fta.ektv.in/live/417/master.m3u8</td>
+<td><span class=mono>iptv-org_streams_jp.m3u, iptvorg_streams_jp.m3u</span></td><td>2026-12-25 12:10:05</td></tr><tr><td>NHK WORLD-JAPAN</td><td>NHK World-Japan (1080p)</td>
 <td>VERIFIED WORKING</td><td>1920×1080 29.97fps</td><td>h264/None</td>
 <td>✓ 60.03s / —</td>
 <td>No</td><td>14.4</td><td class=mono>https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8</td>
-<td><span class=mono></span></td><td>2026-12-24 09:55:56</td></tr><tr><td>NHK World Premium</td><td>NHK World Premium (720p)</td>
+<td><span class=mono>iptv-org_streams_jp.m3u, iptvorg_streams_jp.m3u</span></td><td>2026-12-25 12:10:02</td></tr><tr><td>NHK WORLD-JAPAN</td><td>NHK World-Japan (1080p)</td>
+<td>VERIFIED WORKING</td><td>1920×1080 25.0fps</td><td>h264/None</td>
+<td>✓ 60.0s / —</td>
+<td>No</td><td>14.3</td><td class=mono>https://cdn.pishow.tv/ott/live/455/master.m3u8</td>
+<td><span class=mono>iptv-org_streams_jp.m3u, iptvorg_streams_jp.m3u</span></td><td>2026-12-25 12:09:56</td></tr><tr><td>NHK World Premium</td><td>NHK World Premium (720p)</td>
 <td>VERIFIED WORKING</td><td>1280×720 29.97fps</td><td>h264/None</td>
 <td>✓ 60.03s / ✓ 300.03s</td>
 <td>No</td><td>12.3</td><td class=mono>https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8</td>
-<td><span class=mono></span></td><td>2026-12-24 09:55:40</td></tr><tr><td>NHK WORLD-JAPAN</td><td>NHK WORLD JAPAN</td>
+<td><span class=mono>iptv-org_streams_jp.m3u, iptvorg_streams_jp.m3u</span></td><td>2026-12-25 12:09:50</td></tr><tr><td>NHK WORLD-JAPAN</td><td>NHK WORLD JAPAN</td>
 <td>VERIFIED WORKING</td><td>1280×720 29.97fps</td><td>h264/None</td>
 <td>✓ 60.03s / —</td>
 <td>No</td><td>10.8</td><td class=mono>https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8</td>
-<td><span class=mono></span></td><td>2026-12-24 09:55:18</td></tr><tr><td>NHK WORLD-JAPAN</td><td>NHK World-Japan (720p)</td>
+<td><span class=mono>Free-TV-IPTV_japan.m3u8, freetv_japan.m3u8</span></td><td>2026-12-25 12:07:33</td></tr><tr><td>NHK WORLD-JAPAN</td><td>NHK World-Japan</td>
 <td>VERIFIED WORKING</td><td>1280×720 29.97fps</td><td>h264/None</td>
 <td>✓ 60.03s / —</td>
 <td>No</td><td>10.8</td><td class=mono>https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8</td>
-<td><span class=mono></span></td><td>2026-12-24 09:56:12</td></tr><tr><td>QVC Japan</td><td>QVC</td>
+<td><span class=mono>MrKagesan_jp.m3u, iptv-org_streams_jp.m3u</span></td><td>2026-12-25 12:08:15</td></tr><tr><td>NHK WORLD-JAPAN</td><td>NHK World-Japan HD (720p)</td>
+<td>VERIFIED WORKING</td><td>1280×720 29.97fps</td><td>h264/aac</td>
+<td>✓ 60.03s / —</td>
+<td>No</td><td>10.8</td><td class=mono>http://170.83.16.50/NHK_WORLD/index.m3u8</td>
+<td><span class=mono>iptv-org_streams_jp.m3u, iptvorg_streams_jp.m3u</span></td><td>2026-12-25 12:10:05</td></tr><tr><td>QVC Japan</td><td>QVC</td>
 <td>VERIFIED WORKING</td><td>1920×1080 30.0fps</td><td>h264/aac</td>
 <td>✓ 60.0s / —</td>
 <td>No</td><td>14.4</td><td class=mono>https://d1flvb4iqlercm.cloudfront.net/r-channel/live.m3u8</td>
-<td><span class=mono></span></td><td>2026-12-24 09:51:05</td></tr><tr><td>QVC Japan</td><td>QVC (Japan) (1080p)</td>
+<td><span class=mono>MrKagesan_jp.m3u, mrkagesan.m3u</span></td><td>2026-12-25 12:09:09</td></tr><tr><td>QVC Japan</td><td>QVC (Japan) (1080p)</td>
 <td>VERIFIED WORKING</td><td>1920×1080 30.0fps</td><td>h264/aac</td>
 <td>✓ 60.0s / —</td>
 <td>No</td><td>14.4</td><td class=mono>https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8</td>
-<td><span class=mono></span></td><td>2026-12-24 09:51:05</td></tr><tr><td>Shop Channel</td><td>Shop Channel</td>
+<td><span class=mono>iptv-org_jp.m3u, iptv-org_streams_jp.m3u</span></td><td>2026-12-25 12:09:37</td></tr><tr><td>Shop Channel</td><td>Shop Channel</td>
 <td>VERIFIED WORKING</td><td>1920×1080 29.97fps</td><td>h264/aac</td>
 <td>✓ 60.03s / —</td>
 <td>No</td><td>14.4</td><td class=mono>http://stream1.shopch.jp/HLS/out1/prog_index.m3u8</td>
-<td><span class=mono></span></td><td>2026-12-24 09:51:10</td></tr><tr><td>TBS NEWS DIG (TVer live)</td><td>TBS NEWS DIG Powered by JNN</td>
+<td><span class=mono>DimaSvitenko_JPIPTV.m3u, dima.m3u</span></td><td>2026-12-25 12:07:32</td></tr><tr><td>Shop Channel</td><td>ショップチャンネル</td>
+<td>VERIFIED WORKING</td><td>1920×1080 29.97fps</td><td>h264/aac</td>
+<td>✓ 60.03s / —</td>
+<td>No</td><td>14.4</td><td class=mono>https://stream3.shopch.jp/HLS/master.m3u8</td>
+<td><span class=mono>Free-TV-IPTV_japan.m3u8, freetv_japan.m3u8</span></td><td>2026-12-25 12:07:33</td></tr><tr><td>TBS NEWS DIG (TVer live)</td><td>TBS NEWS DIG Powered by JNN</td>
 <td>VERIFIED WORKING</td><td>1920×1080 29.97fps</td><td>h264/aac</td>
 <td>✓ 60.03s / ✓ 300.03s</td>
 <td>No</td><td>16.3</td><td class=mono>https://live-tver-splive.streaks.jp/5e5e9df0d864475f9eab8085b729ae4b/0fd3d746a68e416fb6d0e</td>
-<td><span class=mono></span></td><td>2026-12-24 10:13:04</td></tr><tr><td>MBS News (FAST)</td><td>MBSニュース</td>
+<td><span class=mono>dbghelp_japan.m3u8</span></td><td>2026-12-25 12:09:31</td></tr><tr><td>MBS News (FAST)</td><td>MBSニュース</td>
 <td>VERIFIED WORKING</td><td>1920×1080 29.97fps</td><td>h264/None</td>
 <td>✓ 60.03s / —</td>
 <td>No</td><td>15.2</td><td class=mono>https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news5-cmaf-rakutenjp/pla</td>
-<td><span class=mono></span></td><td>2026-12-24 09:49:48</td></tr><tr><td>NTV NEWS (FAST)</td><td>日テレNEWS</td>
+<td><span class=mono>Free-TV-IPTV_japan.m3u8, MrKagesan_jp.m3u</span></td><td>2026-12-25 12:07:54</td></tr><tr><td>NTV NEWS (FAST)</td><td>日テレNEWS</td>
 <td>VERIFIED WORKING</td><td>1920×1080 29.97fps</td><td>h264/None</td>
 <td>✓ 60.03s / —</td>
 <td>No</td><td>15.2</td><td class=mono>https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news1hlscmaf-rakutenjp/play</td>
-<td><span class=mono></span></td><td>2026-12-24 09:49:53</td></tr><tr><td>NTV NEWS24 (TVer live)</td><td>日テレNEWS24</td>
+<td><span class=mono>Free-TV-IPTV_japan.m3u8, MrKagesan_jp.m3u</span></td><td>2026-12-25 12:07:50</td></tr><tr><td>NTV NEWS24 (TVer live)</td><td>日テレNEWS24</td>
 <td>VERIFIED WORKING</td><td>1280×720 29.97fps</td><td>h264/aac</td>
 <td>✓ 60.03s / ✓ 300.03s</td>
 <td>No</td><td>12.7</td><td class=mono>https://live-tver-splive.streaks.jp/643fa04619054a0295ebb5272183876e/aad0c73b1caa4354b68a6</td>
-<td><span class=mono></span></td><td>2026-12-24 10:12:23</td></tr><tr><td>Weathernews LiVE</td><td>ウェザーニュースLiVE</td>
+<td><span class=mono>dbghelp_japan.m3u8</span></td><td>2026-12-25 12:09:31</td></tr><tr><td>Weathernews LiVE</td><td>ウェザーニュースLiVE</td>
 <td>VERIFIED WORKING</td><td>1280×720 29.97fps</td><td>h264/None</td>
 <td>✓ 60.03s / —</td>
 <td>No</td><td>10.8</td><td class=mono>https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a</td>
-<td><span class=mono></span></td><td>2026-12-24 09:51:37</td></tr><tr><td>NHK E (Educational)</td><td>NHK E</td>
+<td><span class=mono>Free-TV-IPTV_japan.m3u8, freetv_japan.m3u8</span></td><td>2026-12-25 12:07:33</td></tr><tr><td>NHK E (Educational)</td><td>NHK E</td>
 <td>WORKING BUT UNSTABLE</td><td>1920×1080 30.0fps</td><td>hevc/aac</td>
-<td>— / —</td>
+<td>✓ 10.03s / —</td>
 <td>No</td><td>11.8</td><td class=mono>https://coffee.linxei.biz.id/stream/jp/48061ba5d3a4747a/stream-output.m3u8?mode=hls</td>
-<td><span class=mono>linxei_master.m3u</span></td><td>2026-12-24 20:55:04</td></tr><tr><td>ABC TV (Asahi Hoso)</td><td>ABC</td>
-<td>WORKING BUT UNSTABLE</td><td>1920×1080 30.0fps</td><td>hevc/aac</td>
-<td>— / —</td>
-<td>No</td><td>11.8</td><td class=mono>https://coffee.linxei.biz.id/stream/jp/d6464424787893ae/stream-output.m3u8?mode=hls</td>
-<td><span class=mono>linxei_master.m3u</span></td><td>2026-12-24 20:56:46</td></tr><tr><td>Kansai TV (Kantele)</td><td>Kansai TV</td>
-<td>WORKING BUT UNSTABLE</td><td>1920×1080 30.0fps</td><td>hevc/aac</td>
-<td>— / —</td>
-<td>No</td><td>11.8</td><td class=mono>https://coffee.linxei.biz.id/stream/jp/8cb52074f1e647f3/stream-output.m3u8?mode=hls</td>
-<td><span class=mono>linxei_master.m3u</span></td><td>2026-12-24 20:57:21</td></tr><tr><td>MBS TV</td><td>MBS</td>
-<td>WORKING BUT UNSTABLE</td><td>1920×1080 30.0fps</td><td>hevc/aac</td>
-<td>— / —</td>
-<td>No</td><td>11.8</td><td class=mono>https://coffee.linxei.biz.id/stream/jp/1724a118a1d341e2/stream-output.m3u8?mode=hls</td>
-<td><span class=mono>linxei_master.m3u</span></td><td>2026-12-24 20:57:30</td></tr><tr><td>TV Osaka</td><td>TV Osaka</td>
-<td>WORKING BUT UNSTABLE</td><td>1920×1080 30.0fps</td><td>hevc/aac</td>
-<td>— / —</td>
-<td>No</td><td>11.8</td><td class=mono>https://coffee.linxei.biz.id/stream/jp/11aa64a757e1b633/stream-output.m3u8?mode=hls</td>
-<td><span class=mono>linxei_master.m3u</span></td><td>2026-12-24 20:57:52</td></tr><tr><td>Yomiuri TV (ytv)</td><td>ytv</td>
-<td>WORKING BUT UNSTABLE</td><td>1920×1080 30.0fps</td><td>hevc/aac</td>
-<td>— / —</td>
-<td>No</td><td>11.8</td><td class=mono>https://coffee.linxei.biz.id/stream/jp/c61f4266deb75157/stream-output.m3u8?mode=hls</td>
-<td><span class=mono>linxei_master.m3u</span></td><td>2026-12-24 20:58:04</td></tr><tr><td>TOKYO MX2</td><td>TOKYO MX2</td>
-<td>WORKING BUT UNSTABLE</td><td>1280×720 25.0fps</td><td>h264/aac</td>
-<td>— / —</td>
-<td>No</td><td>8.1</td><td class=mono>https://coffee.linxei.biz.id/stream/jp/7df7b52cf6ec9fc1/stream-output.m3u8?mode=hls</td>
-<td><span class=mono>linxei_master.m3u</span></td><td>2026-12-24 20:56:30</td></tr><tr><td>KBS Kyoto</td><td>KBS</td>
-<td>WORKING BUT UNSTABLE</td><td>1280×720 25.0fps</td><td>h264/aac</td>
-<td>— / —</td>
-<td>No</td><td>8.1</td><td class=mono>https://coffee.linxei.biz.id/stream/jp/8898a96dd69bd284/stream-output.m3u8?mode=hls</td>
-<td><span class=mono>linxei_master.m3u</span></td><td>2026-12-24 20:56:53</td></tr><tr><td>Sakuranbo TV (Yamagata)</td><td>Sakuranbo TV (1080i)</td>
+<td><span class=mono>linxei_master.m3u</span></td><td>2026-12-25 12:10:14</td></tr><tr><td>Sakuranbo TV (Yamagata)</td><td>Sakuranbo TV (1080i)</td>
 <td>VERIFIED WORKING</td><td>1440×1080 29.97fps</td><td>mpeg2video/aac</td>
 <td>✓ 60.01s / ✓ 300.02s</td>
 <td>No</td><td>18.9</td><td class=mono>https://tv-stream-test.daydreamer-json.cc/stream/bd2dd29080c36c9b01338d329156febe/master.m</td>
-<td><span class=mono>iptvorg_jp.m3u, iptvorg_streams_jp.m3u</span></td><td>2026-12-24 21:04:16</td></tr><tr><td>TV-U Yamagata (TUY)</td><td>TV-U Yamagata (1080i)</td>
+<td><span class=mono>iptv-org_jp.m3u, iptv-org_streams_jp.m3u</span></td><td>2026-12-25 12:09:37</td></tr><tr><td>TV-U Yamagata (TUY)</td><td>TV-U Yamagata (1080i)</td>
 <td>VERIFIED WORKING</td><td>1440×1080 29.97fps</td><td>mpeg2video/aac</td>
 <td>✓ 60.01s / ✓ 300.02s</td>
 <td>No</td><td>18.9</td><td class=mono>https://tv-stream-test.daydreamer-json.cc/stream/1668b5a43560598b385ccf33fd2d5f43/master.m</td>
-<td><span class=mono>iptvorg_jp.m3u, iptvorg_streams_jp.m3u</span></td><td>2026-12-24 21:04:21</td></tr><tr><td>YTS Yamagata TV</td><td>YTS Yamagata TV (1080i)</td>
-<td>VERIFIED WORKING</td><td>1440×1080 29.97fps</td><td>mpeg2video/aac</td>
-<td>✓ 60.01s / ✓ 300.0s</td>
-<td>No</td><td>18.9</td><td class=mono>https://tv-stream-test.daydreamer-json.cc/stream/407fd00ebd2a059c9cd1ea3fa7156097/master.m</td>
-<td><span class=mono>iptvorg_jp.m3u, iptvorg_streams_jp.m3u</span></td><td>2026-12-24 21:04:22</td></tr><tr><td>YTS Yamagata TV</td><td>TV Tokyo (テレ東)</td>
-<td>VERIFIED WORKING</td><td>960×540 30.0fps</td><td>h264/aac</td>
+<td><span class=mono>iptv-org_jp.m3u, iptv-org_streams_jp.m3u</span></td><td>2026-12-25 12:09:39</td></tr><tr><td>YTS Yamagata TV</td><td>TV Tokyo (テレ東)</td>
+<td>VERIFIED WORKING</td><td>1280×720 30.0fps</td><td>h264/aac</td>
 <td>✓ 60.0s / ✓ 300.0s</td>
-<td>No</td><td>12.7</td><td class=mono>https://tv2.jptv.live/hls/main.m3u8</td>
-<td><span class=mono>dbghelp_japan.m3u8</span></td><td>2026-12-24 21:03:48</td></tr>
+<td>No</td><td>14.5</td><td class=mono>https://tv2.jptv.live/hls/main.m3u8</td>
+<td><span class=mono>dbghelp_japan.m3u8</span></td><td>2026-12-25 12:09:13</td></tr><tr><td>YTS Yamagata TV</td><td>YTS Yamagata TV (1080i)</td>
+<td>VERIFIED WORKING</td><td>320×180 14.985fps</td><td>h264/aac</td>
+<td>✓ 60.01s / ✓ 300.0s</td>
+<td>No</td><td>9.6</td><td class=mono>https://tv-stream-test.daydreamer-json.cc/stream/407fd00ebd2a059c9cd1ea3fa7156097/master.m</td>
+<td><span class=mono>iptv-org_jp.m3u, iptv-org_streams_jp.m3u</span></td><td>2026-12-25 12:09:49</td></tr>
 </table>
 
 <h2>3. Channels with no verified stream (priority/secondary targets)</h2>
 <table><tr><th>Channel</th><th>Candidates found</th><th>Main hosts</th><th>Reason</th></tr>
-<tr><td><b>TOKYO MX1</b> <span class=jp>TOKYO MX1</span></td><td>17</td><td>cdns.jp-primehome.com:8000 (4), proxyv2.utako.moe (2), vthanh.utako.moe (2)</td><td>sin fuente 地デジ estable desde esta red. Los candidatos están en el relay primehome (master 200, redirector 403 sin token/IP japonés), en hosts caídos (NXDOMAIN / conexión rechazada), en Akamai/Amagi (403/504) o en coffee.linxei.biz.id (1080p HEVC pero 404 aleatorio: no conectó en 8 intentos). TVer/Amagi solo ofrecen canales FAST o pantallas de espera.</td></tr><tr><td><b>Chukyo TV</b> <span class=jp>中京テレビ</span></td><td>0</td><td></td><td>sin fuente 地デジ estable desde esta red. Los candidatos están en el relay primehome (master 200, redirector 403 sin token/IP japonés), en hosts caídos (NXDOMAIN / conexión rechazada), en Akamai/Amagi (403/504) o en coffee.linxei.biz.id (1080p HEVC pero 404 aleatorio: no conectó en 8 intentos). TVer/Amagi solo ofrecen canales FAST o pantallas de espera.</td></tr><tr><td><b>Hokkaido TV (HTB)</b> <span class=jp>北海道テレビ</span></td><td>4</td><td>ythls-v3.onrender.com (3), raw.githubusercontent.com (1)</td><td>sin fuente 地デジ estable desde esta red. Los candidatos están en el relay primehome (master 200, redirector 403 sin token/IP japonés), en hosts caídos (NXDOMAIN / conexión rechazada), en Akamai/Amagi (403/504) o en coffee.linxei.biz.id (1080p HEVC pero 404 aleatorio: no conectó en 8 intentos). TVer/Amagi solo ofrecen canales FAST o pantallas de espera.</td></tr>
+<tr><td><b>TOKYO MX1</b> <span class=jp>TOKYO MX1</span></td><td>18</td><td>cdns.jp-primehome.com:8000 (4), proxyv2.utako.moe (2), vthanh.utako.moe (2)</td><td>sin fuente 地デジ estable desde esta red. Los candidatos están en el relay primehome (master 200, redirector 403 sin token/IP japonés), en hosts caídos (NXDOMAIN / conexión rechazada), en Akamai/Amagi (403/504) o en coffee.linxei.biz.id (1080p HEVC, 404 aleatorio: en la verificación del 26/12 solo conectaron 2 de 18 URLs). TVer/Amagi solo ofrecen canales FAST o pantallas de espera.</td></tr><tr><td><b>TOKYO MX2</b> <span class=jp>TOKYO MX2</span></td><td>9</td><td>movie.mcas.jp (2), us1001.utako.moe (1), akariko.netgenx.site (1)</td><td>sin fuente 地デジ estable desde esta red. Los candidatos están en el relay primehome (master 200, redirector 403 sin token/IP japonés), en hosts caídos (NXDOMAIN / conexión rechazada), en Akamai/Amagi (403/504) o en coffee.linxei.biz.id (1080p HEVC, 404 aleatorio: en la verificación del 26/12 solo conectaron 2 de 18 URLs). TVer/Amagi solo ofrecen canales FAST o pantallas de espera.</td></tr><tr><td><b>Kansai TV (Kantele)</b> <span class=jp>関西テレビ</span></td><td>13</td><td>cdns.jp-primehome.com:8000 (3), us1001.utako.moe (1), proxyv2.utako.moe (1)</td><td>sin fuente 地デジ estable desde esta red. Los candidatos están en el relay primehome (master 200, redirector 403 sin token/IP japonés), en hosts caídos (NXDOMAIN / conexión rechazada), en Akamai/Amagi (403/504) o en coffee.linxei.biz.id (1080p HEVC, 404 aleatorio: en la verificación del 26/12 solo conectaron 2 de 18 URLs). TVer/Amagi solo ofrecen canales FAST o pantallas de espera.</td></tr><tr><td><b>Yomiuri TV (ytv)</b> <span class=jp>読売テレビ</span></td><td>13</td><td>cdns.jp-primehome.com:8000 (3), us1001.utako.moe (1), proxyv2.utako.moe (1)</td><td>sin fuente 地デジ estable desde esta red. Los candidatos están en el relay primehome (master 200, redirector 403 sin token/IP japonés), en hosts caídos (NXDOMAIN / conexión rechazada), en Akamai/Amagi (403/504) o en coffee.linxei.biz.id (1080p HEVC, 404 aleatorio: en la verificación del 26/12 solo conectaron 2 de 18 URLs). TVer/Amagi solo ofrecen canales FAST o pantallas de espera.</td></tr><tr><td><b>MBS TV</b> <span class=jp>毎日放送</span></td><td>14</td><td>cdns.jp-primehome.com:8000 (3), cdn-uw2-prod.tsv2.amagi.tv (1), us1001.utako.moe (1)</td><td>sin fuente 地デジ estable desde esta red. Los candidatos están en el relay primehome (master 200, redirector 403 sin token/IP japonés), en hosts caídos (NXDOMAIN / conexión rechazada), en Akamai/Amagi (403/504) o en coffee.linxei.biz.id (1080p HEVC, 404 aleatorio: en la verificación del 26/12 solo conectaron 2 de 18 URLs). TVer/Amagi solo ofrecen canales FAST o pantallas de espera.</td></tr><tr><td><b>ABC TV (Asahi Hoso)</b> <span class=jp>朝日放送テレビ</span></td><td>11</td><td>cdns.jp-primehome.com:8000 (2), us1001.utako.moe (1), proxyv2.utako.moe (1)</td><td>sin fuente 地デジ estable desde esta red. Los candidatos están en el relay primehome (master 200, redirector 403 sin token/IP japonés), en hosts caídos (NXDOMAIN / conexión rechazada), en Akamai/Amagi (403/504) o en coffee.linxei.biz.id (1080p HEVC, 404 aleatorio: en la verificación del 26/12 solo conectaron 2 de 18 URLs). TVer/Amagi solo ofrecen canales FAST o pantallas de espera.</td></tr><tr><td><b>TV Osaka</b> <span class=jp>テレビ大阪</span></td><td>13</td><td>cdns.jp-primehome.com:8000 (3), us1001.utako.moe (1), proxyv2.utako.moe (1)</td><td>sin fuente 地デジ estable desde esta red. Los candidatos están en el relay primehome (master 200, redirector 403 sin token/IP japonés), en hosts caídos (NXDOMAIN / conexión rechazada), en Akamai/Amagi (403/504) o en coffee.linxei.biz.id (1080p HEVC, 404 aleatorio: en la verificación del 26/12 solo conectaron 2 de 18 URLs). TVer/Amagi solo ofrecen canales FAST o pantallas de espera.</td></tr><tr><td><b>Chukyo TV</b> <span class=jp>中京テレビ</span></td><td>0</td><td></td><td>sin fuente 地デジ estable desde esta red. Los candidatos están en el relay primehome (master 200, redirector 403 sin token/IP japonés), en hosts caídos (NXDOMAIN / conexión rechazada), en Akamai/Amagi (403/504) o en coffee.linxei.biz.id (1080p HEVC, 404 aleatorio: en la verificación del 26/12 solo conectaron 2 de 18 URLs). TVer/Amagi solo ofrecen canales FAST o pantallas de espera.</td></tr><tr><td><b>Hokkaido TV (HTB)</b> <span class=jp>北海道テレビ</span></td><td>4</td><td>ythls-v3.onrender.com (3), raw.githubusercontent.com (1)</td><td>sin fuente 地デジ estable desde esta red. Los candidatos están en el relay primehome (master 200, redirector 403 sin token/IP japonés), en hosts caídos (NXDOMAIN / conexión rechazada), en Akamai/Amagi (403/504) o en coffee.linxei.biz.id (1080p HEVC, 404 aleatorio: en la verificación del 26/12 solo conectaron 2 de 18 URLs). TVer/Amagi solo ofrecen canales FAST o pantallas de espera.</td></tr>
 </table>
 
-<h2>4. Test result distribution (all 1283 candidate URLs checked)</h2>
+<h2>4. Test result distribution (all 1701 candidate URLs checked)</h2>
 <table><tr><th>Status</th><th>Count</th></tr>
-<tr><td>UNVERIFIED</td><td>985</td></tr><tr><td>AUTHENTICATION REQUIRED</td><td>148</td></tr><tr><td>OFFLINE</td><td>103</td></tr><tr><td>VERIFIED WORKING</td><td>37</td></tr><tr><td>WORKING BUT UNSTABLE</td><td>6</td></tr><tr><td>INCORRECT CHANNEL</td><td>4</td></tr>
+<tr><td>UNVERIFIED</td><td>1060</td></tr><tr><td>OFFLINE</td><td>280</td></tr><tr><td>AUTHENTICATION REQUIRED</td><td>199</td></tr><tr><td>VERIFIED WORKING</td><td>127</td></tr><tr><td>WORKING BUT UNSTABLE</td><td>25</td></tr><tr><td>INCORRECT CHANNEL</td><td>10</td></tr>
 </table>
 
 <div class="box">
 <b>Notable findings</b>
 <ul>
-<li><b>TVer = simulcast con pantallas de espera.</b> Medido a las 08:17–08:56 JST del 25/12/2026: NTV mostraba la tarjeta de 日テレNEWS24 («24時間ニュース配信中»), TV Asahi «次の番組開始までお待ちください», Fuji el sello FUJI/JOCX-DTV, TV Tokyo una promo de ガイアの夜明け (18:55/22:00) y TBS alternaba entre ラヴィット! en vivo y «配信再開までしばらくお待ちください». Se conservan como respaldo, no como fuente principal.</li>
-<li><b><code>tv2.jptv.live</code> = YTS 山形テレビ (no TV Tokyo ni TBS).</b> A las 08:42 JST su fotograma era idéntico al del stream YTS de daydreamer-json (misma noticia local de Yamagata y mismo reloj 8:42); antes coincidía con programas de la red ANN (モーニングショー). Se mapea a YTS.</li>
-<li><b><code>mov3.co</code> es un relay 地デジ intermitente.</b> A las 08:17–09:06 JST: NHK G (あさイチ, reloj 8:20 → ~45 min de retraso), Fuji (めざまし, ~45 min), TV Asahi (モーニングショー, reloj 9:05 → en directo), NTV (ZIP! y luego CM de 小林製薬 a las 9:05 → en directo, prueba de que lleva la señal completa con publicidad), TBS (ラヴィット!, a ratos corta), TV Tokyo (a ratos negro). A las 22:47 del 24/12 NTV estaba congelado y silencioso. Por eso se marca WORKING BUT UNSTABLE cuando el chequeo de contenido lo detecta.</li>
-<li><b><code>coffee.linxei.biz.id</code> («Zhen Streamer») = 1080p HEVC.</b> Lista completa con Tokyo, Kansai, BS y CS; segmentos de 10 s con extensiones falsas (.js/.css/.webp/.jpg) y <code>#EXT-X-PLAYLIST-TYPE:EVENT</code>. El manifiesto responde HTTP 404 de forma aleatoria (~50–70 % de los intentos); con reintentos se obtuvieron NHK G, NHK E, NTV, TV Asahi, Fuji, Kansai TV, MBS, テレビ大阪, 読売テレビ, サンテレビ, ABC, KBS京都 y TOKYO MX2, todos con contenido real verificado contra EPG (reloj 8:49). TBS, TV Tokyo, MX1, ABC/KBS a veces fallan incluso con 8 intentos. Es lo mejor en calidad cuando conecta, pero VLC puede necesitar varios intentos.</li>
-<li><b>daydreamer-json (ISDB-T Yamagata)</b> sirve NHK G (JOJG, 1440×1080 mpeg2 y HEVC 59.94), YTS (ANN), テレビユー山形 (JNN) y さくらんぼテレビ (FNN). Verificado con cartel L de 東北後発地震注意情報, «News イット! やまがた», «ラヴィット!» y noticias locales de Yamagata. Tiene páginas de mantenimiento ocasionales; su <code>assets/static/channels.json</code> muestra que NHK E y YBC están deshabilitados (hash 000…).</li>
+<li><b>Re-verificación completa del 26/12/2026 (00:06–00:52 JST).</b> 24 listas públicas re-descargadas; 1701 URLs candidatas; 641 streams probados a fondo (manifiesto + segmento + avance en vivo + ffprobe + ffmpeg 10 s); 162 chequeos de contenido; 161 pruebas de estabilidad de 60 s. Resultado: 43 VERIFIED WORKING + 11 WORKING BUT UNSTABLE en 37 canales (eran 44).</li>
+<li><b>Los 6 canales de Tokio por <code>mov3.co</code> (960×540, Referer <code>https://mov3.co/</code>):</b> NHK G (nhk4), NTV (ntv5), TV Asahi (tvasahi), Fuji (fujitv4) y TV Tokyo (tvtokyo) VERIFIED WORKING con 60 s y 300 s completos; TBS (tbs5) cortó en la prueba de 300 s → <code>[inestable]</code>.</li>
+<li><b>daydreamer-json (ISDB-T Yamagata):</b> NHK総合 JOJG 1440×1080 HEVC 59.94fps (300 s OK, Best de NHK G); さくらんぼテレビ y テレビユー山形 1440×1080 mpeg2 (300 s OK); YTS salió en 320×180 y su Best pasó a <code>tv2.jptv.live</code> (1280×720, 300 s OK).</li>
+<li><b>TVer a medianoche (00:22–00:30 JST):</b> NTV y TV Tokyo (pantalla fija y silenciosa), TBS (pantalla fija con audio) y TV Asahi (sin audio) → <code>WORKING BUT UNSTABLE</code>; Fuji con movimiento y audio → VERIFIED WORKING. 日テレNEWS24 y TBS NEWS DIG siguen en vivo (300 s OK).</li>
+<li><b><code>coffee.linxei.biz.id</code> («Zhen Streamer», 1080p HEVC):</b> en esta prueba solo 2 de 18 URLs conectaron (NHK E, 10 s de 60 → inestable; Fuji, 0 s). El manifiesto sigue devolviendo 404 aleatorio; sin él no hay fuente para 関西テレビ, 読売テレビ, MBS, ABC, テレビ大阪, KBS京都 ni TOKYO MX2 (TOKYO MX1, 中京テレビ y 北海道テレビ nunca tuvieron fuente desde esta red).</li>
+<li><b>FAST:</b> FASHIONPLUS y GOLF LIFE pasan los 60 s (antes se cortaban a ~20 s) → VERIFIED WORKING; Lemino TV (32 s), ぴあ落語 (0 s), キャンプ・アウトドア (0 s) y that's 70s (0 s) → <code>[inestable]</code>.</li>
+<li><b>NHK WORLD-JAPAN</b> tiene ahora seis URLs verificadas (cdn.pishow.tv, masterpl/media-osa/media-tyo de nhkworld.jp, fta.ektv.in y 170.83.16.50); <b>NHK World Premium</b> 1280×720 verificado.</li>
 <li><b>primehome relay blocked.</b> <code>cdns.jp-primehome.com:8000</code> answers 200 for 112 URLs, but the redirector (<code>58.82.168.138:5002</code> / <code>103.248.105.3:5002</code>) returns 403 with empty <code>sign=</code> — needs a valid token/sign or a Japanese IP. This is why the Osaka/Nagoya/Hokkaido stations stayed unavailable.</li>
-<li><b>mov3.co requires a Referer.</b> Direct requests return 403; with <code>Referer: https://mov3.co/</code> they work. The playlists add <code>#EXTVLCOPT:http-referrer=https://mov3.co/</code> so VLC plays them.</li>
-<li><b>daydreamer-json.cc</b> segments use a <code>.json</code> extension. VLC plays the HEVC variant (<code>hevc/playlist.m3u8</code>, verified: 708 frames buffered, transcoded OK); the MPEG-2 variant (<code>master.m3u8</code>) gave only a few seconds in VLC although ffmpeg handles it for the full 5-minute test.</li>
-<li><b>Abema preview URLs</b> return Akamai 403 (Japanese IP required).</li>
-<li><b>DNS facts:</b> <code>www.news24.jp</code> and <code>movie.mcas.jp</code> are NXDOMAIN even via public DoH resolvers at test time; <code>akariko*.sankuria.sbs</code> / <code>naori-test.netgenx.site</code> do not resolve.</li>
+<li><b>mov3.co requires a Referer.</b> Direct requests return 403; with <code>Referer: https://mov3.co/</code> they work. The VLC playlists add <code>#EXTVLCOPT:http-referrer=https://mov3.co/</code>; <code>Japan-Smarters.m3u</code> skips those streams (Smarters ignores #EXTVLCOPT) and uses the best Referer-free source per channel instead.</li>
+<li><b>daydreamer-json.cc</b> segments use a <code>.json</code> extension; VLC plays the HEVC variant (<code>hevc/playlist.m3u8</code>) and ffmpeg handles both variants for the full 5-minute test.</li>
+<li><b>Abema preview URLs</b> return Akamai 403 (Japanese IP required). <b>DNS facts:</b> <code>www.news24.jp</code> and <code>movie.mcas.jp</code> are NXDOMAIN even via public DoH resolvers at test time.</li>
 </ul>
 </div>
 
