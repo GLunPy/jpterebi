@@ -687,6 +687,8 @@ def score_stream(v, content, st):
     s += (p.get("fps") or 0) * 0.02
     if v.get("status") == "WORKING BUT UNSTABLE":
         s -= 4
+    if "linxei.biz.id" in u:
+        s -= 3.0   # flaky 404: only use as Best when nothing else exists
     return round(s, 2)
 
 # ----------------------------------------------------------------------------
