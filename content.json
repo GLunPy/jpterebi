@@ -1239,5 +1239,755 @@
  },
  "cd11b8d167": {
   "error": "Command '['C:\\\\Users\\\\GLun\\\\AppData\\\\Local\\\\Microsoft\\\\WinGet\\\\Packages\\\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\\\ffmpeg-9.0.1-full_build\\\\bin\\\\ffmpeg"
+ },
+ "2244217a18": {
+  "max_vol": -14.0,
+  "mean_vol": -30.5,
+  "ydif_mean": 0.103,
+  "yavg_spread": 0.258,
+  "static": true,
+  "silent": false
+ },
+ "adce04a5b8": {
+  "max_vol": -91.0,
+  "mean_vol": -91.0,
+  "ydif_mean": 0.091,
+  "yavg_spread": 0.0,
+  "static": true,
+  "silent": true
+ },
+ "d5ca0f9275": {
+  "max_vol": -13.1,
+  "mean_vol": -30.9,
+  "ydif_mean": 40.476,
+  "yavg_spread": 31.182,
+  "static": false,
+  "silent": false
+ },
+ "24e289cf66": {
+  "max_vol": -7.8,
+  "mean_vol": -24.8,
+  "ydif_mean": 6.57,
+  "yavg_spread": 15.898,
+  "static": false,
+  "silent": false
+ },
+ "34aef57193": {
+  "max_vol": -31.6,
+  "mean_vol": -35.7,
+  "ydif_mean": 2.474,
+  "yavg_spread": 0.025,
+  "static": false,
+  "silent": false
+ },
+ "255a6e2ca0": {
+  "max_vol": -4.0,
+  "mean_vol": -18.1,
+  "ydif_mean": 32.413,
+  "yavg_spread": 19.294,
+  "static": false,
+  "silent": false
+ },
+ "2bc18e9dfe": {
+  "max_vol": -80.8,
+  "mean_vol": -90.3,
+  "ydif_mean": 0.281,
+  "yavg_spread": 0.038,
+  "static": true,
+  "silent": true
+ },
+ "dd744b8809": {
+  "max_vol": -91.0,
+  "mean_vol": -91.0,
+  "ydif_mean": 0.0,
+  "yavg_spread": 0.0,
+  "static": true,
+  "silent": true
+ },
+ "e323c0d422": {
+  "max_vol": -5.0,
+  "mean_vol": -23.6,
+  "ydif_mean": 74.785,
+  "yavg_spread": 169.39,
+  "static": false,
+  "silent": false
+ },
+ "579cd76332": {
+  "max_vol": -91.0,
+  "mean_vol": -91.0,
+  "ydif_mean": 0.0,
+  "yavg_spread": 0.0,
+  "static": true,
+  "silent": true
+ },
+ "a966094cc1": {
+  "max_vol": -5.2,
+  "mean_vol": -19.7,
+  "ydif_mean": 0.005,
+  "yavg_spread": 0.0,
+  "static": true,
+  "silent": false
+ },
+ "abbb95de45": {
+  "max_vol": -11.9,
+  "mean_vol": -25.8,
+  "ydif_mean": 28.17,
+  "yavg_spread": 58.868,
+  "static": false,
+  "silent": false
+ },
+ "3d96e65730": {
+  "max_vol": -4.1,
+  "mean_vol": -24.4,
+  "ydif_mean": 13.268,
+  "yavg_spread": 38.163,
+  "static": false,
+  "silent": false
+ },
+ "f1b9282b71": {
+  "max_vol": -5.6,
+  "mean_vol": -24.4,
+  "ydif_mean": 34.787,
+  "yavg_spread": 37.706,
+  "static": false,
+  "silent": false
+ },
+ "32afe08f8e": {
+  "max_vol": -10.8,
+  "mean_vol": -24.2,
+  "ydif_mean": 31.52,
+  "yavg_spread": 82.652,
+  "static": false,
+  "silent": false
+ },
+ "18bf91559d": {
+  "max_vol": -6.8,
+  "mean_vol": -25.4,
+  "ydif_mean": 38.033,
+  "yavg_spread": 39.851,
+  "static": false,
+  "silent": false
+ },
+ "b3961a0f15": {
+  "max_vol": -7.4,
+  "mean_vol": -23.5,
+  "ydif_mean": 9.934,
+  "yavg_spread": 5.884,
+  "static": false,
+  "silent": false
+ },
+ "30e90017cf": {
+  "max_vol": -9.1,
+  "mean_vol": -23.8,
+  "ydif_mean": 48.199,
+  "yavg_spread": 180.986,
+  "static": false,
+  "silent": false
+ },
+ "e9ffac602c": {
+  "max_vol": -7.0,
+  "mean_vol": -28.4,
+  "ydif_mean": 18.591,
+  "yavg_spread": 17.969,
+  "static": false,
+  "silent": false
+ },
+ "28be764f73": {
+  "max_vol": -4.4,
+  "mean_vol": -23.0,
+  "ydif_mean": 26.6,
+  "yavg_spread": 53.401,
+  "static": false,
+  "silent": false
+ },
+ "8103c0609e": {
+  "max_vol": -8.8,
+  "mean_vol": -24.3,
+  "ydif_mean": 37.778,
+  "yavg_spread": 30.301,
+  "static": false,
+  "silent": false
+ },
+ "de2c865290": {
+  "max_vol": -5.7,
+  "mean_vol": -24.3,
+  "ydif_mean": 24.651,
+  "yavg_spread": 54.294,
+  "static": false,
+  "silent": false
+ },
+ "be73d429f1": {
+  "max_vol": -13.3,
+  "mean_vol": -25.7,
+  "ydif_mean": 41.19,
+  "yavg_spread": 162.475,
+  "static": false,
+  "silent": false
+ },
+ "758d383695": {
+  "max_vol": -12.7,
+  "mean_vol": -23.9,
+  "ydif_mean": 32.657,
+  "yavg_spread": 164.3,
+  "static": false,
+  "silent": false
+ },
+ "94cc4ebb16": {
+  "max_vol": -7.3,
+  "mean_vol": -27.2,
+  "ydif_mean": 10.668,
+  "yavg_spread": 11.704,
+  "static": false,
+  "silent": false
+ },
+ "490247dd6a": {
+  "max_vol": -17.8,
+  "mean_vol": -30.8,
+  "ydif_mean": 0.447,
+  "yavg_spread": 1.368,
+  "static": false,
+  "silent": false
+ },
+ "897f5aa23d": {
+  "max_vol": -9.0,
+  "mean_vol": -26.2,
+  "ydif_mean": 26.626,
+  "yavg_spread": 81.591,
+  "static": false,
+  "silent": false
+ },
+ "1ca0a49352": {
+  "max_vol": -11.8,
+  "mean_vol": -25.7,
+  "ydif_mean": 39.535,
+  "yavg_spread": 32.588,
+  "static": false,
+  "silent": false
+ },
+ "e8614fdf90": {
+  "max_vol": -12.8,
+  "mean_vol": -27.0,
+  "ydif_mean": 49.109,
+  "yavg_spread": 116.952,
+  "static": false,
+  "silent": false
+ },
+ "ab04d303df": {
+  "max_vol": -8.9,
+  "mean_vol": -27.3,
+  "ydif_mean": 13.783,
+  "yavg_spread": 21.447,
+  "static": false,
+  "silent": false
+ },
+ "e17c58e36d": {
+  "max_vol": -5.1,
+  "mean_vol": -25.0,
+  "ydif_mean": 14.953,
+  "yavg_spread": 40.523,
+  "static": false,
+  "silent": false
+ },
+ "bc5d5945f8": {
+  "max_vol": -16.4,
+  "mean_vol": -37.4,
+  "ydif_mean": 40.54,
+  "yavg_spread": 129.343,
+  "static": false,
+  "silent": false
+ },
+ "4266b8c430": {
+  "max_vol": -8.5,
+  "mean_vol": -23.2,
+  "ydif_mean": 13.516,
+  "yavg_spread": 14.202,
+  "static": false,
+  "silent": false
+ },
+ "bab66e20d1": {
+  "max_vol": -7.8,
+  "mean_vol": -26.9,
+  "ydif_mean": 43.344,
+  "yavg_spread": 133.361,
+  "static": false,
+  "silent": false
+ },
+ "0e4dde88c9": {
+  "max_vol": -12.8,
+  "mean_vol": -27.3,
+  "ydif_mean": 19.3,
+  "yavg_spread": 72.996,
+  "static": false,
+  "silent": false
+ },
+ "456a9ef612": {
+  "max_vol": -8.6,
+  "mean_vol": -29.3,
+  "ydif_mean": 15.402,
+  "yavg_spread": 29.654,
+  "static": false,
+  "silent": false
+ },
+ "65257030e8": {
+  "max_vol": -14.4,
+  "mean_vol": -38.0,
+  "ydif_mean": 16.404,
+  "yavg_spread": 28.755,
+  "static": false,
+  "silent": false
+ },
+ "a35819a93c": {
+  "max_vol": -6.3,
+  "mean_vol": -27.0,
+  "ydif_mean": 20.481,
+  "yavg_spread": 36.084,
+  "static": false,
+  "silent": false
+ },
+ "6c6fb72b76": {
+  "max_vol": -18.2,
+  "mean_vol": -38.0,
+  "ydif_mean": 20.038,
+  "yavg_spread": 25.5,
+  "static": false,
+  "silent": false
+ },
+ "3e7d6eb942": {
+  "max_vol": -6.0,
+  "mean_vol": -27.6,
+  "ydif_mean": 28.097,
+  "yavg_spread": 22.608,
+  "static": false,
+  "silent": false
+ },
+ "dfb8a6ab48": {
+  "max_vol": -23.0,
+  "mean_vol": -44.7,
+  "ydif_mean": 16.146,
+  "yavg_spread": 29.535,
+  "static": false,
+  "silent": false
+ },
+ "d6254ba9d7": {
+  "max_vol": -12.6,
+  "mean_vol": -30.8,
+  "ydif_mean": 25.291,
+  "yavg_spread": 34.017,
+  "static": false,
+  "silent": false
+ },
+ "43a8f484e6": {
+  "max_vol": -16.7,
+  "mean_vol": -30.3,
+  "ydif_mean": 5.657,
+  "yavg_spread": 10.306,
+  "static": false,
+  "silent": false
+ },
+ "f036c3967b": {
+  "max_vol": -9.8,
+  "mean_vol": -27.7,
+  "ydif_mean": 35.255,
+  "yavg_spread": 15.538,
+  "static": false,
+  "silent": false
+ },
+ "23525a9e81": {
+  "max_vol": -7.8,
+  "mean_vol": -27.5,
+  "ydif_mean": 20.26,
+  "yavg_spread": 12.59,
+  "static": false,
+  "silent": false
+ },
+ "9b5e033768": {
+  "max_vol": -13.2,
+  "mean_vol": -25.4,
+  "ydif_mean": 25.243,
+  "yavg_spread": 22.943,
+  "static": false,
+  "silent": false
+ },
+ "1ca8614a74": {
+  "max_vol": -11.5,
+  "mean_vol": -29.1,
+  "ydif_mean": 15.017,
+  "yavg_spread": 66.581,
+  "static": false,
+  "silent": false
+ },
+ "be80756879": {
+  "max_vol": -11.7,
+  "mean_vol": -30.5,
+  "ydif_mean": 41.552,
+  "yavg_spread": 152.515,
+  "static": false,
+  "silent": false
+ },
+ "062352d842": {
+  "max_vol": -10.3,
+  "mean_vol": -26.9,
+  "ydif_mean": 17.798,
+  "yavg_spread": 48.576,
+  "static": false,
+  "silent": false
+ },
+ "b5e148e456": {
+  "max_vol": -10.5,
+  "mean_vol": -29.3,
+  "ydif_mean": 21.03,
+  "yavg_spread": 27.137,
+  "static": false,
+  "silent": false
+ },
+ "05bec00006": {
+  "max_vol": -9.3,
+  "mean_vol": -30.3,
+  "ydif_mean": 8.23,
+  "yavg_spread": 6.05,
+  "static": false,
+  "silent": false
+ },
+ "92a5ed12ab": {
+  "max_vol": -10.5,
+  "mean_vol": -27.7,
+  "ydif_mean": 25.151,
+  "yavg_spread": 158.175,
+  "static": false,
+  "silent": false
+ },
+ "ac58b6a21b": {
+  "max_vol": -8.4,
+  "mean_vol": -28.0,
+  "ydif_mean": 48.919,
+  "yavg_spread": 58.077,
+  "static": false,
+  "silent": false
+ },
+ "2ca266dde7": {
+  "max_vol": -5.8,
+  "mean_vol": -29.4,
+  "ydif_mean": 18.162,
+  "yavg_spread": 58.691,
+  "static": false,
+  "silent": false
+ },
+ "17988ea29d": {
+  "max_vol": -8.3,
+  "mean_vol": -28.7,
+  "ydif_mean": 23.616,
+  "yavg_spread": 104.065,
+  "static": false,
+  "silent": false
+ },
+ "492c9d547e": {
+  "max_vol": -14.2,
+  "mean_vol": -25.4,
+  "ydif_mean": 13.873,
+  "yavg_spread": 28.46,
+  "static": false,
+  "silent": false
+ },
+ "0d8f9917c3": {
+  "max_vol": -15.7,
+  "mean_vol": -31.5,
+  "ydif_mean": 21.28,
+  "yavg_spread": 102.228,
+  "static": false,
+  "silent": false
+ },
+ "a5a185e6f2": {
+  "max_vol": -7.6,
+  "mean_vol": -26.0,
+  "ydif_mean": 15.406,
+  "yavg_spread": 23.094,
+  "static": false,
+  "silent": false
+ },
+ "244da7a7d0": {
+  "max_vol": -11.2,
+  "mean_vol": -29.8,
+  "ydif_mean": 10.952,
+  "yavg_spread": 23.974,
+  "static": false,
+  "silent": false
+ },
+ "5990b0750e": {
+  "max_vol": -11.3,
+  "mean_vol": -27.3,
+  "ydif_mean": 27.946,
+  "yavg_spread": 30.246,
+  "static": false,
+  "silent": false
+ },
+ "f5fbd3053b": {
+  "max_vol": -23.2,
+  "mean_vol": -42.8,
+  "ydif_mean": 10.487,
+  "yavg_spread": 45.836,
+  "static": false,
+  "silent": false
+ },
+ "f02a5a26af": {
+  "max_vol": -10.6,
+  "mean_vol": -29.0,
+  "ydif_mean": 13.977,
+  "yavg_spread": 97.758,
+  "static": false,
+  "silent": false
+ },
+ "8d4192345a": {
+  "max_vol": -10.1,
+  "mean_vol": -27.1,
+  "ydif_mean": 34.851,
+  "yavg_spread": 77.363,
+  "static": false,
+  "silent": false
+ },
+ "175749c1e5": {
+  "max_vol": -8.6,
+  "mean_vol": -26.4,
+  "ydif_mean": 14.102,
+  "yavg_spread": 67.736,
+  "static": false,
+  "silent": false
+ },
+ "d42e5b248f": {
+  "max_vol": -18.7,
+  "mean_vol": -32.7,
+  "ydif_mean": 14.283,
+  "yavg_spread": 20.387,
+  "static": false,
+  "silent": false
+ },
+ "f0cec8ca7c": {
+  "max_vol": -13.1,
+  "mean_vol": -28.7,
+  "ydif_mean": 8.945,
+  "yavg_spread": 19.148,
+  "static": false,
+  "silent": false
+ },
+ "ce1833aa6a": {
+  "max_vol": -7.1,
+  "mean_vol": -30.0,
+  "ydif_mean": 12.947,
+  "yavg_spread": 32.474,
+  "static": false,
+  "silent": false
+ },
+ "e0497d2e70": {
+  "max_vol": -11.3,
+  "mean_vol": -26.8,
+  "ydif_mean": 35.361,
+  "yavg_spread": 46.886,
+  "static": false,
+  "silent": false
+ },
+ "d00ae79619": {
+  "max_vol": -10.0,
+  "mean_vol": -24.8,
+  "ydif_mean": 14.546,
+  "yavg_spread": 36.465,
+  "static": false,
+  "silent": false
+ },
+ "08b51e94b2": {
+  "max_vol": -8.9,
+  "mean_vol": -24.7,
+  "ydif_mean": 2.894,
+  "yavg_spread": 6.31,
+  "static": false,
+  "silent": false
+ },
+ "c6665f653c": {
+  "max_vol": -10.9,
+  "mean_vol": -25.3,
+  "ydif_mean": 22.275,
+  "yavg_spread": 35.724,
+  "static": false,
+  "silent": false
+ },
+ "0a86d943a3": {
+  "max_vol": -33.2,
+  "mean_vol": -51.6,
+  "ydif_mean": 1.917,
+  "yavg_spread": 0.686,
+  "static": false,
+  "silent": false
+ },
+ "c66636db65": {
+  "max_vol": -91.0,
+  "mean_vol": -91.0,
+  "ydif_mean": 0.067,
+  "yavg_spread": 0.012,
+  "static": true,
+  "silent": true
+ },
+ "233ddbc606": {
+  "max_vol": -91.0,
+  "mean_vol": -91.0,
+  "ydif_mean": 0.505,
+  "yavg_spread": 0.001,
+  "static": true,
+  "silent": true
+ },
+ "604e7306e6": {
+  "max_vol": -13.6,
+  "mean_vol": -35.9,
+  "ydif_mean": 5.367,
+  "yavg_spread": 7.607,
+  "static": false,
+  "silent": false
+ },
+ "f429e89f29": {
+  "max_vol": -5.6,
+  "mean_vol": -23.6,
+  "ydif_mean": 29.543,
+  "yavg_spread": 45.136,
+  "static": false,
+  "silent": false
+ },
+ "9b6d87d4ea": {
+  "max_vol": -5.5,
+  "mean_vol": -21.8,
+  "ydif_mean": 24.673,
+  "yavg_spread": 22.944,
+  "static": false,
+  "silent": false
+ },
+ "6d952fa0d5": {
+  "max_vol": -7.0,
+  "mean_vol": -23.8,
+  "ydif_mean": 38.838,
+  "yavg_spread": 73.058,
+  "static": false,
+  "silent": false
+ },
+ "658941cd95": {
+  "max_vol": -91.0,
+  "mean_vol": -91.0,
+  "ydif_mean": 0.067,
+  "yavg_spread": 0.012,
+  "static": true,
+  "silent": true
+ },
+ "76730f18c7": {
+  "max_vol": -3.2,
+  "mean_vol": -23.4,
+  "ydif_mean": 19.857,
+  "yavg_spread": 82.625,
+  "static": false,
+  "silent": false
+ },
+ "bdf5a07ab2": {
+  "max_vol": -91.0,
+  "mean_vol": -91.0,
+  "ydif_mean": 0.067,
+  "yavg_spread": 0.012,
+  "static": true,
+  "silent": true
+ },
+ "4d3ec042cc": {
+  "max_vol": -91.0,
+  "mean_vol": -91.0,
+  "ydif_mean": 0.067,
+  "yavg_spread": 0.012,
+  "static": true,
+  "silent": true
+ },
+ "d6eecd1300": {
+  "max_vol": -11.3,
+  "mean_vol": -34.4,
+  "ydif_mean": 22.777,
+  "yavg_spread": 9.688,
+  "static": false,
+  "silent": false
+ },
+ "f5093b47a5": {
+  "max_vol": -91.0,
+  "mean_vol": -91.0,
+  "ydif_mean": 0.067,
+  "yavg_spread": 0.012,
+  "static": true,
+  "silent": true
+ },
+ "6e2ef1239d": {
+  "max_vol": -12.4,
+  "mean_vol": -29.3,
+  "ydif_mean": 2.871,
+  "yavg_spread": 14.889,
+  "static": false,
+  "silent": false
+ },
+ "974a497b1d": {
+  "max_vol": -4.4,
+  "mean_vol": -22.6,
+  "ydif_mean": 7.276,
+  "yavg_spread": 13.144,
+  "static": false,
+  "silent": false
+ },
+ "c47e7af41a": {
+  "max_vol": -8.3,
+  "mean_vol": -22.3,
+  "ydif_mean": 17.851,
+  "yavg_spread": 68.779,
+  "static": false,
+  "silent": false
+ },
+ "0f202b5ee4": {
+  "max_vol": -11.0,
+  "mean_vol": -25.3,
+  "ydif_mean": 34.585,
+  "yavg_spread": 21.113,
+  "static": false,
+  "silent": false
+ },
+ "93b69f6df4": {
+  "max_vol": null,
+  "mean_vol": null,
+  "ydif_mean": null,
+  "yavg_spread": null,
+  "static": false,
+  "silent": false
+ },
+ "b2fd281c5a": {
+  "max_vol": -9.1,
+  "mean_vol": -29.2,
+  "ydif_mean": 9.988,
+  "yavg_spread": 14.385,
+  "static": false,
+  "silent": false
+ },
+ "6305d72ccb": {
+  "max_vol": -46.7,
+  "mean_vol": -62.3,
+  "ydif_mean": 0.0,
+  "yavg_spread": 0.0,
+  "static": true,
+  "silent": false
+ },
+ "3728f00c46": {
+  "max_vol": -2.8,
+  "mean_vol": -22.7,
+  "ydif_mean": 26.453,
+  "yavg_spread": 46.257,
+  "static": false,
+  "silent": false
+ },
+ "1f92e4fbb1": {
+  "max_vol": -10.6,
+  "mean_vol": -26.9,
+  "ydif_mean": 15.603,
+  "yavg_spread": 23.53,
+  "static": false,
+  "silent": false
+ },
+ "ed94b28a57": {
+  "error": "Command '['C:\\\\Users\\\\GLun\\\\AppData\\\\Local\\\\Microsoft\\\\WinGet\\\\Packages\\\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\\\ffmpeg-9.0.1-full_build\\\\bin\\\\ffmpeg"
+ },
+ "6771d2e492": {
+  "error": "Command '['C:\\\\Users\\\\GLun\\\\AppData\\\\Local\\\\Microsoft\\\\WinGet\\\\Packages\\\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\\\ffmpeg-9.0.1-full_build\\\\bin\\\\ffmpeg"
  }
 }

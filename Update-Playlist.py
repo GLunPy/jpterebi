@@ -196,6 +196,146 @@ NAME_RULES = [
     (r"FASHIONPLUS", "FASHIONPLUS"), (r"GOLF LIFE", "GOLFLIFE"),
 ]
 
+# ---------------------------------------------------------------------------
+# 2026-12-26 deep-search additions: zhongying mirror 103.197.59.101:5002
+# (Kansai 地デジ + TOKYO MX1 + Tokyo HD tier + full BS/CS), ABEMA global edge,
+# fastv.jp extras and Tezuka TV (Rakuten FAST).
+# ---------------------------------------------------------------------------
+CH.update({
+    # BS (zhongying bs01..bs26; cid -> channel from monaca17/japan jp_main.m3u)
+    "NHK_BS4K":      ("NHK BS4K",              "NHK BS4K",             "BS・CS", "nhkbs4k", ""),
+    "NHK_BS":        ("NHK BS",                "NHK BS",               "BS・CS", "nhkbs1", ""),
+    "BS_NTV":        ("BS NTV",                "BS日テレ",              "BS・CS", "bsntv", ""),
+    "BS_ASAHI":      ("BS Asahi",              "BS朝日",                "BS・CS", "bsasahi", ""),
+    "BS_TBS":        ("BS-TBS",                "BS-TBS",               "BS・CS", "bstbs", ""),
+    "BS_TVTOKYO":    ("BS TV Tokyo",           "BSテレ東",              "BS・CS", "bstvtokyo", ""),
+    "BS_FUJI":       ("BS Fuji",               "BSフジ",                "BS・CS", "bsfuji", ""),
+    "WOWOW_PRIME":   ("WOWOW Prime",           "WOWOWプライム",          "BS・CS", "wowowprime", ""),
+    "WOWOW_LIVE":    ("WOWOW Live",            "WOWOWライブ",            "BS・CS", "wowowlive", ""),
+    "WOWOW_CINEMA":  ("WOWOW Cinema",          "WOWOWシネマ",            "BS・CS", "wowowcinema", ""),
+    "STAR_CH1":      ("Star Channel 1",        "スターチャンネル1",       "BS・CS", "starch1", ""),
+    "GREEN_CH":      ("Green Channel",         "グリーンチャンネル",      "BS・CS", "greench", ""),
+    "BS_ANIMAX":     ("BS Animax",             "BSアニマックス",         "BS・CS", "animax", ""),
+    "JS1":           ("J SPORTS 1",            "J SPORTS 1",           "BS・CS", "js1", ""),
+    "JS2":           ("J SPORTS 2",            "J SPORTS 2",           "BS・CS", "js2", ""),
+    "JS3":           ("J SPORTS 3",            "J SPORTS 3",           "BS・CS", "js3", ""),
+    "JS4":           ("J SPORTS 4",            "J SPORTS 4",           "BS・CS", "js4", ""),
+    "NIHON_EIGA":    ("Nihon Eiga Senmon",     "日本映画専門ch",         "BS・CS", "nihoneiga", ""),
+    "DISNEY_CH":     ("Disney Channel",        "ディズニー・チャンネル",   "BS・CS", "disneych", ""),
+    "FISHING_VISION":("Fishing Vision",        "釣りビジョン",           "BS・CS", "fishing", ""),
+    "SPACE_SHOWER":  ("Space Shower TV",       "スペースシャワーTV",      "BS・CS", "spaceshowertv", ""),
+    # CS (cs01..cs29)
+    "SKY_A":         ("Sky A",                 "スカイA",               "BS・CS", "skya", ""),
+    "NTV_GPLUS":     ("NTV G+",                "日テレジータス",         "BS・CS", "ntvgplus", ""),
+    "GOLF_NETWORK":  ("Golf Network",          "ゴルフネットワーク",      "BS・CS", "golfnw", ""),
+    "JIDAIGEKI_CH":  ("Jidaigeki Senmon",      "時代劇専門チャンネル",    "BS・CS", "jidaigeki", ""),
+    "HOME_DRAMA":    ("Home Drama Channel",    "ホームドラマチャンネル",   "BS・CS", "homedrama", ""),
+    "MUSIC_JAPAN":   ("Music Japan TV",        "ミュージック・ジャパンTV", "BS・CS", "", ""),
+    "KIDS_STATION":  ("Kids Station",          "キッズステーション",      "BS・CS", "kidsstation", ""),
+    "DISCOVERY_CH":  ("Discovery Channel",     "ディスカバリーチャンネル", "BS・CS", "discovery", ""),
+    "HISTORY_CH":    ("History Channel",       "ヒストリーチャンネル",    "BS・CS", "historych", ""),
+    "NAT_GEO":       ("National Geographic",   "ナショナル ジオグラフィック", "BS・CS", "natgeo", ""),
+    "TBS_NEWS_CS":   ("TBS NEWS (CS)",         "TBS NEWS",             "BS・CS", "tbsnews", ""),
+    "TABI_CH":       ("Tabi Channel",          "旅チャンネル",           "BS・CS", "tabich", ""),
+    "KAYO_POPS":     ("Kayo Pops Channel",     "歌謡ポップスチャンネル",   "BS・CS", "kayopops", ""),
+    "MOVIE_PLUS":    ("Movie Plus",            "ムービープラス",         "BS・CS", "movieplus", ""),
+    "BBC_NEWS":      ("BBC News",              "BBCニュース",            "BS・CS", "", ""),
+    "CNNJ":          ("CNNj",                  "CNNj",                 "BS・CS", "cnnj", ""),
+    "GAORA":         ("GAORA SPORTS",          "GAORA SPORTS",         "BS・CS", "gaora", ""),
+    "MTV_JP":        ("MTV",                   "MTV",                  "BS・CS", "mtv", ""),
+    "LALA_TV":       ("LaLa TV",               "女性チャンネル♪LaLa TV",  "BS・CS", "lalatv", ""),
+    "FAMILY_GEKI":   ("Family Gekijo",         "ファミリー劇場",         "BS・CS", "familygeki", ""),
+    "MONDO_TV":      ("MONDO TV",              "MONDO TV",             "BS・CS", "mondotv", ""),
+    "EIGEKI":        ("Eisei Gekijo",          "衛星劇場",              "BS・CS", "eigeki", ""),
+    "DISNEY_JR":     ("Disney Junior",         "ディズニージュニア",      "BS・CS", "disneyjr", ""),
+    "ANIMAL_PLANET": ("Animal Planet",         "アニマルプラネット",      "BS・CS", "discoverych", ""),
+    "CARTOON_NW":    ("Cartoon Network",       "カートゥーン ネットワーク", "BS・CS", "cartoonnw", ""),
+    "FUJI_NEXT":     ("Fuji TV NEXT",          "フジテレビNEXT",         "BS・CS", "fujitvnext", ""),
+    "TOEI_CH":       ("Toei Channel",          "東映チャンネル",         "BS・CS", "toeich", ""),
+    "TAKARAZUKA":    ("Takarazuka Sky Stage",  "TAKARAZUKA SKY STAGE", "BS・CS", "skystage", ""),
+    "GINGA_CH":      ("Channel Ginga",         "チャンネル銀河",         "BS・CS", "gingach", ""),
+    # ABEMA (global edge ds-glb-linear-abematv.akamaized.net)
+    "ABEMA_SHOGI":   ("ABEMA Shogi",           "ABEMA 将棋",            "ABEMA", "", ""),
+    "ABEMA_SHOGI2":  ("ABEMA Shogi 2",         "ABEMA 将棋2",           "ABEMA", "", ""),
+    "ABEMA_MAHJONG": ("ABEMA Mahjong",         "ABEMA 麻雀",            "ABEMA", "", ""),
+    "ABEMA_MAHJONG3":("ABEMA Mahjong 3",       "ABEMA 麻雀3",           "ABEMA", "", ""),
+    "ABEMA_SUMO":    ("ABEMA Sumo",            "ABEMA SUMOU",          "ABEMA", "", ""),
+    "ABEMA_WS2":     ("ABEMA World Sports 2",  "ABEMA ワールドスポーツ2", "ABEMA", "", ""),
+    "ABEMA_ANIME2":  ("ABEMA Anime LIVE 2",    "ABEMA アニメLIVE2",      "ABEMA", "", ""),
+    # FAST extras (fastv.jp + Rakuten/Amagi)
+    "PETTV":         ("Pet TV (FAST)",         "ペットTV",              "FAST・その他", "", ""),
+    "JIDAIGEKI_TV":  ("Jidaigeki TV (FAST)",   "時代劇TV",              "FAST・その他", "", ""),
+    "ENTAME_ASIA":   ("Entame Asia Free (FAST)","エンタメ・アジア",        "FAST・その他", "", ""),
+    "ORICON_NEWS":   ("ORICON NEWS (FAST)",    "エンタメニュース",        "FAST・その他", "", ""),
+    "KYUSHU_CH":     ("Marugoto Kyushu (FAST)", "丸ごと九州",            "FAST・その他", "", ""),
+    "GOHAN_CH":      ("Kyo no Gohan (FAST)",   "今日のごはん、なに？",     "FAST・その他", "", ""),
+    "MIRUTABI":      ("Miru Tabi (FAST)",      "観るたび",               "FAST・その他", "", ""),
+    "MARUGOTO_HOKKAIDO":("Marugoto Hokkaido (FAST)", "丸ごと北海道",       "FAST・その他", "", ""),
+    "TOKAI_CH":      ("Tokai Roki-po (FAST)",  "東海ロキポ",             "FAST・その他", "", ""),
+    "TEZUKA":        ("Tezuka Productions TV (FAST)", "手塚プロダクションTV", "FAST・その他", "", ""),
+})
+
+URL_RULES += [
+    # zhongying mirror 103.197.59.101:5002 — hdgd (HD tier) before gd (SD tier)
+    ("103.197.59.101:5002/hdgd01", "NHK_G"), ("103.197.59.101:5002/hdgd02", "NHK_E"),
+    ("103.197.59.101:5002/hdgd03", "NTV"), ("103.197.59.101:5002/hdgd04", "TBS"),
+    ("103.197.59.101:5002/hdgd05", "FUJI"), ("103.197.59.101:5002/hdgd06", "TV_ASAHI"),
+    ("103.197.59.101:5002/hdgd07", "TV_TOKYO"), ("103.197.59.101:5002/hdgd08", "TOKYO_MX1"),
+    ("103.197.59.101:5002/gd01", "NHK_G"), ("103.197.59.101:5002/gd02", "NHK_E"),
+    ("103.197.59.101:5002/gd03", "NTV"), ("103.197.59.101:5002/gd04", "TBS"),
+    ("103.197.59.101:5002/gd05", "FUJI"), ("103.197.59.101:5002/gd06", "TV_ASAHI"),
+    ("103.197.59.101:5002/gd07", "TV_TOKYO"), ("103.197.59.101:5002/gd08", "TOKYO_MX1"),
+    ("103.197.59.101:5002/gx01", "MBS"), ("103.197.59.101:5002/gx02", "ABC"),
+    ("103.197.59.101:5002/gx03", "KANSAI"), ("103.197.59.101:5002/gx04", "YOMIURI"),
+    ("103.197.59.101:5002/gx05", "TV_OSAKA"), ("103.197.59.101:5002/gx06", "NHK_G"),
+    ("103.197.59.101:5002/gx07", "SUN"),
+    ("103.197.59.101:5002/bs01", "NHK_BS4K"), ("103.197.59.101:5002/bs02", "BS_NTV"),
+    ("103.197.59.101:5002/bs03", "BS_ASAHI"), ("103.197.59.101:5002/bs04", "BS_TBS"),
+    ("103.197.59.101:5002/bs05", "BS_TVTOKYO"), ("103.197.59.101:5002/bs06", "BS_FUJI"),
+    ("103.197.59.101:5002/bs07", "WOWOW_CINEMA"), ("103.197.59.101:5002/bs08", "STAR_CH1"),
+    ("103.197.59.101:5002/bs11", "NHK_BS"), ("103.197.59.101:5002/bs12", "WOWOW_PRIME"),
+    ("103.197.59.101:5002/bs14", "GREEN_CH"), ("103.197.59.101:5002/bs15", "BS_ANIMAX"),
+    ("103.197.59.101:5002/bs18", "JS1"), ("103.197.59.101:5002/bs19", "JS2"),
+    ("103.197.59.101:5002/bs20", "WOWOW_LIVE"), ("103.197.59.101:5002/bs21", "JS3"),
+    ("103.197.59.101:5002/bs22", "JS4"), ("103.197.59.101:5002/bs23", "NIHON_EIGA"),
+    ("103.197.59.101:5002/bs24", "DISNEY_CH"), ("103.197.59.101:5002/bs25", "FISHING_VISION"),
+    ("103.197.59.101:5002/bs26", "SPACE_SHOWER"),
+    ("103.197.59.101:5002/cs01", "SKY_A"), ("103.197.59.101:5002/cs02", "NTV_GPLUS"),
+    ("103.197.59.101:5002/cs03", "GOLF_NETWORK"), ("103.197.59.101:5002/cs04", "JIDAIGEKI_CH"),
+    ("103.197.59.101:5002/cs05", "HOME_DRAMA"), ("103.197.59.101:5002/cs06", "MUSIC_JAPAN"),
+    ("103.197.59.101:5002/cs07", "KIDS_STATION"), ("103.197.59.101:5002/cs08", "DISCOVERY_CH"),
+    ("103.197.59.101:5002/cs09", "HISTORY_CH"), ("103.197.59.101:5002/cs10", "NAT_GEO"),
+    ("103.197.59.101:5002/cs11", "TBS_NEWS_CS"), ("103.197.59.101:5002/cs12", "TABI_CH"),
+    ("103.197.59.101:5002/cs13", "KAYO_POPS"), ("103.197.59.101:5002/cs14", "MOVIE_PLUS"),
+    ("103.197.59.101:5002/cs15", "BBC_NEWS"), ("103.197.59.101:5002/cs16", "CNNJ"),
+    ("103.197.59.101:5002/cs17", "GAORA"), ("103.197.59.101:5002/cs18", "MTV_JP"),
+    ("103.197.59.101:5002/cs19", "LALA_TV"), ("103.197.59.101:5002/cs20", "FAMILY_GEKI"),
+    ("103.197.59.101:5002/cs21", "MONDO_TV"), ("103.197.59.101:5002/cs22", "EIGEKI"),
+    ("103.197.59.101:5002/cs23", "DISNEY_JR"), ("103.197.59.101:5002/cs24", "ANIMAL_PLANET"),
+    ("103.197.59.101:5002/cs25", "CARTOON_NW"), ("103.197.59.101:5002/cs26", "FUJI_NEXT"),
+    ("103.197.59.101:5002/cs27", "TOEI_CH"), ("103.197.59.101:5002/cs28", "TAKARAZUKA"),
+    ("103.197.59.101:5002/cs29", "GINGA_CH"),
+    # ABEMA global edge
+    ("ds-glb-linear-abematv.akamaized.net/channel/shogi-2/", "ABEMA_SHOGI2"),
+    ("ds-glb-linear-abematv.akamaized.net/channel/shogi/", "ABEMA_SHOGI"),
+    ("ds-glb-linear-abematv.akamaized.net/channel/mahjong-3/", "ABEMA_MAHJONG3"),
+    ("ds-glb-linear-abematv.akamaized.net/channel/mahjong/", "ABEMA_MAHJONG"),
+    ("ds-glb-linear-abematv.akamaized.net/channel/sumo/", "ABEMA_SUMO"),
+    ("ds-glb-linear-abematv.akamaized.net/channel/world-sports-2/", "ABEMA_WS2"),
+    ("ds-glb-linear-abematv.akamaized.net/channel/anime-live2/", "ABEMA_ANIME2"),
+    # fastv.jp extras
+    ("livetv.fastv.jp/channel_assembly/69551F080000E209AD09", "PETTV"),
+    ("livetv.fastv.jp/channel_assembly/696074B664B80F46A876", "JIDAIGEKI_TV"),
+    ("livetv.fastv.jp/channel_assembly/696078CF64B81069221E", "ENTAME_ASIA"),
+    ("livetv.fastv.jp/channel_assembly/6960899D64B80F9C740C", "ORICON_NEWS"),
+    ("livetv.fastv.jp/channel_assembly/696090F573F51039B31F", "KYUSHU_CH"),
+    ("livetv.fastv.jp/channel_assembly/696095BC725E0FE5F3E9", "GOHAN_CH"),
+    ("livetv.fastv.jp/channel_assembly/6960965C64B80F2C027D", "MIRUTABI"),
+    ("livetv.fastv.jp/channel_assembly/69998D0964B83951E552", "MARUGOTO_HOKKAIDO"),
+    ("livetv.fastv.jp/channel_assembly/69998DB5725E30535DA6", "TOKAI_CH"),
+    ("amg01287-rakutentvjapan-anime5", "TEZUKA"),
+]
+
 CANON_RULES = [
     ("NHK_E",   r"NHK[ _-]?E(テレ)?\b|NHK教育|NHK東京・教育|Eテレ|NHK Educational"),
     ("NHK_G",   r"NHK[ _-]?G\b|NHK総合|NHK東京・総合|NHK General|総合テレビ"),
@@ -623,10 +763,12 @@ def stability(tests, seconds=60, workers=8):
 # status evaluation
 # ----------------------------------------------------------------------------
 def is_terrestrial(url):
-    """True for real 地上波/地デジ relays (not TVer simulcast, not FAST)."""
+    """True for real 地上波/地デジ relays (not TVer simulcast, not FAST, not BS/CS)."""
     u = url.lower()
     if "tver" in u:
         return False
+    if "103.197.59.101" in u:   # zhongying mirror: gd*/hdgd*/gx* = 地デジ, bs*/cs* = satellite
+        return re.search(r"/(bs|cs)\d", u) is None
     return any(k in u for k in ("daydreamer-json", "mov3.co", "jptv.live", "linxei.biz.id"))
 
 def eval_status(v, content, st):
@@ -636,6 +778,8 @@ def eval_status(v, content, st):
         c = content.get(v["id"], {}) or {}
         if "tver" in u and (c.get("static") or c.get("silent")):
             return "WORKING BUT UNSTABLE", "TVer standby/promo screen at this hour (not live programme)"
+        if "abematv.akamaized.net" in u and (c.get("static") or c.get("silent")):
+            return "WORKING BUT UNSTABLE", "ABEMA standby loop at this hour (not live programme)"
         if c and (c.get("static") and c.get("silent")):
             return "INCORRECT CHANNEL", "stream decodes but picture is frozen and audio is silent (placeholder)"
         if "linxei.biz.id" in u:
@@ -676,6 +820,8 @@ def score_stream(v, content, st):
         s += 3.0
     elif "mov3.co" in u:
         s += 2.4
+    elif "103.197.59.101" in u:
+        s += 2.3
     elif "jptv.live" in u:
         s += 2.2
     elif "linxei.biz.id" in u:
@@ -714,6 +860,8 @@ GROUP_ASCII = {
     "地上波・キー局": "Terrestre - Tokio",
     "地上波・地方": "Terrestre - Regional",
     "地上波・地方 (山形)": "Terrestre - Yamagata",
+    "BS・CS": "BS/CS",
+    "ABEMA": "ABEMA",
     "ニュース": "Noticias",
     "ニュース・天気": "Noticias y Clima",
     "NHKワールド": "NHK World",
@@ -787,14 +935,22 @@ def build_outputs(cands, tests, content, st, quick):
     verified = {k: [r for r in v if r["status"] == "VERIFIED WORKING"] for k, v in per_key.items()}
     best_map = {k: v[0] for k, v in per_key.items()}
 
-    order = ["地上波・キー局", "地上波・地方", "地上波・地方 (山形)", "ニュース", "ニュース・天気", "NHKワールド", "ショッピング", "FAST・その他"]
+    order = ["地上波・キー局", "地上波・地方", "地上波・地方 (山形)", "BS・CS", "ABEMA", "ニュース", "ニュース・天気", "NHKワールド", "ショッピング", "FAST・その他"]
 
     # ---- Japan-Best.m3u : best stream per channel (real terrestrial preferred)
     best_lines = ["#EXTM3U", f"# Japanese-IPTV — Japan-Best.m3u — generated {now()} — Update-Playlist.py v{VERSION}"]
     for g in order:
         for k in [k for k in CH if CH[k][2] == g and best_map.get(k)]:
             b0 = best_map[k]
-            suf = " [地デジ]" if is_terrestrial(b0["url"]) else " [TVer]"
+            grp = CH.get(k, ("", "", "", "", ""))[2]
+            if is_terrestrial(b0["url"]):
+                suf = " [地デジ]"
+            elif grp == "BS・CS":
+                suf = " [BS/CS]"
+            elif grp == "ABEMA":
+                suf = " [ABEMA]"
+            else:
+                suf = " [TVer]"
             if b0["status"] != "VERIFIED WORKING":
                 suf += " [inestable]"
             best_lines.append(extinf(k, b0["title"], b0, g, suffix=suf))
@@ -925,11 +1081,10 @@ def build_report(cands, tests, content, st, quick, rows, per_key):
             hosts = Counter(urllib.parse.urlparse(c["url"]).netloc for c in cand).most_common(3)
             host_s = ", ".join(f"{h} ({n})" for h, n in hosts)
             if k in ("TOKYO_MX1", "TOKYO_MX2", "KANSAI", "YOMIURI", "MBS", "ABC", "TV_OSAKA", "CHUKYO", "HOKKAIDO", "NHK_E"):
-                why = ("sin fuente 地デジ estable desde esta red. Los candidatos están en el relay primehome "
-                       "(master 200, redirector 403 sin token/IP japonés), en hosts caídos (NXDOMAIN / conexión rechazada), "
-                       "en Akamai/Amagi (403/504) o en coffee.linxei.biz.id (1080p HEVC, 404 aleatorio: en la "
-                       "verificación del 26/12 solo conectaron 2 de 18 URLs). "
-                       "TVer/Amagi solo ofrecen canales FAST o pantallas de espera.")
+                why = ("sin fuente accesible desde esta red: utako.moe/akariko/vthanhtivi/willfonk están caídos (NXDOMAIN/timeout), "
+                       "primehome da 403 (redirector sin token/IP japonés), coffee.linxei.biz.id 404 aleatorio y "
+                       "TVer/Amagi solo ofrecen canales FAST o pantallas de espera. El 26/12 se probaron los mirrors zhongying "
+                       "públicos (solo 103.197.59.101 responde) y los cids gx08+/hdgx01+/regionales dan 404 ahí.")
             else:
                 why = "no verified stream"
             missing_notes.append(f"<tr><td><b>{CH[k][0]}</b> <span class=jp>{CH[k][1]}</span></td><td>{len(cand)}</td><td>{html.escape(host_s)}</td><td>{why}</td></tr>")
@@ -958,13 +1113,12 @@ th{{background:#f3f5f7;position:sticky;top:0}}
 <b>Test network:</b> direct home connection, no VPN &nbsp;|&nbsp; <b>Player:</b> VLC 3.0.24 (installed &amp; tested on this PC)</p>
 
 <div class="box">
-<b>Resumen (26/12/2026, 00:06–00:52 JST — madrugada en Japón).</b> Re-verificación completa: 1701 URLs candidatas, 641 streams probados a fondo, 162 chequeos de contenido y 161 pruebas de 60 s → <b>43 streams VERIFIED WORKING + 11 WORKING BUT UNSTABLE en 37 canales</b>. Por fuente:
+<b>Resumen (búsqueda profunda 26/12/2026, 13:20–14:20 local / 01:20–02:20 JST).</b> Tras una búsqueda en 10 frentes (GitHub, web, TVer, ABEMA, FAST, Kansai, NHK/noticias, foros, sitios JP y APIs) se sumaron 73 canales: <b>110 canales, 122 streams VERIFIED WORKING + 21 WORKING BUT UNSTABLE (143 streams)</b>; 34 streams 地デジ verificados. Lo nuevo:
 <ul>
-<li><b>東京キー局 por <code>mov3.co</code> (960×540, requiere Referer):</b> los seis conectaron; NHK G (nhk4), NTV (ntv5), TV Asahi (tvasahi), Fuji (fujitv4) y TV Tokyo (tvtokyo) pasaron 60 s y 300 s y son el Best de su canal. TBS (tbs5) falló los 300 s → <code>[inestable]</code>.</li>
-<li><b>山形の地デジ (<code>tv-stream-test.daydreamer-json.cc</code>):</b> NHK総合 (JOJG) 1440×1080 HEVC 59.94, 300 s OK → Best de NHK G; さくらんぼテレビ y テレビユー山形 1440×1080 mpeg2, 300 s OK; YTS en 320×180. El YTS de <code>tv2.jptv.live</code> (1280×720) es el Best de YTS.</li>
-<li><b>TVer simulcast a medianoche (00:22–00:30 JST):</b> NTV y TV Tokyo en pantalla fija y silenciosa, TBS con pantalla fija y audio, TV Asahi sin audio → <code>[inestable]</code>; Fuji con movimiento y audio → VERIFIED WORKING. 日テレNEWS24 y TBS NEWS DIG en vivo (300 s OK). TVer queda como respaldo.</li>
-<li><b><code>coffee.linxei.biz.id</code> («Zhen Streamer», 1080p HEVC):</b> solo 2 de 18 URLs conectaron (NHK E, 10 s de 60 → <code>[inestable]</code>; Fuji, 0 s). Sin él quedan fuera 関西テレビ, 読売テレビ, MBS, ABC, テレビ大阪, KBS京都 y TOKYO MX2, que el 25/12 estaban como Best alternativo.</li>
-<li><b>FAST:</b> FASHIONPLUS y GOLF LIFE pasan los 60 s (VERIFIED WORKING); Lemino TV (32 s), ぴあ落語 (0 s), キャンプ・アウトドア (0 s) y that's 70s (0 s) quedan <code>[inestable]</code>. El relay <code>primehome</code> sigue en 403.</li>
+<li><b>Relay zhongying <code>103.197.59.101:5002</code>:</b> bloque Kansai completo (MBS gx01, ABC gx02, 関西テレビ gx03, 読売テレビ gx04, テレビ大阪 gx05, NHK総合大阪 gx06, サンテレビ gx07 — 1920×1080 HEVC), TOKYO MX1 (gd08 / hdgd08) y el tier HD de Tokio (<code>hdgd01..07</code>: NHK G, NHK E, NTV, TBS, Fuji, TV Asahi, TV Tokyo — 1080p HEVC, ahora Best de esos canales), más el lineup BS (21) y CS (29) completo — cids y nombres del mapa de monaca17/japan. Patrón: <code>http://103.197.59.101:5002/&lt;cid&gt;.m3u8?token=guoziyun&amp;gid=&lt;cid&gt;&amp;channel=zhongying</code>.</li>
+<li><b>ABEMA edge global <code>ds-glb-linear-abematv.akamaized.net</code>:</b> accesible desde Paraguay (el host que publican todas las listas, <code>linear-abematv.akamaized.net</code>, da 403). 将棋, 麻雀, SUMOU, ワールドスポーツ2, アニメLIVE2 y variantes 2/3; a las 01:30 JST están en loop de espera → <code>[inestable]</code> (tienen programación en vivo a otras horas).</li>
+<li><b>fastv.jp extra (9):</b> ペットTV, 時代劇TV, エンタメ・アジア, エンタメニュース ORICON, 丸ごと九州, 今日のごはん、なに？, 観るたび, 丸ごと北海道, 東海ロキポ — ya estaban en candidates pero sin mapeo; más <b>手塚プロダクションTV</b> (Amagi/Rakuten).</li>
+<li><b>Sin fuente:</b> TOKYO MX2, KBS京都, 中京テレビ, 北海道テレビ, Fukuoka (KBC/RKB/FBS/TVQ). Los relays utako.moe / akariko / vthanhtivi / willfonk están caídos (NXDOMAIN/timeout) y <code>primehome</code> sigue en 403.</li>
 </ul>
 </div>
 
@@ -1002,17 +1156,15 @@ th{{background:#f3f5f7;position:sticky;top:0}}
 <div class="box">
 <b>Notable findings</b>
 <ul>
-<li><b>Re-verificación completa del 26/12/2026 (00:06–00:52 JST).</b> 24 listas públicas re-descargadas; 1701 URLs candidatas; 641 streams probados a fondo (manifiesto + segmento + avance en vivo + ffprobe + ffmpeg 10 s); 162 chequeos de contenido; 161 pruebas de estabilidad de 60 s. Resultado: 43 VERIFIED WORKING + 11 WORKING BUT UNSTABLE en 37 canales (eran 44).</li>
-<li><b>Los 6 canales de Tokio por <code>mov3.co</code> (960×540, Referer <code>https://mov3.co/</code>):</b> NHK G (nhk4), NTV (ntv5), TV Asahi (tvasahi), Fuji (fujitv4) y TV Tokyo (tvtokyo) VERIFIED WORKING con 60 s y 300 s completos; TBS (tbs5) cortó en la prueba de 300 s → <code>[inestable]</code>.</li>
-<li><b>daydreamer-json (ISDB-T Yamagata):</b> NHK総合 JOJG 1440×1080 HEVC 59.94fps (300 s OK, Best de NHK G); さくらんぼテレビ y テレビユー山形 1440×1080 mpeg2 (300 s OK); YTS salió en 320×180 y su Best pasó a <code>tv2.jptv.live</code> (1280×720, 300 s OK).</li>
-<li><b>TVer a medianoche (00:22–00:30 JST):</b> NTV y TV Tokyo (pantalla fija y silenciosa), TBS (pantalla fija con audio) y TV Asahi (sin audio) → <code>WORKING BUT UNSTABLE</code>; Fuji con movimiento y audio → VERIFIED WORKING. 日テレNEWS24 y TBS NEWS DIG siguen en vivo (300 s OK).</li>
-<li><b><code>coffee.linxei.biz.id</code> («Zhen Streamer», 1080p HEVC):</b> en esta prueba solo 2 de 18 URLs conectaron (NHK E, 10 s de 60 → inestable; Fuji, 0 s). El manifiesto sigue devolviendo 404 aleatorio; sin él no hay fuente para 関西テレビ, 読売テレビ, MBS, ABC, テレビ大阪, KBS京都 ni TOKYO MX2 (TOKYO MX1, 中京テレビ y 北海道テレビ nunca tuvieron fuente desde esta red).</li>
-<li><b>FAST:</b> FASHIONPLUS y GOLF LIFE pasan los 60 s (antes se cortaban a ~20 s) → VERIFIED WORKING; Lemino TV (32 s), ぴあ落語 (0 s), キャンプ・アウトドア (0 s) y that's 70s (0 s) → <code>[inestable]</code>.</li>
-<li><b>NHK WORLD-JAPAN</b> tiene ahora seis URLs verificadas (cdn.pishow.tv, masterpl/media-osa/media-tyo de nhkworld.jp, fta.ektv.in y 170.83.16.50); <b>NHK World Premium</b> 1280×720 verificado.</li>
-<li><b>primehome relay blocked.</b> <code>cdns.jp-primehome.com:8000</code> answers 200 for 112 URLs, but the redirector (<code>58.82.168.138:5002</code> / <code>103.248.105.3:5002</code>) returns 403 with empty <code>sign=</code> — needs a valid token/sign or a Japanese IP. This is why the Osaka/Nagoya/Hokkaido stations stayed unavailable.</li>
-<li><b>mov3.co requires a Referer.</b> Direct requests return 403; with <code>Referer: https://mov3.co/</code> they work. The VLC playlists add <code>#EXTVLCOPT:http-referrer=https://mov3.co/</code>; <code>Japan-Smarters.m3u</code> skips those streams (Smarters ignores #EXTVLCOPT) and uses the best Referer-free source per channel instead.</li>
+<li><b>Búsqueda profunda 26/12/2026 (10 frentes):</b> GitHub (30 repos), web (30+ búsquedas multiidioma), API de TVer, ABEMA, fastv/Rakuten/Amagi, Kansai/regionales, NHK+noticias, foros CN/RU, sitios JP y catálogos (iptv-org, tv.garden). Resultado: <b>110 canales (eran 37)</b>, 143 streams (122 VERIFIED WORKING + 21 WORKING BUT UNSTABLE).</li>
+<li><b><code>103.197.59.101:5002</code> (mirror zhongying):</b> Kansai gx01..gx07 (MBS, ABC, 関西テレビ, ytv, テレビ大阪, NHK G 大阪, サンテレビ) 1920×1080 HEVC; Tokio HD hdgd01..08 (NHK G, NHK E, NTV, TBS, Fuji, TV Asahi, TV Tokyo, MX1) y SD gd01..gd08; BS bs01..bs26 (21 canales) y CS cs01..cs29 (29 canales). Los demás mirrors zhongying de las listas públicas dan 403. cid -> canal: monaca17/japan jp_main.m3u; identidad confirmada por fotograma (関西テレビ 千原ジュニアの座王, NHK E tarjeta NHK, TBS bug, NTV クイズ★漫画王).</li>
+<li><b>ABEMA:</b> el edge global <code>ds-glb-linear-abematv.akamaized.net/channel/&lt;slug&gt;/playlist.m3u8</code> no está geo-bloqueado (el host de las listas públicas, <code>linear-abematv.akamaized.net</code>, sí). Ojo: el edge global sirve un slate de geo-bloqueo como HLS normal en la mayoría de los canales; prefijos de segmento <code>/tsgd/</code> = slate, <code>/tslg/</code> = espera, <code>/tslive/</code> y <code>/tsfa/</code> = contenido real. Desde Paraguay: 将棋, 麻雀 (M.League), SUMOU, ワールドスポーツ2, アニメLIVE2, 将棋2, 麻雀3.</li>
+<li><b>fastv.jp</b> tiene 19 canales; 9 ya estaban y 9 se agregaron (ペットTV, 時代劇TV, エンタメ・アジア, エンタメニュース, 丸ごと九州, 今日のごはん、なに？, 観るたび, 丸ごと北海道, 東海ロキポ). <b>手塚プロダクションTV</b> en Amagi/Rakuten.</li>
+<li><b>Muertos:</b> utako.moe (toda la familia), akariko*/sankuria, ayaka-proxy, vthanhtivi.pw (NXDOMAIN), willfonk, ythls-v3.onrender.com (suspendido). <b>Sin fuente:</b> TOKYO MX2, KBS京都, 中京テレビ, 北海道テレビ, Fukuoka (KBC/RKB/FBS/TVQ).</li>
+<li><b>primehome</b> (cdns.jp-primehome.com:8000) responde 200 pero redirige a un 403 sin token/IP japonés. <b>mov3.co requiere Referer</b>: los M3U de VLC lo traen con #EXTVLCOPT y Japan-Smarters.m3u usa la mejor fuente sin Referer por canal.</li>
+<li><b>NHK G (Tokyo)</b> Best = daydreamer-json JOJG 1440×1080 HEVC 59.94 (300 s OK); alternativa 960×540 <code>nhk4.mov3.co</code>; NHK G 大阪 = gx06 del relay zhongying.</li>
 <li><b>daydreamer-json.cc</b> segments use a <code>.json</code> extension; VLC plays the HEVC variant (<code>hevc/playlist.m3u8</code>) and ffmpeg handles both variants for the full 5-minute test.</li>
-<li><b>Abema preview URLs</b> return Akamai 403 (Japanese IP required). <b>DNS facts:</b> <code>www.news24.jp</code> and <code>movie.mcas.jp</code> are NXDOMAIN even via public DoH resolvers at test time.</li>
+<li><b>Abema preview URLs</b> return Akamai 403 (Japanese IP required) on the JP host; only the <code>ds-glb-</code> host works.</li>
 </ul>
 </div>
 

@@ -1,7 +1,13 @@
 #EXTM3U
-# Japanese-IPTV — Japan-Terrestrial.m3u — only 地上波/地デジ feeds, no TVer — generated 2026-12-25 12:54:04
+# Japanese-IPTV — Japan-Terrestrial.m3u — only 地上波/地デジ feeds, no TVer — generated 2026-12-25 14:24:35
 #EXTINF:-1 tvg-id="JOAKDTV.jp" tvg-name="NHK G (Tokyo)" tvg-logo="https://i.imgur.com/fAZ2BEZ.png" group-title="地上波・地デジ (東京・関西)",NHK G (Tokyo) — NHK総合
 https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/hevc/playlist.m3u8
+#EXTINF:-1 tvg-id="JOAKDTV.jp" tvg-name="NHK G (Tokyo)" tvg-logo="https://i.imgur.com/fAZ2BEZ.png" group-title="地上波・地デジ (東京・関西)",NHK G (Tokyo) — NHK総合
+http://103.197.59.101:5002/gx06.m3u8?token=guoziyun&gid=gx06&channel=zhongying
+#EXTINF:-1 tvg-id="JOAKDTV.jp" tvg-name="NHK G (Tokyo)" tvg-logo="https://i.imgur.com/fAZ2BEZ.png" group-title="地上波・地デジ (東京・関西)",NHK G (Tokyo) — NHK総合
+http://103.197.59.101:5002/hdgd01.m3u8?token=guoziyun&gid=hdgd01&channel=zhongying
+#EXTINF:-1 tvg-id="JOAKDTV.jp" tvg-name="NHK G (Tokyo)" tvg-logo="https://i.imgur.com/fAZ2BEZ.png" group-title="地上波・地デジ (東京・関西)",NHK G (Tokyo) — NHK総合
+http://103.197.59.101:5002/gd01.m3u8?token=guoziyun&gid=gd01&channel=zhongying
 #EXTINF:-1 tvg-id="JOAKDTV.jp" tvg-name="NHK G (Tokyo)" tvg-logo="https://i.imgur.com/fAZ2BEZ.png" group-title="地上波・地デジ (東京・関西)",NHK G (Tokyo) — NHK総合
 #EXTVLCOPT:http-referrer=https://mov3.co/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
@@ -9,17 +15,33 @@ https://nhk4.mov3.co/hls/nhk.m3u8
 #EXTINF:-1 tvg-id="JOAKDTV.jp" tvg-name="NHK G (Tokyo)" tvg-logo="https://i.imgur.com/fAZ2BEZ.png" group-title="地上波・地デジ (東京・関西)",NHK G (Tokyo) — NHK総合
 https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/master.m3u8
 #EXTINF:-1 tvg-id="JOAXDTV.jp" tvg-name="NTV (Nippon TV)" tvg-logo="https://i.imgur.com/ecbM7QS.png" group-title="地上波・地デジ (東京・関西)",NTV (Nippon TV) — 日本テレビ
+http://103.197.59.101:5002/hdgd03.m3u8?token=guoziyun&gid=hdgd03&channel=zhongying
+#EXTINF:-1 tvg-id="JOAXDTV.jp" tvg-name="NTV (Nippon TV)" tvg-logo="https://i.imgur.com/ecbM7QS.png" group-title="地上波・地デジ (東京・関西)",NTV (Nippon TV) — 日本テレビ
+http://103.197.59.101:5002/gd03.m3u8?token=guoziyun&gid=gd03&channel=zhongying
+#EXTINF:-1 tvg-id="JOAXDTV.jp" tvg-name="NTV (Nippon TV)" tvg-logo="https://i.imgur.com/ecbM7QS.png" group-title="地上波・地デジ (東京・関西)",NTV (Nippon TV) — 日本テレビ
 #EXTVLCOPT:http-referrer=https://mov3.co/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
 https://ntv5.mov3.co/hls/ntv.m3u8
+#EXTINF:-1 tvg-id="JOEXDTV.jp" tvg-name="TV Asahi" tvg-logo="https://i.imgur.com/5XnMfcR.png" group-title="地上波・地デジ (東京・関西)",TV Asahi — テレビ朝日
+http://103.197.59.101:5002/hdgd06.m3u8?token=guoziyun&gid=hdgd06&channel=zhongying
+#EXTINF:-1 tvg-id="JOEXDTV.jp" tvg-name="TV Asahi" tvg-logo="https://i.imgur.com/5XnMfcR.png" group-title="地上波・地デジ (東京・関西)",TV Asahi — テレビ朝日
+http://103.197.59.101:5002/gd06.m3u8?token=guoziyun&gid=gd06&channel=zhongying
 #EXTINF:-1 tvg-id="JOEXDTV.jp" tvg-name="TV Asahi" tvg-logo="https://i.imgur.com/5XnMfcR.png" group-title="地上波・地デジ (東京・関西)",TV Asahi — テレビ朝日
 #EXTVLCOPT:http-referrer=https://mov3.co/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
 https://tvasahi.mov3.co/hls/tvasahi.m3u8
 #EXTINF:-1 tvg-id="JORXDTV.jp" tvg-name="TBS TV" tvg-logo="https://i.imgur.com/jIZ9TlO.png" group-title="地上波・地デジ (東京・関西)",TBS TV — TBSテレビ
+http://103.197.59.101:5002/hdgd04.m3u8?token=guoziyun&gid=hdgd04&channel=zhongying
+#EXTINF:-1 tvg-id="JORXDTV.jp" tvg-name="TBS TV" tvg-logo="https://i.imgur.com/jIZ9TlO.png" group-title="地上波・地デジ (東京・関西)",TBS TV — TBSテレビ
+http://103.197.59.101:5002/gd04.m3u8?token=guoziyun&gid=gd04&channel=zhongying
+#EXTINF:-1 tvg-id="JORXDTV.jp" tvg-name="TBS TV" tvg-logo="https://i.imgur.com/jIZ9TlO.png" group-title="地上波・地デジ (東京・関西)",TBS TV — TBSテレビ
 #EXTVLCOPT:http-referrer=https://mov3.co/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
 https://tbs5.mov3.co/hls/tbs.m3u8
+#EXTINF:-1 tvg-id="JOCXDTV.jp" tvg-name="Fuji TV" tvg-logo="https://i.imgur.com/epJYc7P.png" group-title="地上波・地デジ (東京・関西)",Fuji TV — フジテレビ
+http://103.197.59.101:5002/hdgd05.m3u8?token=guoziyun&gid=hdgd05&channel=zhongying
+#EXTINF:-1 tvg-id="JOCXDTV.jp" tvg-name="Fuji TV" tvg-logo="https://i.imgur.com/epJYc7P.png" group-title="地上波・地デジ (東京・関西)",Fuji TV — フジテレビ
+http://103.197.59.101:5002/gd05.m3u8?token=guoziyun&gid=gd05&channel=zhongying
 #EXTINF:-1 tvg-id="JOCXDTV.jp" tvg-name="Fuji TV" tvg-logo="https://i.imgur.com/epJYc7P.png" group-title="地上波・地デジ (東京・関西)",Fuji TV — フジテレビ
 #EXTVLCOPT:http-referrer=https://mov3.co/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
@@ -27,11 +49,35 @@ https://fujitv4.mov3.co/hls/fujitv.m3u8
 #EXTINF:-1 tvg-id="JOCXDTV.jp" tvg-name="Fuji TV" tvg-logo="https://i.imgur.com/epJYc7P.png" group-title="地上波・地デジ (東京・関西)",Fuji TV — フジテレビ
 https://coffee.linxei.biz.id/stream/jp/53d6995b86d9f774/stream-output.m3u8?mode=hls
 #EXTINF:-1 tvg-id="JOTXDTV.jp" tvg-name="TV Tokyo" tvg-logo="https://i.imgur.com/U8jBxEi.png" group-title="地上波・地デジ (東京・関西)",TV Tokyo — テレビ東京
+http://103.197.59.101:5002/hdgd07.m3u8?token=guoziyun&gid=hdgd07&channel=zhongying
+#EXTINF:-1 tvg-id="JOTXDTV.jp" tvg-name="TV Tokyo" tvg-logo="https://i.imgur.com/U8jBxEi.png" group-title="地上波・地デジ (東京・関西)",TV Tokyo — テレビ東京
+http://103.197.59.101:5002/gd07.m3u8?token=guoziyun&gid=gd07&channel=zhongying
+#EXTINF:-1 tvg-id="JOTXDTV.jp" tvg-name="TV Tokyo" tvg-logo="https://i.imgur.com/U8jBxEi.png" group-title="地上波・地デジ (東京・関西)",TV Tokyo — テレビ東京
 #EXTVLCOPT:http-referrer=https://mov3.co/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
 https://tvtokyo.mov3.co/hls/tvtokyo.m3u8
+#EXTINF:-1 tvg-id="JOABDTV.jp" tvg-name="NHK E (Educational)" tvg-logo="" group-title="地上波・地デジ (東京・関西)",NHK E (Educational) — NHK Eテレ
+http://103.197.59.101:5002/hdgd02.m3u8?token=guoziyun&gid=hdgd02&channel=zhongying
+#EXTINF:-1 tvg-id="JOABDTV.jp" tvg-name="NHK E (Educational)" tvg-logo="" group-title="地上波・地デジ (東京・関西)",NHK E (Educational) — NHK Eテレ
+http://103.197.59.101:5002/gd02.m3u8?token=guoziyun&gid=gd02&channel=zhongying
 #EXTINF:-1 tvg-id="JOABDTV.jp" tvg-name="NHK E (Educational)" tvg-logo="https://p.sankuria.sbs/icons/icon_1.png" group-title="地上波・地デジ (東京・関西)",NHK E (Educational) — NHK Eテレ
 https://coffee.linxei.biz.id/stream/jp/48061ba5d3a4747a/stream-output.m3u8?mode=hls
+#EXTINF:-1 tvg-id="JOMXDTV.jp" tvg-name="TOKYO MX1" tvg-logo="" group-title="地上波・地デジ (東京・関西)",TOKYO MX1 — TOKYO MX1
+http://103.197.59.101:5002/hdgd08.m3u8?token=guoziyun&gid=hdgd08&channel=zhongying
+#EXTINF:-1 tvg-id="JOMXDTV.jp" tvg-name="TOKYO MX1" tvg-logo="" group-title="地上波・地デジ (東京・関西)",TOKYO MX1 — TOKYO MX1
+http://103.197.59.101:5002/gd08.m3u8?token=guoziyun&gid=gd08&channel=zhongying
+#EXTINF:-1 tvg-id="JODXDTV.jp" tvg-name="Kansai TV (Kantele)" tvg-logo="" group-title="地上波・地デジ (東京・関西)",Kansai TV (Kantele) — 関西テレビ
+http://103.197.59.101:5002/gx03.m3u8?token=guoziyun&gid=gx03&channel=zhongying
+#EXTINF:-1 tvg-id="JOIXDTV.jp" tvg-name="Yomiuri TV (ytv)" tvg-logo="" group-title="地上波・地デジ (東京・関西)",Yomiuri TV (ytv) — 読売テレビ
+http://103.197.59.101:5002/gx04.m3u8?token=guoziyun&gid=gx04&channel=zhongying
+#EXTINF:-1 tvg-id="JOOXDTV.jp" tvg-name="MBS TV" tvg-logo="" group-title="地上波・地デジ (東京・関西)",MBS TV — 毎日放送
+http://103.197.59.101:5002/gx01.m3u8?token=guoziyun&gid=gx01&channel=zhongying
+#EXTINF:-1 tvg-id="JOAYDTV.jp" tvg-name="ABC TV (Asahi Hoso)" tvg-logo="" group-title="地上波・地デジ (東京・関西)",ABC TV (Asahi Hoso) — 朝日放送テレビ
+http://103.197.59.101:5002/gx02.m3u8?token=guoziyun&gid=gx02&channel=zhongying
+#EXTINF:-1 tvg-id="JOBHDTV.jp" tvg-name="TV Osaka" tvg-logo="" group-title="地上波・地デジ (東京・関西)",TV Osaka — テレビ大阪
+http://103.197.59.101:5002/gx05.m3u8?token=guoziyun&gid=gx05&channel=zhongying
+#EXTINF:-1 tvg-id="SUN.jp" tvg-name="Sun TV (Kobe)" tvg-logo="" group-title="地上波・地デジ (東京・関西)",Sun TV (Kobe) — サンテレビ
+http://103.197.59.101:5002/gx07.m3u8?token=guoziyun&gid=gx07&channel=zhongying
 #EXTINF:-1 tvg-id="JOCYDTV.jp" tvg-name="Sakuranbo TV (Yamagata)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a8/SAY_logo_1997.svg" group-title="地上波・地デジ (山形)",Sakuranbo TV (Yamagata) — さくらんぼテレビ
 https://tv-stream-test.daydreamer-json.cc/stream/bd2dd29080c36c9b01338d329156febe/master.m3u8
 #EXTINF:-1 tvg-id="JOEIDTV.jp" tvg-name="TV-U Yamagata (TUY)" tvg-logo="https://i.imgur.com/9yZe76d.png" group-title="地上波・地デジ (山形)",TV-U Yamagata (TUY) — テレビユー山形

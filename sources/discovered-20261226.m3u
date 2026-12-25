@@ -1,0 +1,182 @@
+#EXTM3U
+# Japanese-IPTV — descubrimientos 26/12/2026 (zhongying 103.197.59.101, ABEMA glb, fastv extra, Tezuka)
+#EXTINF:-1 tvg-id="mbs" tvg-name="041 - ＭＢＳ毎日放送" group-title="地上波・地方",041 - ＭＢＳ毎日放送
+http://103.197.59.101:5002/gx01.m3u8?token=guoziyun&gid=gx01&channel=zhongying
+#EXTINF:-1 tvg-id="abc" tvg-name="061 - ＡＢＣテレビ１" group-title="地上波・地方",061 - ＡＢＣテレビ１
+http://103.197.59.101:5002/gx02.m3u8?token=guoziyun&gid=gx02&channel=zhongying
+#EXTINF:-1 tvg-id="kansaitv" tvg-name="081 - 関西テレビ１" group-title="地上波・地方",081 - 関西テレビ１
+http://103.197.59.101:5002/gx03.m3u8?token=guoziyun&gid=gx03&channel=zhongying
+#EXTINF:-1 tvg-id="yomiuritv" tvg-name="101 - 読売テレビ１" group-title="地上波・地方",101 - 読売テレビ１
+http://103.197.59.101:5002/gx04.m3u8?token=guoziyun&gid=gx04&channel=zhongying
+#EXTINF:-1 tvg-id="tvosaka" tvg-name="071 - テレビ大阪１" group-title="地上波・地方",071 - テレビ大阪１
+http://103.197.59.101:5002/gx05.m3u8?token=guoziyun&gid=gx05&channel=zhongying
+#EXTINF:-1 tvg-id="nhkg_osaka" tvg-name="011 - ＮＨＫ総合１･大阪" group-title="地上波・地方",011 - ＮＨＫ総合１･大阪
+http://103.197.59.101:5002/gx06.m3u8?token=guoziyun&gid=gx06&channel=zhongying
+#EXTINF:-1 tvg-id="suntv" tvg-name="031 - サンテレビ" group-title="地上波・地方",031 - サンテレビ
+http://103.197.59.101:5002/gx07.m3u8?token=guoziyun&gid=gx07&channel=zhongying
+#EXTINF:-1 tvg-id="JOAKDTV.jp" tvg-name="NHK G (Tokyo) (SD)" group-title="地上波・キー局",NHK G (Tokyo) (SD)
+http://103.197.59.101:5002/gd01.m3u8?token=guoziyun&gid=gd01&channel=zhongying
+#EXTINF:-1 tvg-id="JOABDTV.jp" tvg-name="NHK E (Educational) (SD)" group-title="地上波・キー局",NHK E (Educational) (SD)
+http://103.197.59.101:5002/gd02.m3u8?token=guoziyun&gid=gd02&channel=zhongying
+#EXTINF:-1 tvg-id="JOAXDTV.jp" tvg-name="NTV (Nippon TV) (SD)" group-title="地上波・キー局",NTV (Nippon TV) (SD)
+http://103.197.59.101:5002/gd03.m3u8?token=guoziyun&gid=gd03&channel=zhongying
+#EXTINF:-1 tvg-id="JORXDTV.jp" tvg-name="TBS TV (SD)" group-title="地上波・キー局",TBS TV (SD)
+http://103.197.59.101:5002/gd04.m3u8?token=guoziyun&gid=gd04&channel=zhongying
+#EXTINF:-1 tvg-id="JOCXDTV.jp" tvg-name="Fuji TV (SD)" group-title="地上波・キー局",Fuji TV (SD)
+http://103.197.59.101:5002/gd05.m3u8?token=guoziyun&gid=gd05&channel=zhongying
+#EXTINF:-1 tvg-id="JOEXDTV.jp" tvg-name="TV Asahi (SD)" group-title="地上波・キー局",TV Asahi (SD)
+http://103.197.59.101:5002/gd06.m3u8?token=guoziyun&gid=gd06&channel=zhongying
+#EXTINF:-1 tvg-id="JOTXDTV.jp" tvg-name="TV Tokyo (SD)" group-title="地上波・キー局",TV Tokyo (SD)
+http://103.197.59.101:5002/gd07.m3u8?token=guoziyun&gid=gd07&channel=zhongying
+#EXTINF:-1 tvg-id="JOMXDTV.jp" tvg-name="TOKYO MX1 (SD)" group-title="地上波・地方",TOKYO MX1 (SD)
+http://103.197.59.101:5002/gd08.m3u8?token=guoziyun&gid=gd08&channel=zhongying
+#EXTINF:-1 tvg-id="JOAKDTV.jp" tvg-name="NHK G (Tokyo) (HD)" group-title="地上波・キー局",NHK G (Tokyo) (HD)
+http://103.197.59.101:5002/hdgd01.m3u8?token=guoziyun&gid=hdgd01&channel=zhongying
+#EXTINF:-1 tvg-id="JOABDTV.jp" tvg-name="NHK E (Educational) (HD)" group-title="地上波・キー局",NHK E (Educational) (HD)
+http://103.197.59.101:5002/hdgd02.m3u8?token=guoziyun&gid=hdgd02&channel=zhongying
+#EXTINF:-1 tvg-id="JOAXDTV.jp" tvg-name="NTV (Nippon TV) (HD)" group-title="地上波・キー局",NTV (Nippon TV) (HD)
+http://103.197.59.101:5002/hdgd03.m3u8?token=guoziyun&gid=hdgd03&channel=zhongying
+#EXTINF:-1 tvg-id="JORXDTV.jp" tvg-name="TBS TV (HD)" group-title="地上波・キー局",TBS TV (HD)
+http://103.197.59.101:5002/hdgd04.m3u8?token=guoziyun&gid=hdgd04&channel=zhongying
+#EXTINF:-1 tvg-id="JOCXDTV.jp" tvg-name="Fuji TV (HD)" group-title="地上波・キー局",Fuji TV (HD)
+http://103.197.59.101:5002/hdgd05.m3u8?token=guoziyun&gid=hdgd05&channel=zhongying
+#EXTINF:-1 tvg-id="JOEXDTV.jp" tvg-name="TV Asahi (HD)" group-title="地上波・キー局",TV Asahi (HD)
+http://103.197.59.101:5002/hdgd06.m3u8?token=guoziyun&gid=hdgd06&channel=zhongying
+#EXTINF:-1 tvg-id="JOTXDTV.jp" tvg-name="TV Tokyo (HD)" group-title="地上波・キー局",TV Tokyo (HD)
+http://103.197.59.101:5002/hdgd07.m3u8?token=guoziyun&gid=hdgd07&channel=zhongying
+#EXTINF:-1 tvg-id="JOMXDTV.jp" tvg-name="TOKYO MX1 (HD)" group-title="地上波・地方",TOKYO MX1 (HD)
+http://103.197.59.101:5002/hdgd08.m3u8?token=guoziyun&gid=hdgd08&channel=zhongying
+#EXTINF:-1 tvg-id="nhkbs4k" tvg-name="4K101 - ＮＨＫ ＢＳ４Ｋ" group-title="BS・CS",4K101 - ＮＨＫ ＢＳ４Ｋ
+http://103.197.59.101:5002/bs01.m3u8?token=guoziyun&gid=bs01&channel=zhongying
+#EXTINF:-1 tvg-id="bsntv" tvg-name="141 - ＢＳ日テレ" group-title="BS・CS",141 - ＢＳ日テレ
+http://103.197.59.101:5002/bs02.m3u8?token=guoziyun&gid=bs02&channel=zhongying
+#EXTINF:-1 tvg-id="bsasahi" tvg-name="151 - ＢＳ朝日１" group-title="BS・CS",151 - ＢＳ朝日１
+http://103.197.59.101:5002/bs03.m3u8?token=guoziyun&gid=bs03&channel=zhongying
+#EXTINF:-1 tvg-id="bstbs" tvg-name="161 - ＢＳ-ＴＢＳ" group-title="BS・CS",161 - ＢＳ-ＴＢＳ
+http://103.197.59.101:5002/bs04.m3u8?token=guoziyun&gid=bs04&channel=zhongying
+#EXTINF:-1 tvg-id="bstvtokyo" tvg-name="171 - ＢＳテレ東" group-title="BS・CS",171 - ＢＳテレ東
+http://103.197.59.101:5002/bs05.m3u8?token=guoziyun&gid=bs05&channel=zhongying
+#EXTINF:-1 tvg-id="bsfuji" tvg-name="181 - ＢＳフジ･181" group-title="BS・CS",181 - ＢＳフジ･181
+http://103.197.59.101:5002/bs06.m3u8?token=guoziyun&gid=bs06&channel=zhongying
+#EXTINF:-1 tvg-id="wowowcinema" tvg-name="193 - ＷＯＷＯＷシネマ" group-title="BS・CS",193 - ＷＯＷＯＷシネマ
+http://103.197.59.101:5002/bs07.m3u8?token=guoziyun&gid=bs07&channel=zhongying
+#EXTINF:-1 tvg-id="starch1" tvg-name="200 - スターチャンネル１" group-title="BS・CS",200 - スターチャンネル１
+http://103.197.59.101:5002/bs08.m3u8?token=guoziyun&gid=bs08&channel=zhongying
+#EXTINF:-1 tvg-id="nhkbs1" tvg-name="101 - ＮＨＫ ＢＳ" group-title="BS・CS",101 - ＮＨＫ ＢＳ
+http://103.197.59.101:5002/bs11.m3u8?token=guoziyun&gid=bs11&channel=zhongying
+#EXTINF:-1 tvg-id="wowowprime" tvg-name="191 - ＷＯＷＯＷプライム" group-title="BS・CS",191 - ＷＯＷＯＷプライム
+http://103.197.59.101:5002/bs12.m3u8?token=guoziyun&gid=bs12&channel=zhongying
+#EXTINF:-1 tvg-id="greench" tvg-name="234 - グリーンチャンネル" group-title="BS・CS",234 - グリーンチャンネル
+http://103.197.59.101:5002/bs14.m3u8?token=guoziyun&gid=bs14&channel=zhongying
+#EXTINF:-1 tvg-id="animax" tvg-name="236 - ＢＳアニマックス" group-title="BS・CS",236 - ＢＳアニマックス
+http://103.197.59.101:5002/bs15.m3u8?token=guoziyun&gid=bs15&channel=zhongying
+#EXTINF:-1 tvg-id="js1" tvg-name="242 - J SPORTS 1" group-title="BS・CS",242 - J SPORTS 1
+http://103.197.59.101:5002/bs18.m3u8?token=guoziyun&gid=bs18&channel=zhongying
+#EXTINF:-1 tvg-id="js2" tvg-name="243 - J SPORTS 2" group-title="BS・CS",243 - J SPORTS 2
+http://103.197.59.101:5002/bs19.m3u8?token=guoziyun&gid=bs19&channel=zhongying
+#EXTINF:-1 tvg-id="wowowlive" tvg-name="192 - ＷＯＷＯＷライブ" group-title="BS・CS",192 - ＷＯＷＯＷライブ
+http://103.197.59.101:5002/bs20.m3u8?token=guoziyun&gid=bs20&channel=zhongying
+#EXTINF:-1 tvg-id="js3" tvg-name="244 - J SPORTS 3" group-title="BS・CS",244 - J SPORTS 3
+http://103.197.59.101:5002/bs21.m3u8?token=guoziyun&gid=bs21&channel=zhongying
+#EXTINF:-1 tvg-id="js4" tvg-name="245 - J SPORTS 4" group-title="BS・CS",245 - J SPORTS 4
+http://103.197.59.101:5002/bs22.m3u8?token=guoziyun&gid=bs22&channel=zhongying
+#EXTINF:-1 tvg-id="nihoneiga" tvg-name="255 - 日本映画専門ch" group-title="BS・CS",255 - 日本映画専門ch
+http://103.197.59.101:5002/bs23.m3u8?token=guoziyun&gid=bs23&channel=zhongying
+#EXTINF:-1 tvg-id="disneych" tvg-name="256 - ディズニー･チャンネル" group-title="BS・CS",256 - ディズニー･チャンネル
+http://103.197.59.101:5002/bs24.m3u8?token=guoziyun&gid=bs24&channel=zhongying
+#EXTINF:-1 tvg-id="fishing" tvg-name="251 - 釣りビジョン" group-title="BS・CS",251 - 釣りビジョン
+http://103.197.59.101:5002/bs25.m3u8?token=guoziyun&gid=bs25&channel=zhongying
+#EXTINF:-1 tvg-id="spaceshowertv" tvg-name="322 - 音楽･ライブ！ スペースシャワーＴＶ" group-title="BS・CS",322 - 音楽･ライブ！ スペースシャワーＴＶ
+http://103.197.59.101:5002/bs26.m3u8?token=guoziyun&gid=bs26&channel=zhongying
+#EXTINF:-1 tvg-id="skya" tvg-name="250 - スカイＡ" group-title="BS・CS",250 - スカイＡ
+http://103.197.59.101:5002/cs01.m3u8?token=guoziyun&gid=cs01&channel=zhongying
+#EXTINF:-1 tvg-id="ntvgplus" tvg-name="257 - 日テレジータス" group-title="BS・CS",257 - 日テレジータス
+http://103.197.59.101:5002/cs02.m3u8?token=guoziyun&gid=cs02&channel=zhongying
+#EXTINF:-1 tvg-id="golfnw" tvg-name="262 - ゴルフネットワーク" group-title="BS・CS",262 - ゴルフネットワーク
+http://103.197.59.101:5002/cs03.m3u8?token=guoziyun&gid=cs03&channel=zhongying
+#EXTINF:-1 tvg-id="jidaigeki" tvg-name="292 - 時代劇専門チャンネル" group-title="BS・CS",292 - 時代劇専門チャンネル
+http://103.197.59.101:5002/cs04.m3u8?token=guoziyun&gid=cs04&channel=zhongying
+#EXTINF:-1 tvg-id="homedrama" tvg-name="294 - ホームドラマチャンネル 韓流･時代劇･国内ドラマ" group-title="BS・CS",294 - ホームドラマチャンネル 韓流･時代劇･国内ドラマ
+http://103.197.59.101:5002/cs05.m3u8?token=guoziyun&gid=cs05&channel=zhongying
+#EXTINF:-1 tvg-id="" tvg-name="639 - ミュージック･ジャパンＴＶ" group-title="BS・CS",639 - ミュージック･ジャパンＴＶ
+http://103.197.59.101:5002/cs06.m3u8?token=guoziyun&gid=cs06&channel=zhongying
+#EXTINF:-1 tvg-id="kidsstation" tvg-name="330 - キッズステーション テレビアニメ･劇場版･ＯＶＡ" group-title="BS・CS",330 - キッズステーション テレビアニメ･劇場版･ＯＶＡ
+http://103.197.59.101:5002/cs07.m3u8?token=guoziyun&gid=cs07&channel=zhongying
+#EXTINF:-1 tvg-id="discovery" tvg-name="340 - ディスカバリーチャンネル" group-title="BS・CS",340 - ディスカバリーチャンネル
+http://103.197.59.101:5002/cs08.m3u8?token=guoziyun&gid=cs08&channel=zhongying
+#EXTINF:-1 tvg-id="historych" tvg-name="342 - ヒストリーチャンネル 日本･世界の歴史＆エンタメ" group-title="BS・CS",342 - ヒストリーチャンネル 日本･世界の歴史＆エンタメ
+http://103.197.59.101:5002/cs09.m3u8?token=guoziyun&gid=cs09&channel=zhongying
+#EXTINF:-1 tvg-id="natgeo" tvg-name="343 - ナショナル ジオグラフィック" group-title="BS・CS",343 - ナショナル ジオグラフィック
+http://103.197.59.101:5002/cs10.m3u8?token=guoziyun&gid=cs10&channel=zhongying
+#EXTINF:-1 tvg-id="tbsnews" tvg-name="351 - ＴＢＳ ＮＥＷＳ" group-title="BS・CS",351 - ＴＢＳ ＮＥＷＳ
+http://103.197.59.101:5002/cs11.m3u8?token=guoziyun&gid=cs11&channel=zhongying
+#EXTINF:-1 tvg-id="tabich" tvg-name="260 - 旅チャンネル" group-title="BS・CS",260 - 旅チャンネル
+http://103.197.59.101:5002/cs12.m3u8?token=guoziyun&gid=cs12&channel=zhongying
+#EXTINF:-1 tvg-id="kayopops" tvg-name="329 - 歌謡ポップスチャンネル" group-title="BS・CS",329 - 歌謡ポップスチャンネル
+http://103.197.59.101:5002/cs13.m3u8?token=guoziyun&gid=cs13&channel=zhongying
+#EXTINF:-1 tvg-id="movieplus" tvg-name="240 - ムービープラス" group-title="BS・CS",240 - ムービープラス
+http://103.197.59.101:5002/cs14.m3u8?token=guoziyun&gid=cs14&channel=zhongying
+#EXTINF:-1 tvg-id="" tvg-name="353 - ＢＢＣニュース" group-title="BS・CS",353 - ＢＢＣニュース
+http://103.197.59.101:5002/cs15.m3u8?token=guoziyun&gid=cs15&channel=zhongying
+#EXTINF:-1 tvg-id="cnnj" tvg-name="354 - CNNj" group-title="BS・CS",354 - CNNj
+http://103.197.59.101:5002/cs16.m3u8?token=guoziyun&gid=cs16&channel=zhongying
+#EXTINF:-1 tvg-id="gaora" tvg-name="254 - GAORA SPORTS" group-title="BS・CS",254 - GAORA SPORTS
+http://103.197.59.101:5002/cs17.m3u8?token=guoziyun&gid=cs17&channel=zhongying
+#EXTINF:-1 tvg-id="mtv" tvg-name="323 - ＭＴＶ" group-title="BS・CS",323 - ＭＴＶ
+http://103.197.59.101:5002/cs18.m3u8?token=guoziyun&gid=cs18&channel=zhongying
+#EXTINF:-1 tvg-id="lalatv" tvg-name="314 - 女性チャンネル♪LaLa TV" group-title="BS・CS",314 - 女性チャンネル♪LaLa TV
+http://103.197.59.101:5002/cs19.m3u8?token=guoziyun&gid=cs19&channel=zhongying
+#EXTINF:-1 tvg-id="familygeki" tvg-name="293 - ファミリー劇場" group-title="BS・CS",293 - ファミリー劇場
+http://103.197.59.101:5002/cs20.m3u8?token=guoziyun&gid=cs20&channel=zhongying
+#EXTINF:-1 tvg-id="mondotv" tvg-name="295 - MONDO TV" group-title="BS・CS",295 - MONDO TV
+http://103.197.59.101:5002/cs21.m3u8?token=guoziyun&gid=cs21&channel=zhongying
+#EXTINF:-1 tvg-id="eigeki" tvg-name="219 - 衛星劇場" group-title="BS・CS",219 - 衛星劇場
+http://103.197.59.101:5002/cs22.m3u8?token=guoziyun&gid=cs22&channel=zhongying
+#EXTINF:-1 tvg-id="disneyjr" tvg-name="339 - ディズニージュニア" group-title="BS・CS",339 - ディズニージュニア
+http://103.197.59.101:5002/cs23.m3u8?token=guoziyun&gid=cs23&channel=zhongying
+#EXTINF:-1 tvg-id="discoverych" tvg-name="341 - アニマルプラネット" group-title="BS・CS",341 - アニマルプラネット
+http://103.197.59.101:5002/cs24.m3u8?token=guoziyun&gid=cs24&channel=zhongying
+#EXTINF:-1 tvg-id="cartoonnw" tvg-name="331 - カートゥン ネットワーク" group-title="BS・CS",331 - カートゥン ネットワーク
+http://103.197.59.101:5002/cs25.m3u8?token=guoziyun&gid=cs25&channel=zhongying
+#EXTINF:-1 tvg-id="fujitvnext" tvg-name="309 - フジテレビＮＥＸＴ　ライブ・プレミアム" group-title="BS・CS",309 - フジテレビＮＥＸＴ　ライブ・プレミアム
+http://103.197.59.101:5002/cs26.m3u8?token=guoziyun&gid=cs26&channel=zhongying
+#EXTINF:-1 tvg-id="toeich" tvg-name="218 - 東映チャンネル" group-title="BS・CS",218 - 東映チャンネル
+http://103.197.59.101:5002/cs27.m3u8?token=guoziyun&gid=cs27&channel=zhongying
+#EXTINF:-1 tvg-id="skystage" tvg-name="290 - TAKARAZUKA SKY STAGE" group-title="BS・CS",290 - TAKARAZUKA SKY STAGE
+http://103.197.59.101:5002/cs28.m3u8?token=guoziyun&gid=cs28&channel=zhongying
+#EXTINF:-1 tvg-id="gingach" tvg-name="305 - チャンネル銀河 歴史ドラマ･サスペンス･日本のうた" group-title="BS・CS",305 - チャンネル銀河 歴史ドラマ･サスペンス･日本のうた
+http://103.197.59.101:5002/cs29.m3u8?token=guoziyun&gid=cs29&channel=zhongying
+#EXTINF:-1 tvg-id="" tvg-name="ABEMA 将棋チャンネル" group-title="ABEMA",ABEMA 将棋チャンネル
+https://ds-glb-linear-abematv.akamaized.net/channel/shogi/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ABEMA 将棋チャンネル2" group-title="ABEMA",ABEMA 将棋チャンネル2
+https://ds-glb-linear-abematv.akamaized.net/channel/shogi-2/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ABEMA 麻雀チャンネル" group-title="ABEMA",ABEMA 麻雀チャンネル
+https://ds-glb-linear-abematv.akamaized.net/channel/mahjong/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ABEMA 麻雀チャンネル3" group-title="ABEMA",ABEMA 麻雀チャンネル3
+https://ds-glb-linear-abematv.akamaized.net/channel/mahjong-3/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ABEMA SUMOU" group-title="ABEMA",ABEMA SUMOU
+https://ds-glb-linear-abematv.akamaized.net/channel/sumo/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ABEMA ワールドスポーツ2" group-title="ABEMA",ABEMA ワールドスポーツ2
+https://ds-glb-linear-abematv.akamaized.net/channel/world-sports-2/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ABEMA アニメLIVE2" group-title="ABEMA",ABEMA アニメLIVE2
+https://ds-glb-linear-abematv.akamaized.net/channel/anime-live2/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ペットTV (FAST)" group-title="FAST・その他",ペットTV (FAST)
+https://livetv.fastv.jp/channel_assembly/69551F080000E209AD09/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="時代劇TV (FAST)" group-title="FAST・その他",時代劇TV (FAST)
+https://livetv.fastv.jp/channel_assembly/696074B664B80F46A876/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="エンタメ・アジア (FAST)" group-title="FAST・その他",エンタメ・アジア (FAST)
+https://livetv.fastv.jp/channel_assembly/696078CF64B81069221E/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="エンタメニュース (FAST)" group-title="FAST・その他",エンタメニュース (FAST)
+https://livetv.fastv.jp/channel_assembly/6960899D64B80F9C740C/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="丸ごと九州 (FAST)" group-title="FAST・その他",丸ごと九州 (FAST)
+https://livetv.fastv.jp/channel_assembly/696090F573F51039B31F/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="今日のごはん、なに？ (FAST)" group-title="FAST・その他",今日のごはん、なに？ (FAST)
+https://livetv.fastv.jp/channel_assembly/696095BC725E0FE5F3E9/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="観るたび (FAST)" group-title="FAST・その他",観るたび (FAST)
+https://livetv.fastv.jp/channel_assembly/6960965C64B80F2C027D/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="丸ごと北海道 (FAST)" group-title="FAST・その他",丸ごと北海道 (FAST)
+https://livetv.fastv.jp/channel_assembly/69998D0964B83951E552/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="東海ロキポ (FAST)" group-title="FAST・その他",東海ロキポ (FAST)
+https://livetv.fastv.jp/channel_assembly/69998DB5725E30535DA6/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="手塚プロダクションTV (FAST)" group-title="FAST・その他",手塚プロダクションTV (FAST)
+https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-anime5-cmaf-rakutenjp/playlist.m3u8

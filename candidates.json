@@ -3013,6 +3013,7 @@
   "logo": "https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/entns/channel_logo",
   "sources": [
    "MrKagesan_jp.m3u",
+   "discovered-20261226.m3u",
    "mrkagesan.m3u",
    "skinred_jp.m3u",
    "wanghailing_JP.m3u",
@@ -3838,6 +3839,7 @@
   "logo": "https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/samri/channel_logo",
   "sources": [
    "MrKagesan_jp.m3u",
+   "discovered-20261226.m3u",
    "mrkagesan.m3u",
    "skinred_jp.m3u",
    "wanghailing_JP.m3u",
@@ -3872,6 +3874,7 @@
   "logo": "https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/asdrm/channel_logo",
   "sources": [
    "MrKagesan_jp.m3u",
+   "discovered-20261226.m3u",
    "mrkagesan.m3u",
    "skinred_jp.m3u",
    "wanghailing_JP.m3u",
@@ -3963,6 +3966,7 @@
   "logo": "https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/142_tezukapro.png",
   "sources": [
    "MrKagesan_jp.m3u",
+   "discovered-20261226.m3u",
    "mrkagesan.m3u",
    "skinred_jp.m3u",
    "take2560_jp.m3u",
@@ -4250,6 +4254,7 @@
   "logo": "https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/pett1/channel_logo",
   "sources": [
    "MrKagesan_jp.m3u",
+   "discovered-20261226.m3u",
    "mrkagesan.m3u",
    "skinred_jp.m3u",
    "wanghailing_JP.m3u",
@@ -4284,6 +4289,7 @@
   "logo": "https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/travl/channel_logo",
   "sources": [
    "MrKagesan_jp.m3u",
+   "discovered-20261226.m3u",
    "mrkagesan.m3u",
    "skinred_jp.m3u",
    "wanghailing_JP.m3u",
@@ -4301,6 +4307,7 @@
   "logo": "https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/recip/channel_logo",
   "sources": [
    "MrKagesan_jp.m3u",
+   "discovered-20261226.m3u",
    "mrkagesan.m3u",
    "skinred_jp.m3u",
    "wanghailing_JP.m3u",
@@ -4448,6 +4455,7 @@
   "logo": "https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/news1/channel_logo",
   "sources": [
    "MrKagesan_jp.m3u",
+   "discovered-20261226.m3u",
    "mrkagesan.m3u",
    "skinred_jp.m3u",
    "wanghailing_JP.m3u",
@@ -4516,6 +4524,7 @@
   "logo": "https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/hokkaido/channel_logo",
   "sources": [
    "MrKagesan_jp.m3u",
+   "discovered-20261226.m3u",
    "mrkagesan.m3u",
    "skinred_jp.m3u",
    "wanghailing_JP.m3u",
@@ -4533,6 +4542,7 @@
   "logo": "https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/tokai/channel_logo",
   "sources": [
    "MrKagesan_jp.m3u",
+   "discovered-20261226.m3u",
    "mrkagesan.m3u",
    "skinred_jp.m3u",
    "wanghailing_JP.m3u",
@@ -5561,6 +5571,886 @@
    "dbghelp_japan.m3u8"
   ],
   "id": "fc6b56dd46"
+ },
+ {
+  "url": "http://103.197.59.101:5002/gx01.m3u8?token=guoziyun&gid=gx01&channel=zhongying",
+  "name": "041 - ＭＢＳ毎日放送",
+  "tvg_id": "mbs",
+  "group": "地上波・地方",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "e323c0d422"
+ },
+ {
+  "url": "http://103.197.59.101:5002/gx02.m3u8?token=guoziyun&gid=gx02&channel=zhongying",
+  "name": "061 - ＡＢＣテレビ１",
+  "tvg_id": "abc",
+  "group": "地上波・地方",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "abbb95de45"
+ },
+ {
+  "url": "http://103.197.59.101:5002/gx03.m3u8?token=guoziyun&gid=gx03&channel=zhongying",
+  "name": "081 - 関西テレビ１",
+  "tvg_id": "kansaitv",
+  "group": "地上波・地方",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "f1b9282b71"
+ },
+ {
+  "url": "http://103.197.59.101:5002/gx04.m3u8?token=guoziyun&gid=gx04&channel=zhongying",
+  "name": "101 - 読売テレビ１",
+  "tvg_id": "yomiuritv",
+  "group": "地上波・地方",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "3d96e65730"
+ },
+ {
+  "url": "http://103.197.59.101:5002/gx05.m3u8?token=guoziyun&gid=gx05&channel=zhongying",
+  "name": "071 - テレビ大阪１",
+  "tvg_id": "tvosaka",
+  "group": "地上波・地方",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "18bf91559d"
+ },
+ {
+  "url": "http://103.197.59.101:5002/gx06.m3u8?token=guoziyun&gid=gx06&channel=zhongying",
+  "name": "011 - ＮＨＫ総合１･大阪",
+  "tvg_id": "nhkg_osaka",
+  "group": "地上波・地方",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "b3961a0f15"
+ },
+ {
+  "url": "http://103.197.59.101:5002/gx07.m3u8?token=guoziyun&gid=gx07&channel=zhongying",
+  "name": "031 - サンテレビ",
+  "tvg_id": "suntv",
+  "group": "地上波・地方",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "32afe08f8e"
+ },
+ {
+  "url": "http://103.197.59.101:5002/gd01.m3u8?token=guoziyun&gid=gd01&channel=zhongying",
+  "name": "NHK G (Tokyo) (SD)",
+  "tvg_id": "JOAKDTV.jp",
+  "group": "地上波・キー局",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "24e289cf66"
+ },
+ {
+  "url": "http://103.197.59.101:5002/gd02.m3u8?token=guoziyun&gid=gd02&channel=zhongying",
+  "name": "NHK E (Educational) (SD)",
+  "tvg_id": "JOABDTV.jp",
+  "group": "地上波・キー局",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "2244217a18"
+ },
+ {
+  "url": "http://103.197.59.101:5002/gd03.m3u8?token=guoziyun&gid=gd03&channel=zhongying",
+  "name": "NTV (Nippon TV) (SD)",
+  "tvg_id": "JOAXDTV.jp",
+  "group": "地上波・キー局",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "d5ca0f9275"
+ },
+ {
+  "url": "http://103.197.59.101:5002/gd04.m3u8?token=guoziyun&gid=gd04&channel=zhongying",
+  "name": "TBS TV (SD)",
+  "tvg_id": "JORXDTV.jp",
+  "group": "地上波・キー局",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "30e90017cf"
+ },
+ {
+  "url": "http://103.197.59.101:5002/gd05.m3u8?token=guoziyun&gid=gd05&channel=zhongying",
+  "name": "Fuji TV (SD)",
+  "tvg_id": "JOCXDTV.jp",
+  "group": "地上波・キー局",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "e9ffac602c"
+ },
+ {
+  "url": "http://103.197.59.101:5002/gd06.m3u8?token=guoziyun&gid=gd06&channel=zhongying",
+  "name": "TV Asahi (SD)",
+  "tvg_id": "JOEXDTV.jp",
+  "group": "地上波・キー局",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "8103c0609e"
+ },
+ {
+  "url": "http://103.197.59.101:5002/gd07.m3u8?token=guoziyun&gid=gd07&channel=zhongying",
+  "name": "TV Tokyo (SD)",
+  "tvg_id": "JOTXDTV.jp",
+  "group": "地上波・キー局",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "28be764f73"
+ },
+ {
+  "url": "http://103.197.59.101:5002/gd08.m3u8?token=guoziyun&gid=gd08&channel=zhongying",
+  "name": "TOKYO MX1 (SD)",
+  "tvg_id": "JOMXDTV.jp",
+  "group": "地上波・地方",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "de2c865290"
+ },
+ {
+  "url": "http://103.197.59.101:5002/hdgd01.m3u8?token=guoziyun&gid=hdgd01&channel=zhongying",
+  "name": "NHK G (Tokyo) (HD)",
+  "tvg_id": "JOAKDTV.jp",
+  "group": "地上波・キー局",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "94cc4ebb16"
+ },
+ {
+  "url": "http://103.197.59.101:5002/hdgd02.m3u8?token=guoziyun&gid=hdgd02&channel=zhongying",
+  "name": "NHK E (Educational) (HD)",
+  "tvg_id": "JOABDTV.jp",
+  "group": "地上波・キー局",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "490247dd6a"
+ },
+ {
+  "url": "http://103.197.59.101:5002/hdgd03.m3u8?token=guoziyun&gid=hdgd03&channel=zhongying",
+  "name": "NTV (Nippon TV) (HD)",
+  "tvg_id": "JOAXDTV.jp",
+  "group": "地上波・キー局",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "be73d429f1"
+ },
+ {
+  "url": "http://103.197.59.101:5002/hdgd04.m3u8?token=guoziyun&gid=hdgd04&channel=zhongying",
+  "name": "TBS TV (HD)",
+  "tvg_id": "JORXDTV.jp",
+  "group": "地上波・キー局",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "758d383695"
+ },
+ {
+  "url": "http://103.197.59.101:5002/hdgd05.m3u8?token=guoziyun&gid=hdgd05&channel=zhongying",
+  "name": "Fuji TV (HD)",
+  "tvg_id": "JOCXDTV.jp",
+  "group": "地上波・キー局",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "897f5aa23d"
+ },
+ {
+  "url": "http://103.197.59.101:5002/hdgd06.m3u8?token=guoziyun&gid=hdgd06&channel=zhongying",
+  "name": "TV Asahi (HD)",
+  "tvg_id": "JOEXDTV.jp",
+  "group": "地上波・キー局",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "1ca0a49352"
+ },
+ {
+  "url": "http://103.197.59.101:5002/hdgd07.m3u8?token=guoziyun&gid=hdgd07&channel=zhongying",
+  "name": "TV Tokyo (HD)",
+  "tvg_id": "JOTXDTV.jp",
+  "group": "地上波・キー局",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "e8614fdf90"
+ },
+ {
+  "url": "http://103.197.59.101:5002/hdgd08.m3u8?token=guoziyun&gid=hdgd08&channel=zhongying",
+  "name": "TOKYO MX1 (HD)",
+  "tvg_id": "JOMXDTV.jp",
+  "group": "地上波・地方",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "ab04d303df"
+ },
+ {
+  "url": "http://103.197.59.101:5002/bs01.m3u8?token=guoziyun&gid=bs01&channel=zhongying",
+  "name": "4K101 - ＮＨＫ ＢＳ４Ｋ",
+  "tvg_id": "nhkbs4k",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "e17c58e36d"
+ },
+ {
+  "url": "http://103.197.59.101:5002/bs02.m3u8?token=guoziyun&gid=bs02&channel=zhongying",
+  "name": "141 - ＢＳ日テレ",
+  "tvg_id": "bsntv",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "bc5d5945f8"
+ },
+ {
+  "url": "http://103.197.59.101:5002/bs03.m3u8?token=guoziyun&gid=bs03&channel=zhongying",
+  "name": "151 - ＢＳ朝日１",
+  "tvg_id": "bsasahi",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "4266b8c430"
+ },
+ {
+  "url": "http://103.197.59.101:5002/bs04.m3u8?token=guoziyun&gid=bs04&channel=zhongying",
+  "name": "161 - ＢＳ-ＴＢＳ",
+  "tvg_id": "bstbs",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "bab66e20d1"
+ },
+ {
+  "url": "http://103.197.59.101:5002/bs05.m3u8?token=guoziyun&gid=bs05&channel=zhongying",
+  "name": "171 - ＢＳテレ東",
+  "tvg_id": "bstvtokyo",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "0e4dde88c9"
+ },
+ {
+  "url": "http://103.197.59.101:5002/bs06.m3u8?token=guoziyun&gid=bs06&channel=zhongying",
+  "name": "181 - ＢＳフジ･181",
+  "tvg_id": "bsfuji",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "456a9ef612"
+ },
+ {
+  "url": "http://103.197.59.101:5002/bs07.m3u8?token=guoziyun&gid=bs07&channel=zhongying",
+  "name": "193 - ＷＯＷＯＷシネマ",
+  "tvg_id": "wowowcinema",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "65257030e8"
+ },
+ {
+  "url": "http://103.197.59.101:5002/bs08.m3u8?token=guoziyun&gid=bs08&channel=zhongying",
+  "name": "200 - スターチャンネル１",
+  "tvg_id": "starch1",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "dfb8a6ab48"
+ },
+ {
+  "url": "http://103.197.59.101:5002/bs11.m3u8?token=guoziyun&gid=bs11&channel=zhongying",
+  "name": "101 - ＮＨＫ ＢＳ",
+  "tvg_id": "nhkbs1",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "a35819a93c"
+ },
+ {
+  "url": "http://103.197.59.101:5002/bs12.m3u8?token=guoziyun&gid=bs12&channel=zhongying",
+  "name": "191 - ＷＯＷＯＷプライム",
+  "tvg_id": "wowowprime",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "6c6fb72b76"
+ },
+ {
+  "url": "http://103.197.59.101:5002/bs14.m3u8?token=guoziyun&gid=bs14&channel=zhongying",
+  "name": "234 - グリーンチャンネル",
+  "tvg_id": "greench",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "3e7d6eb942"
+ },
+ {
+  "url": "http://103.197.59.101:5002/bs15.m3u8?token=guoziyun&gid=bs15&channel=zhongying",
+  "name": "236 - ＢＳアニマックス",
+  "tvg_id": "animax",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "1ca8614a74"
+ },
+ {
+  "url": "http://103.197.59.101:5002/bs18.m3u8?token=guoziyun&gid=bs18&channel=zhongying",
+  "name": "242 - J SPORTS 1",
+  "tvg_id": "js1",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "d6254ba9d7"
+ },
+ {
+  "url": "http://103.197.59.101:5002/bs19.m3u8?token=guoziyun&gid=bs19&channel=zhongying",
+  "name": "243 - J SPORTS 2",
+  "tvg_id": "js2",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "be80756879"
+ },
+ {
+  "url": "http://103.197.59.101:5002/bs20.m3u8?token=guoziyun&gid=bs20&channel=zhongying",
+  "name": "192 - ＷＯＷＯＷライブ",
+  "tvg_id": "wowowlive",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "43a8f484e6"
+ },
+ {
+  "url": "http://103.197.59.101:5002/bs21.m3u8?token=guoziyun&gid=bs21&channel=zhongying",
+  "name": "244 - J SPORTS 3",
+  "tvg_id": "js3",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "f036c3967b"
+ },
+ {
+  "url": "http://103.197.59.101:5002/bs22.m3u8?token=guoziyun&gid=bs22&channel=zhongying",
+  "name": "245 - J SPORTS 4",
+  "tvg_id": "js4",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "23525a9e81"
+ },
+ {
+  "url": "http://103.197.59.101:5002/bs23.m3u8?token=guoziyun&gid=bs23&channel=zhongying",
+  "name": "255 - 日本映画専門ch",
+  "tvg_id": "nihoneiga",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "062352d842"
+ },
+ {
+  "url": "http://103.197.59.101:5002/bs24.m3u8?token=guoziyun&gid=bs24&channel=zhongying",
+  "name": "256 - ディズニー･チャンネル",
+  "tvg_id": "disneych",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "b5e148e456"
+ },
+ {
+  "url": "http://103.197.59.101:5002/bs25.m3u8?token=guoziyun&gid=bs25&channel=zhongying",
+  "name": "251 - 釣りビジョン",
+  "tvg_id": "fishing",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "2ca266dde7"
+ },
+ {
+  "url": "http://103.197.59.101:5002/bs26.m3u8?token=guoziyun&gid=bs26&channel=zhongying",
+  "name": "322 - 音楽･ライブ！ スペースシャワーＴＶ",
+  "tvg_id": "spaceshowertv",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "9b5e033768"
+ },
+ {
+  "url": "http://103.197.59.101:5002/cs01.m3u8?token=guoziyun&gid=cs01&channel=zhongying",
+  "name": "250 - スカイＡ",
+  "tvg_id": "skya",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "05bec00006"
+ },
+ {
+  "url": "http://103.197.59.101:5002/cs02.m3u8?token=guoziyun&gid=cs02&channel=zhongying",
+  "name": "257 - 日テレジータス",
+  "tvg_id": "ntvgplus",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "ac58b6a21b"
+ },
+ {
+  "url": "http://103.197.59.101:5002/cs03.m3u8?token=guoziyun&gid=cs03&channel=zhongying",
+  "name": "262 - ゴルフネットワーク",
+  "tvg_id": "golfnw",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "92a5ed12ab"
+ },
+ {
+  "url": "http://103.197.59.101:5002/cs04.m3u8?token=guoziyun&gid=cs04&channel=zhongying",
+  "name": "292 - 時代劇専門チャンネル",
+  "tvg_id": "jidaigeki",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "17988ea29d"
+ },
+ {
+  "url": "http://103.197.59.101:5002/cs05.m3u8?token=guoziyun&gid=cs05&channel=zhongying",
+  "name": "294 - ホームドラマチャンネル 韓流･時代劇･国内ドラマ",
+  "tvg_id": "homedrama",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "244da7a7d0"
+ },
+ {
+  "url": "http://103.197.59.101:5002/cs06.m3u8?token=guoziyun&gid=cs06&channel=zhongying",
+  "name": "639 - ミュージック･ジャパンＴＶ",
+  "tvg_id": "",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "492c9d547e"
+ },
+ {
+  "url": "http://103.197.59.101:5002/cs07.m3u8?token=guoziyun&gid=cs07&channel=zhongying",
+  "name": "330 - キッズステーション テレビアニメ･劇場版･ＯＶＡ",
+  "tvg_id": "kidsstation",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "0d8f9917c3"
+ },
+ {
+  "url": "http://103.197.59.101:5002/cs08.m3u8?token=guoziyun&gid=cs08&channel=zhongying",
+  "name": "340 - ディスカバリーチャンネル",
+  "tvg_id": "discovery",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "a5a185e6f2"
+ },
+ {
+  "url": "http://103.197.59.101:5002/cs09.m3u8?token=guoziyun&gid=cs09&channel=zhongying",
+  "name": "342 - ヒストリーチャンネル 日本･世界の歴史＆エンタメ",
+  "tvg_id": "historych",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "5990b0750e"
+ },
+ {
+  "url": "http://103.197.59.101:5002/cs10.m3u8?token=guoziyun&gid=cs10&channel=zhongying",
+  "name": "343 - ナショナル ジオグラフィック",
+  "tvg_id": "natgeo",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "8d4192345a"
+ },
+ {
+  "url": "http://103.197.59.101:5002/cs11.m3u8?token=guoziyun&gid=cs11&channel=zhongying",
+  "name": "351 - ＴＢＳ ＮＥＷＳ",
+  "tvg_id": "tbsnews",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "f02a5a26af"
+ },
+ {
+  "url": "http://103.197.59.101:5002/cs12.m3u8?token=guoziyun&gid=cs12&channel=zhongying",
+  "name": "260 - 旅チャンネル",
+  "tvg_id": "tabich",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "f5fbd3053b"
+ },
+ {
+  "url": "http://103.197.59.101:5002/cs13.m3u8?token=guoziyun&gid=cs13&channel=zhongying",
+  "name": "329 - 歌謡ポップスチャンネル",
+  "tvg_id": "kayopops",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "175749c1e5"
+ },
+ {
+  "url": "http://103.197.59.101:5002/cs14.m3u8?token=guoziyun&gid=cs14&channel=zhongying",
+  "name": "240 - ムービープラス",
+  "tvg_id": "movieplus",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "d42e5b248f"
+ },
+ {
+  "url": "http://103.197.59.101:5002/cs15.m3u8?token=guoziyun&gid=cs15&channel=zhongying",
+  "name": "353 - ＢＢＣニュース",
+  "tvg_id": "",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "f0cec8ca7c"
+ },
+ {
+  "url": "http://103.197.59.101:5002/cs16.m3u8?token=guoziyun&gid=cs16&channel=zhongying",
+  "name": "354 - CNNj",
+  "tvg_id": "cnnj",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "ce1833aa6a"
+ },
+ {
+  "url": "http://103.197.59.101:5002/cs17.m3u8?token=guoziyun&gid=cs17&channel=zhongying",
+  "name": "254 - GAORA SPORTS",
+  "tvg_id": "gaora",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "e0497d2e70"
+ },
+ {
+  "url": "http://103.197.59.101:5002/cs18.m3u8?token=guoziyun&gid=cs18&channel=zhongying",
+  "name": "323 - ＭＴＶ",
+  "tvg_id": "mtv",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "d00ae79619"
+ },
+ {
+  "url": "http://103.197.59.101:5002/cs19.m3u8?token=guoziyun&gid=cs19&channel=zhongying",
+  "name": "314 - 女性チャンネル♪LaLa TV",
+  "tvg_id": "lalatv",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "604e7306e6"
+ },
+ {
+  "url": "http://103.197.59.101:5002/cs20.m3u8?token=guoziyun&gid=cs20&channel=zhongying",
+  "name": "293 - ファミリー劇場",
+  "tvg_id": "familygeki",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "08b51e94b2"
+ },
+ {
+  "url": "http://103.197.59.101:5002/cs21.m3u8?token=guoziyun&gid=cs21&channel=zhongying",
+  "name": "295 - MONDO TV",
+  "tvg_id": "mondotv",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "c6665f653c"
+ },
+ {
+  "url": "http://103.197.59.101:5002/cs22.m3u8?token=guoziyun&gid=cs22&channel=zhongying",
+  "name": "219 - 衛星劇場",
+  "tvg_id": "eigeki",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "0a86d943a3"
+ },
+ {
+  "url": "http://103.197.59.101:5002/cs23.m3u8?token=guoziyun&gid=cs23&channel=zhongying",
+  "name": "339 - ディズニージュニア",
+  "tvg_id": "disneyjr",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "9b6d87d4ea"
+ },
+ {
+  "url": "http://103.197.59.101:5002/cs24.m3u8?token=guoziyun&gid=cs24&channel=zhongying",
+  "name": "341 - アニマルプラネット",
+  "tvg_id": "discoverych",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "6d952fa0d5"
+ },
+ {
+  "url": "http://103.197.59.101:5002/cs25.m3u8?token=guoziyun&gid=cs25&channel=zhongying",
+  "name": "331 - カートゥン ネットワーク",
+  "tvg_id": "cartoonnw",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "76730f18c7"
+ },
+ {
+  "url": "http://103.197.59.101:5002/cs26.m3u8?token=guoziyun&gid=cs26&channel=zhongying",
+  "name": "309 - フジテレビＮＥＸＴ　ライブ・プレミアム",
+  "tvg_id": "fujitvnext",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "f429e89f29"
+ },
+ {
+  "url": "http://103.197.59.101:5002/cs27.m3u8?token=guoziyun&gid=cs27&channel=zhongying",
+  "name": "218 - 東映チャンネル",
+  "tvg_id": "toeich",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "d6eecd1300"
+ },
+ {
+  "url": "http://103.197.59.101:5002/cs28.m3u8?token=guoziyun&gid=cs28&channel=zhongying",
+  "name": "290 - TAKARAZUKA SKY STAGE",
+  "tvg_id": "skystage",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "0f202b5ee4"
+ },
+ {
+  "url": "http://103.197.59.101:5002/cs29.m3u8?token=guoziyun&gid=cs29&channel=zhongying",
+  "name": "305 - チャンネル銀河 歴史ドラマ･サスペンス･日本のうた",
+  "tvg_id": "gingach",
+  "group": "BS・CS",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "6e2ef1239d"
+ },
+ {
+  "url": "https://ds-glb-linear-abematv.akamaized.net/channel/shogi/playlist.m3u8",
+  "name": "ABEMA 将棋チャンネル",
+  "tvg_id": "",
+  "group": "ABEMA",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "e924840e05"
+ },
+ {
+  "url": "https://ds-glb-linear-abematv.akamaized.net/channel/shogi-2/playlist.m3u8",
+  "name": "ABEMA 将棋チャンネル2",
+  "tvg_id": "",
+  "group": "ABEMA",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "658941cd95"
+ },
+ {
+  "url": "https://ds-glb-linear-abematv.akamaized.net/channel/mahjong/playlist.m3u8",
+  "name": "ABEMA 麻雀チャンネル",
+  "tvg_id": "",
+  "group": "ABEMA",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "233ddbc606"
+ },
+ {
+  "url": "https://ds-glb-linear-abematv.akamaized.net/channel/mahjong-3/playlist.m3u8",
+  "name": "ABEMA 麻雀チャンネル3",
+  "tvg_id": "",
+  "group": "ABEMA",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "c66636db65"
+ },
+ {
+  "url": "https://ds-glb-linear-abematv.akamaized.net/channel/sumo/playlist.m3u8",
+  "name": "ABEMA SUMOU",
+  "tvg_id": "",
+  "group": "ABEMA",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "bdf5a07ab2"
+ },
+ {
+  "url": "https://ds-glb-linear-abematv.akamaized.net/channel/world-sports-2/playlist.m3u8",
+  "name": "ABEMA ワールドスポーツ2",
+  "tvg_id": "",
+  "group": "ABEMA",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "4d3ec042cc"
+ },
+ {
+  "url": "https://ds-glb-linear-abematv.akamaized.net/channel/anime-live2/playlist.m3u8",
+  "name": "ABEMA アニメLIVE2",
+  "tvg_id": "",
+  "group": "ABEMA",
+  "logo": "",
+  "sources": [
+   "discovered-20261226.m3u"
+  ],
+  "id": "f5093b47a5"
  },
  {
   "url": "http://tsb-mega.i9.ee/stream/nhkg_avc_1080p",
@@ -14322,7 +15212,7 @@
   "id": "c9e236ca7b"
  },
  {
-  "url": "https://live.264788.xyz/channel/diyijuchang?streamid=d81e188b59ece96b7e8f1ce34aea3ef8&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+  "url": "https://live.264788.xyz/channel/diyijuchang?streamid=e9b0fb1ca135a4aeae12944494883794&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
   "name": "CCTV第一剧场",
   "tvg_id": "第一剧场",
   "group": "央视频道",
@@ -14330,10 +15220,10 @@
   "sources": [
    "vbskycn_iptv4.m3u"
   ],
-  "id": "77f7df3c52"
+  "id": "818c4ebc3d"
  },
  {
-  "url": "http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8",
+  "url": "https://0472.org/hls/cgtn.m3u8",
   "name": "CGTN",
   "tvg_id": "CGTN",
   "group": "央视频道",
@@ -14341,7 +15231,7 @@
   "sources": [
    "vbskycn_iptv4.m3u"
   ],
-  "id": "84c25400d2"
+  "id": "974a497b1d"
  },
  {
   "url": "http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8",
@@ -14388,7 +15278,7 @@
   "id": "7ceb200da5"
  },
  {
-  "url": "https://live.264788.xyz/channel/bingqikeji?streamid=6fc55a0966bdad1e1cdf39a4d37dd776&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+  "url": "https://live.264788.xyz/channel/bingqikeji?streamid=530cb4e58bbc48b7fc26f5e0a2e47966&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
   "name": "兵器科技",
   "tvg_id": "兵器科技",
   "group": "央视频道",
@@ -14396,7 +15286,7 @@
   "sources": [
    "vbskycn_iptv4.m3u"
   ],
-  "id": "0744137d33"
+  "id": "ce6d0b70ba"
  },
  {
   "url": "https://live.264788.xyz/channel/fengyunjuchang?streamid=31e7b5b7032d25dd215a4069cdee1a48&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
@@ -14443,6 +15333,17 @@
   "id": "6b414a5915"
  },
  {
+  "url": "http://218.13.170.98:9901/tsfile/live/0141_1.m3u8",
+  "name": "甘肃卫视",
+  "tvg_id": "14",
+  "group": "卫视频道",
+  "logo": "https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/甘肃卫视.png",
+  "sources": [
+   "vbskycn_iptv4.m3u"
+  ],
+  "id": "eaa3165ec1"
+ },
+ {
   "url": "https://txmov2.a.kwimgs.com/upic/2023/01/26/09/BMjAyMzAxMjYwOTE3NDVfNzM5MzQzNzIyXzk0NjI1OTUwNTA3XzBfMw==_b_B81ddda927d33445d544befd008e60109.mp4",
   "name": "广东卫视",
   "tvg_id": "广东卫视",
@@ -14465,18 +15366,18 @@
   "id": "160c13b35f"
  },
  {
-  "url": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
+  "url": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
   "name": "湖南卫视",
   "tvg_id": "湖南卫视",
   "group": "卫视频道",
-  "logo": "https://tb.zbds.top/logo/湖南卫视.png",
+  "logo": "https://parco-zh.github.io/demo/HNWS.png",
   "sources": [
    "vbskycn_iptv4.m3u"
   ],
-  "id": "f04766f713"
+  "id": "c47e7af41a"
  },
  {
-  "url": "https://live.264788.xyz/channel/jiangxiweishi?streamid=555198f31caa33506ac6abb70d788959&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+  "url": "http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0",
   "name": "江西卫视",
   "tvg_id": "江西卫视",
   "group": "卫视频道",
@@ -14484,10 +15385,10 @@
   "sources": [
    "vbskycn_iptv4.m3u"
   ],
-  "id": "80752a6324"
+  "id": "673130909d"
  },
  {
-  "url": "https://live.264788.xyz/channel/ningxiaweishi?streamid=e1236348f815c36a0429357e5b5c5f10&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+  "url": "https://live.264788.xyz/channel/ningxiaweishi?streamid=551474d02bee1c160e1692e22c45ddba&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
   "name": "宁夏卫视",
   "tvg_id": "宁夏卫视",
   "group": "卫视频道",
@@ -14495,7 +15396,7 @@
   "sources": [
    "vbskycn_iptv4.m3u"
   ],
-  "id": "a8371e37df"
+  "id": "c04dce5ed0"
  },
  {
   "url": "https://live.264788.xyz/channel/shanxiweishi?streamid=eeb7d60ca6e0db131ea7a092a3cd28d2&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
@@ -14531,7 +15432,7 @@
   "id": "bb761f0dff"
  },
  {
-  "url": "https://live.264788.xyz/channel/xizangweishi?streamid=4b4e8ea919f1cfd5e43deed1d1675251&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+  "url": "http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0",
   "name": "西藏卫视",
   "tvg_id": "西藏卫视",
   "group": "卫视频道",
@@ -14539,7 +15440,7 @@
   "sources": [
    "vbskycn_iptv4.m3u"
   ],
-  "id": "bbe1d481c9"
+  "id": "6771d2e492"
  },
  {
   "url": "https://live.264788.xyz/channel/xinjiangweishi?streamid=4f481f56ae39ce5d24203471de9df635&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
@@ -14564,15 +15465,15 @@
   "id": "563c4ca08a"
  },
  {
-  "url": "http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8",
+  "url": "http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8",
   "name": "浙江卫视",
   "tvg_id": "浙江卫视",
   "group": "卫视频道",
-  "logo": "https://tb.zbds.top/logo/浙江卫视.png",
+  "logo": "https://www.xn--rgv465a.top/tvlogo/浙江卫视.png",
   "sources": [
    "vbskycn_iptv4.m3u"
   ],
-  "id": "10bf2bdaeb"
+  "id": "69ea0a7be1"
  },
  {
   "url": "https://idclive.hljtv.com:4430/live/hljws_own.m3u8",
@@ -14586,15 +15487,15 @@
   "id": "93a5a8bfce"
  },
  {
-  "url": "https://live.264788.xyz/channel/neimengguweishi?streamid=81a015dbecf3031d7d847b7a9b059f67&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+  "url": "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8",
   "name": "内蒙古卫视",
   "tvg_id": "内蒙古卫视",
   "group": "卫视频道",
-  "logo": "https://www.xn--rgv465a.top/tvlogo/内蒙古卫视.png",
+  "logo": "https://i.imgur.com/WeugJBE.png",
   "sources": [
    "vbskycn_iptv4.m3u"
   ],
-  "id": "9018301a70"
+  "id": "ed94b28a57"
  },
  {
   "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8",
@@ -15378,15 +16279,15 @@
   "id": "4e412d5ba8"
  },
  {
-  "url": "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8",
+  "url": "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8?",
   "name": "浙江少儿",
   "tvg_id": "浙江少儿",
   "group": "儿童频道",
-  "logo": "https://tb.zbds.top/logo/浙江少儿.png",
+  "logo": "https://www.xn--rgv465a.top/tvlogo/浙江少儿.png",
   "sources": [
    "vbskycn_iptv4.m3u"
   ],
-  "id": "70abe23fcc"
+  "id": "9cacf54203"
  },
  {
   "url": "https://live.metshop.top/huya/11342413",
@@ -15609,7 +16510,7 @@
   "id": "e5a53efb24"
  },
  {
-  "url": "http://live.zzyxxw.com:85/live/xwzh.m3u8",
+  "url": "https://live.zzyxxw.com:2443/live/xwzh.m3u8",
   "name": "云霄综合",
   "tvg_id": "云霄综合",
   "group": "地方频道",
@@ -15617,7 +16518,7 @@
   "sources": [
    "vbskycn_iptv4.m3u"
   ],
-  "id": "fb155bed51"
+  "id": "6305d72ccb"
  },
  {
   "url": "http://tvfile.jyrmt.cn/nmip-media/channellive/channel104452/playlist.m3u8",
@@ -15631,7 +16532,7 @@
   "id": "579cd76332"
  },
  {
-  "url": "http://zbbf2.ahbztv.com/live/418.m3u8",
+  "url": "http://zbbf2.ahbztv.com/live/418.m3u8?zanhd",
   "name": "亳州农村",
   "tvg_id": "亳州农村",
   "group": "地方频道",
@@ -15639,7 +16540,7 @@
   "sources": [
    "vbskycn_iptv4.m3u"
   ],
-  "id": "b3684be86b"
+  "id": "b2fd281c5a"
  },
  {
   "url": "https://jwcdnqx.hebyun.com.cn/live/rqtv1/1500k/tzwj_video.m3u8",
@@ -15686,7 +16587,7 @@
   "id": "1dc2a3b1bf"
  },
  {
-  "url": "http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8?zzhed",
+  "url": "http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8",
   "name": "余杭未来E",
   "tvg_id": "余杭未来E",
   "group": "地方频道",
@@ -15694,10 +16595,10 @@
   "sources": [
    "vbskycn_iptv4.m3u"
   ],
-  "id": "f1beea5397"
+  "id": "3a80588ed8"
  },
  {
-  "url": "http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8?zzhed",
+  "url": "http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8",
   "name": "余杭综合",
   "tvg_id": "杭州余杭综合",
   "group": "地方频道",
@@ -15705,7 +16606,7 @@
   "sources": [
    "vbskycn_iptv4.m3u"
   ],
-  "id": "f0064dbf5e"
+  "id": "8af5714e1a"
  },
  {
   "url": "http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8",
@@ -15928,6 +16829,17 @@
   "id": "3d5bd5ca30"
  },
  {
+  "url": "http://dspdhls.appcoo.com:8888/live/dspd/index.m3u8",
+  "name": "安徽导视",
+  "tvg_id": "安徽导视",
+  "group": "地方频道",
+  "logo": "https://livecdn.zbds.org/logo/安徽导视.png",
+  "sources": [
+   "vbskycn_iptv4.m3u"
+  ],
+  "id": "0b65c791c8"
+ },
+ {
   "url": "http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed#http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8",
   "name": "嵊州新闻综合",
   "tvg_id": "嵊州新闻综合",
@@ -15939,7 +16851,7 @@
   "id": "240f1adfda"
  },
  {
-  "url": "http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed",
+  "url": "http://l.cztvcloud.com/channels/lantian/SXshengsi1/720p.m3u8",
   "name": "嵊泗综合",
   "tvg_id": "嵊泗综合",
   "group": "地方频道",
@@ -15947,7 +16859,7 @@
   "sources": [
    "vbskycn_iptv4.m3u"
   ],
-  "id": "82b756dc53"
+  "id": "1ac8133d96"
  },
  {
   "url": "http://3gvod.zjgonline.com.cn:1935/live/_definst_/shehuishenghuo_app/chunklist.m3u8",
@@ -16038,7 +16950,7 @@
   "id": "961b955749"
  },
  {
-  "url": "https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=f0147ae6453a80f5989f382368b72aad&txTime=18d00acf487",
+  "url": "https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=439b0fd2cf766b363c93a59cbcbe1370&txTime=18d00acf488",
   "name": "广州综合",
   "tvg_id": "广州综合",
   "group": "地方频道",
@@ -16046,7 +16958,7 @@
   "sources": [
    "vbskycn_iptv4.m3u"
   ],
-  "id": "dfb523bc2a"
+  "id": "1f92e4fbb1"
  },
  {
   "url": "https://live.gdtv.ah.cn/live/newsTV.m3u8",
@@ -16082,7 +16994,7 @@
   "id": "fd6093c358"
  },
  {
-  "url": "http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?zzhed?",
+  "url": "http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8",
   "name": "庆元综合",
   "tvg_id": "庆元新闻综合",
   "group": "地方频道",
@@ -16090,7 +17002,7 @@
   "sources": [
    "vbskycn_iptv4.m3u"
   ],
-  "id": "cf17001833"
+  "id": "c6e37fe67c"
  },
  {
   "url": "http://stream5.jlntv.cn/wq/playlist.m3u8",
@@ -16104,7 +17016,7 @@
   "id": "f3431520db"
  },
  {
-  "url": "http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed#http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8zzhed#http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8",
+  "url": "http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed",
   "name": "开化国家公园",
   "tvg_id": "开化国家公园",
   "group": "地方频道",
@@ -16112,7 +17024,7 @@
   "sources": [
    "vbskycn_iptv4.m3u"
   ],
-  "id": "38b2785b4f"
+  "id": "58f5f04a8f"
  },
  {
   "url": "http://l.cztvcloud.com/channels/lantian/SXkaihua1/720p.m3u8?zzhed",
@@ -16236,7 +17148,7 @@
   "id": "fbd108d95b"
  },
  {
-  "url": "http://tvpull.dxhmt.cn:9081/tv/11329-1.m3u8",
+  "url": "http://tvpull.dxhmt.cn:9081/tv/11329-1.m3u8?zhend",
   "name": "新野综合",
   "tvg_id": "新野综合",
   "group": "地方频道",
@@ -16244,7 +17156,7 @@
   "sources": [
    "vbskycn_iptv4.m3u"
   ],
-  "id": "6f9a26a1dd"
+  "id": "7ad0a5cfa3"
  },
  {
   "url": "https://m3u8channel.yunxya.com/nmip-media/channellive/channel100028/playlist.m3u8",
@@ -16289,6 +17201,17 @@
    "vbskycn_iptv4.m3u"
   ],
   "id": "a654254bef"
+ },
+ {
+  "url": "https://m3u8.channel.dzsm.com/nmip-media/channellive/channel104601/playlist.m3u8",
+  "name": "朝天综合",
+  "tvg_id": "朝天综合",
+  "group": "地方频道",
+  "logo": "https://tb.zbds.top/logo/朝天综合.png",
+  "sources": [
+   "vbskycn_iptv4.m3u"
+  ],
+  "id": "4d6236762d"
  },
  {
   "url": "http://zb.gxlbamc.com:1935/live/lbzh.stream/playlist.m3u8",
@@ -16346,15 +17269,15 @@
   "id": "3a827623cd"
  },
  {
-  "url": "https://live.wjyanghu.com/live/CH1.m3u8",
-  "name": "武进新闻",
-  "tvg_id": "武进新闻",
+  "url": "http://live.wjyanghu.com/live/CH2.m3u8",
+  "name": "武进生活",
+  "tvg_id": "武进生活",
   "group": "地方频道",
-  "logo": "https://livecdn.zbds.org/logo/武进新闻.png",
+  "logo": "https://livecdn.zbds.org/logo/武进生活.png",
   "sources": [
    "vbskycn_iptv4.m3u"
   ],
-  "id": "032796be23"
+  "id": "93b69f6df4"
  },
  {
   "url": "http://l.cztvcloud.com/channels/lantian/SXyongjia1/720p.m3u8",
@@ -16434,7 +17357,7 @@
   "id": "2db9a02442"
  },
  {
-  "url": "http://lxfile.lxxcb.cn/nmip-media/channellive/channel103799/playlist.m3u8",
+  "url": "http://lxfile.lxxcb.cn:80/nmip-media/channellive/channel103799/playlist.m3u8",
   "name": "泸县新闻综合",
   "tvg_id": "泸县新闻综合",
   "group": "地方频道",
@@ -16442,7 +17365,7 @@
   "sources": [
    "vbskycn_iptv4.m3u"
   ],
-  "id": "dc9bb7cb6b"
+  "id": "39b7dbeef3"
  },
  {
   "url": "http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8",
@@ -16489,15 +17412,15 @@
   "id": "251a5da264"
  },
  {
-  "url": "https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8?",
+  "url": "https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8",
   "name": "浙江国际",
-  "tvg_id": "2",
+  "tvg_id": "浙江国际",
   "group": "地方频道",
-  "logo": "https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/浙江国际.png",
+  "logo": "https://tb.zbds.top/logo/浙江国际.png",
   "sources": [
    "vbskycn_iptv4.m3u"
   ],
-  "id": "04600568d0"
+  "id": "35851a1e8b"
  },
  {
   "url": "http://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8",
@@ -16533,15 +17456,15 @@
   "id": "ae39a24bbe"
  },
  {
-  "url": "http://ali-m-l.cztv.com/channels/lantian/channel07/720p.m3u8",
+  "url": "http://ali-m-l.cztv.com/channels/lantian/channel007/720p.m3u8",
   "name": "浙江新闻",
-  "tvg_id": "3",
+  "tvg_id": "浙江新闻频道",
   "group": "地方频道",
-  "logo": "https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/浙江新闻.png",
+  "logo": "https://www.xn--rgv465a.top/tvlogo/浙江新闻.png",
   "sources": [
    "vbskycn_iptv4.m3u"
   ],
-  "id": "52df2c2a0d"
+  "id": "19428dd7f1"
  },
  {
   "url": "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8?",
@@ -16577,7 +17500,7 @@
   "id": "6c454e5159"
  },
  {
-  "url": "http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
+  "url": "http://ali-m-l.cztv.com/channels/lantian/channel03/720p.m3u8",
   "name": "浙江经济",
   "tvg_id": "浙江经济",
   "group": "地方频道",
@@ -16585,29 +17508,29 @@
   "sources": [
    "vbskycn_iptv4.m3u"
   ],
-  "id": "f73ccfba1f"
+  "id": "77e1833fd2"
  },
  {
-  "url": "http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8#https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8#http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
+  "url": "http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8",
   "name": "浙江经济生活",
   "tvg_id": "浙江经济生活",
   "group": "地方频道",
-  "logo": "https://livecdn.zbds.org/logo/浙江经济生活.png",
+  "logo": "https://www.xn--rgv465a.top/tvlogo/浙江经济生活.png",
   "sources": [
    "vbskycn_iptv4.m3u"
   ],
-  "id": "8b554d1885"
+  "id": "a46cfd820d"
  },
  {
-  "url": "http://ali-m-l.cztv.com/channels/lantian/channel003/720p.m3u8",
+  "url": "https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
   "name": "浙江经视",
   "tvg_id": "浙江经视",
   "group": "地方频道",
-  "logo": "https://www.xn--rgv465a.top/tvlogo/浙江经视.png",
+  "logo": "https://tb.zbds.top/logo/浙江经济生活.png",
   "sources": [
    "vbskycn_iptv4.m3u"
   ],
-  "id": "b1d15ea6eb"
+  "id": "bde1fd1436"
  },
  {
   "url": "http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8",
@@ -16819,6 +17742,28 @@
   "id": "a9a38ea69b"
  },
  {
+  "url": "http://live.shaoxing.com.cn/video/s10001-sxtv2/index.m3u8",
+  "name": "绍兴公共",
+  "tvg_id": "绍兴公共",
+  "group": "地方频道",
+  "logo": "https://livecdn.zbds.org/logo/绍兴公共.png",
+  "sources": [
+   "vbskycn_iptv4.m3u"
+  ],
+  "id": "e9a4164c13"
+ },
+ {
+  "url": "http://live.shaoxing.com.cn/video/s10001-sxtv2/index.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]",
+  "name": "绍兴电视台公共",
+  "tvg_id": "绍兴公共",
+  "group": "地方频道",
+  "logo": "https://www.xn--rgv465a.top/tvlogo/绍兴电视台公共.png",
+  "sources": [
+   "vbskycn_iptv4.m3u"
+  ],
+  "id": "821bba0df9"
+ },
+ {
   "url": "http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8",
   "name": "缙云新闻综合",
   "tvg_id": "缙云新闻综合",
@@ -16830,7 +17775,7 @@
   "id": "6febe03476"
  },
  {
-  "url": "http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8?zzhed",
+  "url": "http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8?zzhed?",
   "name": "缙云综合",
   "tvg_id": "缙云新闻综合",
   "group": "地方频道",
@@ -16838,7 +17783,7 @@
   "sources": [
    "vbskycn_iptv4.m3u"
   ],
-  "id": "f52bcf5881"
+  "id": "9fdfb8c2aa"
  },
  {
   "url": "http://stream8.jlntv.cn/shulan/sd/live.m3u8?_upt=332db6421699196585",
@@ -16907,6 +17852,17 @@
   "id": "da1f1f9221"
  },
  {
+  "url": "http://stream.jmtv.com.cn/xwzh/sd/live.m3u8",
+  "name": "荆门新闻综合",
+  "tvg_id": "荆门新闻综合",
+  "group": "地方频道",
+  "logo": "https://www.xn--rgv465a.top/tvlogo/荆门新闻综合.png",
+  "sources": [
+   "vbskycn_iptv4.m3u"
+  ],
+  "id": "7ef99b5dc7"
+ },
+ {
   "url": "https://m3u8channel-yj.yunxya.com/nmip-media/channellive/channel101140/playlist.m3u8",
   "name": "荥经综合",
   "tvg_id": "荥经综合",
@@ -16918,7 +17874,7 @@
   "id": "a2329b00bf"
  },
  {
-  "url": "http://tvpull.dxhmt.cn:9081/tv/10182-1.m3u8",
+  "url": "http://tvpull.dxhmt.cn:9081/tv/10182-1.m3u8?zhend",
   "name": "荥阳综合",
   "tvg_id": "荥阳综合",
   "group": "地方频道",
@@ -16926,18 +17882,7 @@
   "sources": [
    "vbskycn_iptv4.m3u"
   ],
-  "id": "2bb0e5dc67"
- },
- {
-  "url": "http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8?zsicd#http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8",
-  "name": "营山电视台",
-  "tvg_id": "营山电视台",
-  "group": "地方频道",
-  "logo": "https://www.xn--rgv465a.top/tvlogo/营山电视台.png",
-  "sources": [
-   "vbskycn_iptv4.m3u"
-  ],
-  "id": "ad4aad2975"
+  "id": "059dd42991"
  },
  {
   "url": "https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8",
@@ -16951,7 +17896,7 @@
   "id": "011982ef37"
  },
  {
-  "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8",
+  "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8?zzhed",
   "name": "萧山生活",
   "tvg_id": "萧山生活",
   "group": "地方频道",
@@ -16959,7 +17904,7 @@
   "sources": [
    "vbskycn_iptv4.m3u"
   ],
-  "id": "2c394feba7"
+  "id": "da2b142d26"
  },
  {
   "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8",
@@ -17160,17 +18105,6 @@
   "id": "bdcca1dcf4"
  },
  {
-  "url": "https://www.wxhcgbds.com:8081/channelTv/WXTV_1.m3u8?zshanxd",
-  "name": "长子综合",
-  "tvg_id": "长子综合",
-  "group": "地方频道",
-  "logo": "https://livecdn.zbds.org/logo/长子综合.png",
-  "sources": [
-   "vbskycn_iptv4.m3u"
-  ],
-  "id": "e9d81efe19"
- },
- {
   "url": "http://stream8.jlntv.cn/cbstv/sd/live.m3u8?zjild",
   "name": "长白山电视台",
   "tvg_id": "长白山电视台",
@@ -17259,18 +18193,18 @@
   "id": "683043aa3b"
  },
  {
-  "url": "https://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8",
+  "url": "http://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8?zzhed",
   "name": "龙游生活娱乐",
   "tvg_id": "龙游生活娱乐",
   "group": "地方频道",
-  "logo": "https://livecdn.zbds.org/logo/龙游生活娱乐.png",
+  "logo": "https://www.xn--rgv465a.top/tvlogo/龙游生活娱乐.png",
   "sources": [
    "vbskycn_iptv4.m3u"
   ],
-  "id": "2812cdc0b3"
+  "id": "2ada959982"
  },
  {
-  "url": "https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8",
+  "url": "https://0472.org/hls/cgtnd.m3u8",
   "name": "CGTN纪录",
   "tvg_id": "CGTN纪录",
   "group": "纪录频道",
@@ -17278,7 +18212,7 @@
   "sources": [
    "vbskycn_iptv4.m3u"
   ],
-  "id": "274081b045"
+  "id": "3728f00c46"
  },
  {
   "url": "http://stream5.jlntv.cn/df/sd/live.m3u8?zjild",
@@ -17292,15 +18226,15 @@
   "id": "beae3cafbd"
  },
  {
-  "url": "http://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8",
+  "url": "https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8",
   "name": "之江纪录",
   "tvg_id": "之江纪录",
   "group": "纪录频道",
-  "logo": "https://www.xn--rgv465a.top/tvlogo/之江纪录.png",
+  "logo": "https://tb.zbds.top/logo/之江纪录.png",
   "sources": [
    "vbskycn_iptv4.m3u"
   ],
-  "id": "79188146ed"
+  "id": "3b68837865"
  },
  {
   "url": "http://stream10.jlntv.cn/jiutaitv/sd/live.m3u8?zjild",
@@ -17501,29 +18435,7 @@
   "id": "57e24f3592"
  },
  {
-  "url": "https://AMChls.wns.live/hls/stream.m3u8",
-  "name": "AMC音乐",
-  "tvg_id": "AMC音乐",
-  "group": "音乐频道",
-  "logo": "https://tb.zbds.top/logo/AMC音乐.png",
-  "sources": [
-   "vbskycn_iptv4.m3u"
-  ],
-  "id": "01076b5dc8"
- },
- {
-  "url": "http://61.221.215.25:8800/hls/49/index.m3u8",
-  "name": "音乐欣赏",
-  "tvg_id": "音乐欣赏",
-  "group": "音乐频道",
-  "logo": "https://tb.zbds.top/logo/音乐欣赏.png",
-  "sources": [
-   "vbskycn_iptv4.m3u"
-  ],
-  "id": "c3dab88b41"
- },
- {
-  "url": "https://live.264788.xyz/channel/fengyunyinyue?streamid=1b41fb9153cba3ee19bd5d1b323da27e&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+  "url": "https://live.264788.xyz/channel/fengyunyinyue?streamid=be37d16b874e7ba11dd383d7ecd75752&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
   "name": "风云音乐",
   "tvg_id": "风云音乐",
   "group": "音乐频道",
@@ -17531,7 +18443,7 @@
   "sources": [
    "vbskycn_iptv4.m3u"
   ],
-  "id": "5d7e55ba49"
+  "id": "a7f88c016c"
  },
  {
   "url": "https://alimov2.a.kwimgs.com/upic/2023/01/13/22/BMjAyMzAxMTMyMjEwMDNfNDAzMDAxOTlfOTM1MTIzMzYwODJfMF8z_b_B647d10e431b4cc5e48e6c77347d69021.mp4",

@@ -1,6 +1,6 @@
 # Japanese-IPTV — Televisión japonesa en VLC (verificado)
 
-Actualizado: 2026-12-25 12:52 (Paraguay, UTC-3) / 2026-12-26 00:52 JST
+Actualizado: 2026-12-25 14:40 (Paraguay, UTC-3) / 2026-12-26 02:40 JST
 Probado en: esta PC (Windows 11, conexión directa sin VPN) + VLC 3.0.24
 
 ## 1. Cómo mirar (lo único que tenés que hacer)
@@ -12,24 +12,35 @@ Probado en: esta PC (Windows 11, conexión directa sin VPN) + VLC 3.0.24
 
 En el nombre de cada canal de `Japan-Best.m3u` dice la fuente:
 `[地デジ]` = señal terrestre real (emisión completa, con publicidad y
-programas locales); `[TVer]` = simulcast de TVer (puede mostrar pantalla
-de espera según el horario); `[inestable]` = funciona pero puede fallar.
+programas locales); `[BS/CS]` = TV satelital; `[ABEMA]` = canal de ABEMA
+(edge global); `[TVer]` = simulcast de TVer o canal FAST (puede mostrar
+pantalla de espera según el horario); `[inestable]` = funciona pero puede
+fallar.
 
-| Canal | Resolución | Fuente (26/12/2026, 00:06–00:52 JST) |
+| Canal | Resolución | Fuente (26/12/2026, 01:20–02:20 JST, búsqueda profunda) |
 |---|---|---|
 | NHK G (Tokyo) | 1440x1080 HEVC | 地デジ 山形 (daydreamer-json, JOJG-DTV) |
-| NTV (Nippon TV) | 960x540 | 地デジ Tokio (mov3.co, ntv5) |
-| TV Asahi | 960x540 | 地デジ Tokio (mov3.co, tvasahi) |
-| TBS TV | 960x540 | mov3.co tbs5 `[inestable]` (falló la prueba de 300 s) |
-| Fuji TV | 960x540 | 地デジ Tokio (mov3.co, fujitv4) — TVer también con señal |
-| TV Tokyo | 960x540 | 地デジ Tokio (mov3.co, tvtokyo) |
+| NTV (Nippon TV) | 1920x1080 HEVC | relay zhongying `hdgd03` (antes mov3.co ntv5) |
+| TV Asahi | 1920x1080 HEVC | relay zhongying `hdgd06` (antes mov3.co tvasahi) |
+| TBS TV | 1920x1080 HEVC | relay zhongying `hdgd04` (antes mov3 tbs5 inestable) |
+| Fuji TV | 1920x1080 HEVC | relay zhongying `hdgd05` (antes mov3.co fujitv4) |
+| TV Tokyo | 1920x1080 HEVC | relay zhongying `hdgd07` (antes mov3.co tvtokyo) |
+| NHK Eテレ | 1920x1080 HEVC | relay zhongying `hdgd02` |
+| TOKYO MX1 | 1920x1080 HEVC | relay zhongying `hdgd08` |
+| 関西テレビ・読売テレビ・MBS・ABC・テレビ大阪・サンテレビ | 1920x1080 HEVC | relay zhongying `gx03/gx04/gx01/gx02/gx05/gx07` (bloque Kansai completo, nuevo) |
+| NHK総合・大阪 | 1920x1080 HEVC | relay zhongying `gx06` (entra en la entrada NHK G) |
 
 Y debajo: Sakuranbo TV / TV-U Yamagata / YTS (regionales 地デジ de
-Yamagata), NHK Eテレ (linxei, inestable), 日テレNEWS24, 日テレNEWS, TBS NEWS DIG,
-MBSニュース, NHK World Premium, NHK WORLD-JAPAN, Weathernews LiVE, QVC,
-Shop Channel y canales FAST. Los canales de Kansai (関西テレビ, 読売テレビ,
-MBS, ABC, テレビ大阪, KBS京都) y TOKYO MX2 no aparecen en esta actualización:
-el relay linxei no respondió durante la prueba (conectó 2 de 18 URLs).
+Yamagata), 日テレNEWS24, 日テレNEWS, TBS NEWS DIG, MBSニュース, NHK World
+Premium, NHK WORLD-JAPAN, Weathernews LiVE, QVC, Shop Channel, los 50
+canales **BS/CS** (NHK BS, NHK BS4K, BS日テレ, BS朝日, BS-TBS, BSテレ東,
+BSフジ, WOWOW×3, スターチャンネル, J SPORTS×4, 日テレジータス, フジテレビNEXT,
+ディズニー×2, カートゥーン, キッズステーション, MTV, CNNj, BBCニュース,
+ナショジオ, ディスカバリー, ヒストリー, 時代劇専門, 釣りビジョン,
+スペースシャワーTV, 東映, タカラヅカ, スカイA, GAORA, MONDO TV…), **ABEMA**
+(将棋, 麻雀, SUMOU, ワールドスポーツ2, アニメLIVE2) y canales **FAST**
+(ペットTV, 時代劇TV, 手塚プロダクションTV, エンタメニュース, 丸ごと九州,
+観るたび, 丸ごと北海道, 東海ロキポ…).
 
 **Si buscás solo 地上波/地デジ:** abrí `Japan-Terrestrial.m3u` (sin TVer).
 
@@ -37,11 +48,11 @@ el relay linxei no respondió durante la prueba (conectó 2 de 18 URLs).
 
 | Archivo | Qué es |
 |---|---|
-| `Japan-Best.m3u` | 1 mejor stream por canal (37 canales), priorizando 地デジ sobre TVer. |
-| `Japan-Terrestrial.m3u` | solo feeds 地上波/地デジ reales, sin TVer (14 streams). |
-| `Japan-Backup.m3u` | fuentes alternativas (17 streams). |
-| `Japan-All.m3u` | todos los streams que funcionan (54), con estado en la etiqueta (`[WORKING BUT UNSTABLE]`, etc.). |
-| `Japan-Smarters.m3u` | versión para IPTV Smarters Pro: los mismos 37 canales, con el mejor stream sin Referer de cada uno (ver nota abajo). |
+| `Japan-Best.m3u` | 1 mejor stream por canal (110 canales), priorizando 地デジ sobre TVer/BS-CS. |
+| `Japan-Terrestrial.m3u` | solo feeds 地上波/地デジ reales, sin TVer ni BS/CS (37 streams). |
+| `Japan-Backup.m3u` | fuentes alternativas (33 streams). |
+| `Japan-All.m3u` | todos los streams que funcionan (143), con estado en la etiqueta (`[WORKING BUT UNSTABLE]`, etc.). |
+| `Japan-Smarters.m3u` | versión para IPTV Smarters Pro: los mismos 110 canales, con el mejor stream sin Referer de cada uno (ver nota abajo). |
 | `Stream-Report.html` | informe completo (resolución, codecs, pruebas, estabilidad, timestamp de verificación, etc.). |
 | `Update-Playlist.py` | script que refresca todo. |
 | `Update-Playlist.bat` | doble clic para actualizar (necesita Python 3). |
@@ -62,6 +73,35 @@ el relay linxei no respondió durante la prueba (conectó 2 de 18 URLs).
   TBS y TV Tokyo en pantalla fija; Fuji con señal). Por eso ya no son la
   fuente principal.
 - `Japan-Terrestrial.m3u` y las entradas `[地デジ]` usan relays reales:
+  - **`103.197.59.101:5002` (relay «zhongying», nuevo el 26/12):** todo el
+    **bloque Kansai** (`gx01` MBS, `gx02` ABC, `gx03` 関西テレビ, `gx04`
+    読売テレビ, `gx05` テレビ大阪, `gx06` NHK総合大阪, `gx07` サンテレビ),
+    **TOKYO MX1** (`gd08`/`hdgd08`) y el **tier HD de Tokio** (`hdgd01..07`:
+    NHK G, NHK E, NTV, TBS, Fuji, TV Asahi, TV Tokyo) en 1920×1080 HEVC,
+    más `gd01..07` (SD 960×544) de respaldo. URL:
+    `http://103.197.59.101:5002/<cid>.m3u8?token=guoziyun&gid=<cid>&channel=zhongying`.
+    Todos los demás mirrors zhongying de las listas públicas dan 403; este
+    responde con UA de Chrome y sin Referer. Si este IP cae, los canales
+    Kansai y MX1 vuelven a quedar sin fuente.
+  - **`103.197.59.101:5002/bs..` y `/cs..`:** lineup **BS** (`bs01..bs26`,
+    21 canales: NHK BS, NHK BS4K, BS日テレ, BS朝日, BS-TBS, BSテレ東, BSフジ,
+    WOWOW×3, スターチャンネル1, グリーンチャンネル, BSアニマックス, J SPORTS×4,
+    日本映画専門ch, ディズニー・チャンネル, 釣りビジョン, スペースシャワーTV) y
+    **CS** (`cs01..cs29`: スカイA, 日テレジータス, ゴルフネットワーク,
+    時代劇専門, ホームドラマ, ミュージック・ジャパンTV, キッズステーション,
+    ディスカバリー, ヒストリー, ナショジオ, TBS NEWS, 旅チャンネル,
+    歌謡ポップス, ムービープラス, BBCニュース, CNNj, GAORA, MTV, LaLa TV,
+    ファミリー劇場, MONDO TV, 衛星劇場, ディズニージュニア, アニマルプラネット,
+    カートゥーン, フジテレビNEXT, 東映チャンネル, TAKARAZUKA SKY STAGE,
+    チャンネル銀河). Nombres y cids: `monaca17/japan` `jp_main.m3u`.
+  - **`ds-glb-linear-abematv.akamaized.net` (ABEMA, nuevo el 26/12):**
+    `https://ds-glb-linear-abematv.akamaized.net/channel/<slug>/playlist.m3u8`
+    para 将棋, 麻雀, SUMOU, ワールドスポーツ2, アニメLIVE2, 将棋2, 麻雀3. El host
+    que usan las listas públicas (`linear-abematv.akamaized.net`) da 403
+    desde Paraguay; el edge `ds-glb-` (global) no. Cuidado: en la mayoría de
+    los demás slugs el edge global devuelve un **slate de geo-bloqueo** como
+    HLS normal — el prefijo de segmento lo delata (`/tsgd/` slate, `/tslg/`
+    espera, `/tslive/` y `/tsfa/` contenido real).
   - `tv-stream-test.daydreamer-json.cc` (山形 ISDB-T, 1440×1080): NHK G
     JOJG (HEVC 59.94), テレビユー山形 (JNN), さくらんぼテレビ (FNN) y YTS
     (ANN, 320×180). Verificado el 25/12 contra la EPG de JCOM (あさイチ con
@@ -69,10 +109,9 @@ el relay linxei no respondió durante la prueba (conectó 2 de 18 URLs).
     めざましテレビ, noticias locales).
   - `mov3.co` (Tokio, 960×540, necesita Referer; ya viene en el M3U):
     NHK G (nhk4), NTV (ntv5), TV Asahi (tvasahi), TBS (tbs5), Fuji
-    (fujitv4), TV Tokyo (tvtokyo). El 26/12 a las 00:06–00:52 JST
-    conectaron los seis; TBS cortó en la prueba de 300 s. A veces queda
-    congelado y silencioso (placeholder) unos minutos y vuelve; el 25/12 a
-    la mañana NHK G y Fuji iban ~45 min atrasados y TV Asahi y NTV en directo.
+    (fujitv4), TV Tokyo (tvtokyo). Desde el 26/12 quedan como **backup**
+    (el Best de Tokio pasó al tier HD de zhongying). A veces queda
+    congelado y silencioso (placeholder) unos minutos y vuelve.
   - `coffee.linxei.biz.id` («Zhen Streamer», 1080p HEVC): NHK E, Fuji,
     読売テレビ, MBS, 関西テレビ, テレビ大阪, サンテレビ, ABC, KBS京都 y
     TOKYO MX2 cuando responde. El manifiesto devuelve 404 al azar: el
@@ -89,17 +128,16 @@ el relay linxei no respondió durante la prueba (conectó 2 de 18 URLs).
   a las 22:47 del 24/12 estaba congelado y silencioso, así que puede
   aparecer como `[inestable]` a ratos.
 - IPTV Smarters Pro (Android / Fire Stick): cargá `Japan-Smarters.m3u`, no
-  `Japan-Best.m3u`. Tiene los mismos 37 canales, pero elige por canal el
-  mejor stream **sin Referer**: Smarters ignora los `#EXTVLCOPT`, así que
-  los streams de mov3.co no pueden vivir ahí. Los cinco canales de Tokio
-  que en `Japan-Best.m3u` van por mov3 (NTV, TV Asahi, TBS, Fuji, TV Tokyo)
-  usan su simulcast de TVer en esta lista; NHK G usa daydreamer igual que
-  en Best. Formato que Smarters acepta: BOM UTF-8, sin línea de comentario
-  después de `#EXTM3U`, nombres y grupos solo en ASCII, sin `&` ni
-  entidades HTML (`&amp;`), sin atributos vacíos, y la URL de GSTV con
-  paréntesis codificados (`%28format%3Dm3u8-cmaf%29`) porque Smarters la
-  corta en el primer `(`. Se regenera junto con los demás al correr el
-  actualizador.
+  `Japan-Best.m3u`. Tiene los mismos 110 canales y, como ahora el Best de
+  Tokio sale del relay zhongying (sin Referer), coincide con `Japan-Best.m3u`;
+  la regla sigue siendo: por canal elige el mejor stream **sin Referer**
+  (Smarters ignora los `#EXTVLCOPT`, así que los streams de mov3.co no
+  pueden vivir ahí; quedan como backup en los otros `.m3u`). Formato que
+  Smarters acepta: BOM UTF-8, sin línea de comentario después de `#EXTM3U`,
+  nombres y grupos solo en ASCII, sin `&` ni entidades HTML (`&amp;`), sin
+  atributos vacíos, y la URL de GSTV con paréntesis codificados
+  (`%28format%3Dm3u8-cmaf%29`) porque Smarters la corta en el primer `(`.
+  Se regenera junto con los demás al correr el actualizador.
 
 ### URL para IPTV Smarters Pro
 
@@ -121,7 +159,7 @@ https://cdn.jsdelivr.net/gh/GLunPy/jpterebi@main/Japan-Smarters.m3u
 
 En Smarters: **Add Playlist → M3U PLAYLIST → PLAYLIST NAME (cualquiera) →
 M3U URL → pegá esa URL → ADD PLAYLIST**. Probado en un Redmi Note 13 Pro 5G
-(Android 16, Smarters 5.0): agrega los 37 canales y reproduce TBS NEWS DIG
+(Android 16, Smarters 5.0): agrega los 110 canales y reproduce TBS NEWS DIG
 en vivo.
 
 La app guarda una copia local al agregar. Para pasar a una versión nueva de
@@ -156,7 +194,9 @@ Qué hace el actualizador:
 1. Descarga 24 listas públicas de Japón (Free-TV, dbghelp, gaofeng,
    iptv-org, skinred78, MrKagesan, rloim024, Jsan, iptvNippon, Dima,
    ytpit, takelab, wanghailing, abema, yuncheng, TvJapan, mareku,
-   vbskycn, linxei_master, etc.) en `sources/`.
+   vbskycn, linxei_master, etc.) en `sources/` y lee también
+   `sources/discovered-20261226.m3u` (cids zhongying 103.197.59.101,
+   ABEMA edge global y FAST extra de la búsqueda del 26/12).
 2. Extrae y deduplica URLs (`candidates.json`).
 3. Sondeo HTTP rápido de todas (`probe_quick.json`).
 4. Prueba real de cada stream alcanzable: manifest HLS, segmento,
@@ -171,10 +211,48 @@ Qué hace el actualizador:
 
 Requisitos para actualizar: Python 3.9+, curl, ffmpeg/ffprobe en el PATH
 (esta PC ya los tiene). VLC no es necesario para actualizar.
-Tiempo típico: 2-4 minutos si no hay que re-testear todo; un `--retest`
-completo tardó ~45 min el 26/12 (641 streams).
+Tiempo típico: 2-4 minutos si no hay que re-testear todo; un run incremental
+con ~570 streams tardó ~30 min el 26/12 y un `--retest` completo ~45 min.
 
 ## 3. Resultado de la verificación
+
+### 26/12/2026, 01:20–02:20 JST — búsqueda profunda (10 frentes) → 110 canales
+
+Búsqueda con 10 subagentes en paralelo (GitHub, web/pastebins, API de TVer,
+ABEMA, FAST, Kansai/regionales, NHK+noticias, foros CN/RU, sitios JP y
+catálogos/APIs), cada uno sondeando con curl lo que encontraba. Después se
+probó todo con el pipeline del proyecto (deep test + contenido + 60 s).
+**122 VERIFIED WORKING + 21 WORKING BUT UNSTABLE = 143 streams en 110 canales**
+(antes 43+11 en 37). Lo nuevo:
+
+- **Relay zhongying `103.197.59.101:5002`** (único mirror de 20 probados que
+  responde desde Paraguay; los demás 403):
+  `http://103.197.59.101:5002/<cid>.m3u8?token=guoziyun&gid=<cid>&channel=zhongying`
+  - **Kansai completo (6 canales nuevos):** gx01 MBS, gx02 ABC, gx03 関西テレビ,
+    gx04 読売テレビ, gx05 テレビ大阪, gx07 サンテレビ + gx06 NHK総合大阪 → 1920×1080 HEVC.
+  - **TOKYO MX1:** gd08 / hdgd08 (960×544 / 1920×1080 HEVC).
+  - **Tier HD de Tokio (hdgd01..07, 1920×1080 HEVC):** NHK G, NHK E, NTV, TBS,
+    Fuji, TV Asahi, TV Tokyo — pasaron a ser el **Best** de esos canales
+    (TBS y NHK E dejan de estar `[inestable]`; mov3.co queda de backup).
+  - **BS/CS (50 canales):** bs01..bs26 y cs01..cs29 (NHK BS, NHK BS4K,
+    BS日テレ/朝日/TBS/テレ東/フジ, WOWOW×3, スターチャンネル, J SPORTS×4, 日テレジータス,
+    フジテレビNEXT, ディズニー×2, カートゥーン, キッズステーション, CNNj, BBCニュース,
+    ナショジオ, ディスカバリー, ヒストリー, 時代劇専門, 釣りビジョン, スペースシャワーTV,
+    東映, タカラヅカ, スカイA, GAORA, MONDO TV, 歌謡ポップス, ムービープラス,
+    LaLa TV, ファミリー劇場, 衛星劇場, アニマルプラネット, TBS NEWS, 旅チャンネル…).
+- **ABEMA edge global** `ds-glb-linear-abematv.akamaized.net` (el host público
+  `linear-abematv.akamaized.net` da 403): 将棋, 麻雀, SUMOU, ワールドスポーツ2,
+  アニメLIVE2, 将棋2, 麻雀3 → a las 01:30 JST en loop de espera → `[inestable]`.
+- **fastv.jp:** 9 canales más (ペットTV, 時代劇TV, エンタメ・アジア, エンタメニュース,
+  丸ごと九州, 今日のごはん、なに？, 観るたび, 丸ごと北海道, 東海ロキポ — ya estaban en
+  `candidates.json` sin mapeo) + **手塚プロダクションTV** (Amagi/Rakuten).
+- **Muertos confirmados:** utako.moe (familia entera), akariko*, ayaka-proxy,
+  vthanhtivi.pw, willfonk.com, ythls-v3.onrender.com (suspendido).
+- **Sigue sin fuente:** TOKYO MX2, KBS京都, 中京テレビ, 北海道テレビ, Fukuoka.
+- Fuente nueva en `sources/`: `discovered-20261226.m3u` (cids zhongying, ABEMA
+  y FAST encontrados). Nombres y cids: `monaca17/japan` `jp_main.m3u`.
+- Identidad verificada por fotograma: 関西テレビ (千原ジュニアの座王, @ktv_zao),
+  NHK E (tarjeta NHK), TBS (bug TBS), NTV (クイズ★漫画王2026).
 
 ### 26/12/2026, 00:06–00:52 JST (madrugada en Japón) — re-verificación completa
 
@@ -277,7 +355,7 @@ contenido → 161 pruebas de estabilidad de 60 s.
 | `Update-Playlist.py` | actualizador (código abierto, sin dependencias raras) |
 | `Update-Playlist.bat` | lanzador Windows |
 | `README.md` | este archivo |
-| `sources/` | copias de las listas públicas descargadas |
+| `sources/` | copias de las listas públicas descargadas + `discovered-20261226.m3u` (cids zhongying, ABEMA y FAST de la búsqueda profunda) |
 | `candidates.json` | URLs únicas extraídas de las fuentes |
 | `probe_quick.json` | resultado del sondeo HTTP rápido |
 | `tests.json` | resultado de las pruebas profundas por URL |

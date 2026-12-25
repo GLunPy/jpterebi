@@ -1,35 +1,151 @@
 #EXTM3U
-# Japanese-IPTV — Japan-Best.m3u — generated 2026-12-25 12:54:04 — Update-Playlist.py v1.0
+# Japanese-IPTV — Japan-Best.m3u — generated 2026-12-25 14:24:35 — Update-Playlist.py v1.0
 #EXTINF:-1 tvg-id="JOAKDTV.jp" tvg-name="NHK G (Tokyo)" tvg-logo="https://i.imgur.com/fAZ2BEZ.png" group-title="地上波・キー局",NHK G (Tokyo) — NHK総合 [地デジ]
 https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="JOAXDTV.jp" tvg-name="NTV (Nippon TV)" tvg-logo="https://i.imgur.com/ecbM7QS.png" group-title="地上波・キー局",NTV (Nippon TV) — 日本テレビ [地デジ]
-#EXTVLCOPT:http-referrer=https://mov3.co/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
-https://ntv5.mov3.co/hls/ntv.m3u8
+http://103.197.59.101:5002/hdgd03.m3u8?token=guoziyun&gid=hdgd03&channel=zhongying
 #EXTINF:-1 tvg-id="JOEXDTV.jp" tvg-name="TV Asahi" tvg-logo="https://i.imgur.com/5XnMfcR.png" group-title="地上波・キー局",TV Asahi — テレビ朝日 [地デジ]
-#EXTVLCOPT:http-referrer=https://mov3.co/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
-https://tvasahi.mov3.co/hls/tvasahi.m3u8
-#EXTINF:-1 tvg-id="JORXDTV.jp" tvg-name="TBS TV" tvg-logo="https://i.imgur.com/jIZ9TlO.png" group-title="地上波・キー局",TBS TV — TBSテレビ [地デジ] [inestable]
-#EXTVLCOPT:http-referrer=https://mov3.co/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
-https://tbs5.mov3.co/hls/tbs.m3u8
+http://103.197.59.101:5002/hdgd06.m3u8?token=guoziyun&gid=hdgd06&channel=zhongying
+#EXTINF:-1 tvg-id="JORXDTV.jp" tvg-name="TBS TV" tvg-logo="https://i.imgur.com/jIZ9TlO.png" group-title="地上波・キー局",TBS TV — TBSテレビ [地デジ]
+http://103.197.59.101:5002/hdgd04.m3u8?token=guoziyun&gid=hdgd04&channel=zhongying
 #EXTINF:-1 tvg-id="JOCXDTV.jp" tvg-name="Fuji TV" tvg-logo="https://i.imgur.com/epJYc7P.png" group-title="地上波・キー局",Fuji TV — フジテレビ [地デジ]
-#EXTVLCOPT:http-referrer=https://mov3.co/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
-https://fujitv4.mov3.co/hls/fujitv.m3u8
+http://103.197.59.101:5002/hdgd05.m3u8?token=guoziyun&gid=hdgd05&channel=zhongying
 #EXTINF:-1 tvg-id="JOTXDTV.jp" tvg-name="TV Tokyo" tvg-logo="https://i.imgur.com/U8jBxEi.png" group-title="地上波・キー局",TV Tokyo — テレビ東京 [地デジ]
-#EXTVLCOPT:http-referrer=https://mov3.co/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
-https://tvtokyo.mov3.co/hls/tvtokyo.m3u8
-#EXTINF:-1 tvg-id="JOABDTV.jp" tvg-name="NHK E (Educational)" tvg-logo="https://p.sankuria.sbs/icons/icon_1.png" group-title="地上波・キー局",NHK E (Educational) — NHK Eテレ [地デジ] [inestable]
-https://coffee.linxei.biz.id/stream/jp/48061ba5d3a4747a/stream-output.m3u8?mode=hls
+http://103.197.59.101:5002/hdgd07.m3u8?token=guoziyun&gid=hdgd07&channel=zhongying
+#EXTINF:-1 tvg-id="JOABDTV.jp" tvg-name="NHK E (Educational)" tvg-logo="" group-title="地上波・キー局",NHK E (Educational) — NHK Eテレ [地デジ]
+http://103.197.59.101:5002/hdgd02.m3u8?token=guoziyun&gid=hdgd02&channel=zhongying
+#EXTINF:-1 tvg-id="JOMXDTV.jp" tvg-name="TOKYO MX1" tvg-logo="" group-title="地上波・地方",TOKYO MX1 — TOKYO MX1 [地デジ]
+http://103.197.59.101:5002/hdgd08.m3u8?token=guoziyun&gid=hdgd08&channel=zhongying
+#EXTINF:-1 tvg-id="JODXDTV.jp" tvg-name="Kansai TV (Kantele)" tvg-logo="" group-title="地上波・地方",Kansai TV (Kantele) — 関西テレビ [地デジ]
+http://103.197.59.101:5002/gx03.m3u8?token=guoziyun&gid=gx03&channel=zhongying
+#EXTINF:-1 tvg-id="JOIXDTV.jp" tvg-name="Yomiuri TV (ytv)" tvg-logo="" group-title="地上波・地方",Yomiuri TV (ytv) — 読売テレビ [地デジ]
+http://103.197.59.101:5002/gx04.m3u8?token=guoziyun&gid=gx04&channel=zhongying
+#EXTINF:-1 tvg-id="JOOXDTV.jp" tvg-name="MBS TV" tvg-logo="" group-title="地上波・地方",MBS TV — 毎日放送 [地デジ]
+http://103.197.59.101:5002/gx01.m3u8?token=guoziyun&gid=gx01&channel=zhongying
+#EXTINF:-1 tvg-id="JOAYDTV.jp" tvg-name="ABC TV (Asahi Hoso)" tvg-logo="" group-title="地上波・地方",ABC TV (Asahi Hoso) — 朝日放送テレビ [地デジ]
+http://103.197.59.101:5002/gx02.m3u8?token=guoziyun&gid=gx02&channel=zhongying
+#EXTINF:-1 tvg-id="JOBHDTV.jp" tvg-name="TV Osaka" tvg-logo="" group-title="地上波・地方",TV Osaka — テレビ大阪 [地デジ]
+http://103.197.59.101:5002/gx05.m3u8?token=guoziyun&gid=gx05&channel=zhongying
+#EXTINF:-1 tvg-id="SUN.jp" tvg-name="Sun TV (Kobe)" tvg-logo="" group-title="地上波・地方",Sun TV (Kobe) — サンテレビ [地デジ]
+http://103.197.59.101:5002/gx07.m3u8?token=guoziyun&gid=gx07&channel=zhongying
 #EXTINF:-1 tvg-id="JOCYDTV.jp" tvg-name="Sakuranbo TV (Yamagata)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a8/SAY_logo_1997.svg" group-title="地上波・地方 (山形)",Sakuranbo TV (Yamagata) — さくらんぼテレビ [地デジ]
 https://tv-stream-test.daydreamer-json.cc/stream/bd2dd29080c36c9b01338d329156febe/master.m3u8
 #EXTINF:-1 tvg-id="JOEIDTV.jp" tvg-name="TV-U Yamagata (TUY)" tvg-logo="https://i.imgur.com/9yZe76d.png" group-title="地上波・地方 (山形)",TV-U Yamagata (TUY) — テレビユー山形 [地デジ]
 https://tv-stream-test.daydreamer-json.cc/stream/1668b5a43560598b385ccf33fd2d5f43/master.m3u8
 #EXTINF:-1 tvg-id="JOYJDTV.jp" tvg-name="YTS Yamagata TV" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7FE6-071-400x400.png" group-title="地上波・地方 (山形)",YTS Yamagata TV — 山形テレビ [地デジ]
 https://tv2.jptv.live/hls/main.m3u8
+#EXTINF:-1 tvg-id="nhkbs4k" tvg-name="NHK BS4K" tvg-logo="" group-title="BS・CS",NHK BS4K — NHK BS4K [BS/CS]
+http://103.197.59.101:5002/bs01.m3u8?token=guoziyun&gid=bs01&channel=zhongying
+#EXTINF:-1 tvg-id="nhkbs1" tvg-name="NHK BS" tvg-logo="" group-title="BS・CS",NHK BS — NHK BS [BS/CS]
+http://103.197.59.101:5002/bs11.m3u8?token=guoziyun&gid=bs11&channel=zhongying
+#EXTINF:-1 tvg-id="bsntv" tvg-name="BS NTV" tvg-logo="" group-title="BS・CS",BS NTV — BS日テレ [BS/CS]
+http://103.197.59.101:5002/bs02.m3u8?token=guoziyun&gid=bs02&channel=zhongying
+#EXTINF:-1 tvg-id="bsasahi" tvg-name="BS Asahi" tvg-logo="" group-title="BS・CS",BS Asahi — BS朝日 [BS/CS] [inestable]
+http://103.197.59.101:5002/bs03.m3u8?token=guoziyun&gid=bs03&channel=zhongying
+#EXTINF:-1 tvg-id="bstbs" tvg-name="BS-TBS" tvg-logo="" group-title="BS・CS",BS-TBS — BS-TBS [BS/CS]
+http://103.197.59.101:5002/bs04.m3u8?token=guoziyun&gid=bs04&channel=zhongying
+#EXTINF:-1 tvg-id="bstvtokyo" tvg-name="BS TV Tokyo" tvg-logo="" group-title="BS・CS",BS TV Tokyo — BSテレ東 [BS/CS] [inestable]
+http://103.197.59.101:5002/bs05.m3u8?token=guoziyun&gid=bs05&channel=zhongying
+#EXTINF:-1 tvg-id="bsfuji" tvg-name="BS Fuji" tvg-logo="" group-title="BS・CS",BS Fuji — BSフジ [BS/CS]
+http://103.197.59.101:5002/bs06.m3u8?token=guoziyun&gid=bs06&channel=zhongying
+#EXTINF:-1 tvg-id="wowowprime" tvg-name="WOWOW Prime" tvg-logo="" group-title="BS・CS",WOWOW Prime — WOWOWプライム [BS/CS]
+http://103.197.59.101:5002/bs12.m3u8?token=guoziyun&gid=bs12&channel=zhongying
+#EXTINF:-1 tvg-id="wowowlive" tvg-name="WOWOW Live" tvg-logo="" group-title="BS・CS",WOWOW Live — WOWOWライブ [BS/CS]
+http://103.197.59.101:5002/bs20.m3u8?token=guoziyun&gid=bs20&channel=zhongying
+#EXTINF:-1 tvg-id="wowowcinema" tvg-name="WOWOW Cinema" tvg-logo="" group-title="BS・CS",WOWOW Cinema — WOWOWシネマ [BS/CS]
+http://103.197.59.101:5002/bs07.m3u8?token=guoziyun&gid=bs07&channel=zhongying
+#EXTINF:-1 tvg-id="starch1" tvg-name="Star Channel 1" tvg-logo="" group-title="BS・CS",Star Channel 1 — スターチャンネル1 [BS/CS]
+http://103.197.59.101:5002/bs08.m3u8?token=guoziyun&gid=bs08&channel=zhongying
+#EXTINF:-1 tvg-id="greench" tvg-name="Green Channel" tvg-logo="" group-title="BS・CS",Green Channel — グリーンチャンネル [BS/CS]
+http://103.197.59.101:5002/bs14.m3u8?token=guoziyun&gid=bs14&channel=zhongying
+#EXTINF:-1 tvg-id="animax" tvg-name="BS Animax" tvg-logo="" group-title="BS・CS",BS Animax — BSアニマックス [BS/CS]
+http://103.197.59.101:5002/bs15.m3u8?token=guoziyun&gid=bs15&channel=zhongying
+#EXTINF:-1 tvg-id="js1" tvg-name="J SPORTS 1" tvg-logo="" group-title="BS・CS",J SPORTS 1 — J SPORTS 1 [BS/CS]
+http://103.197.59.101:5002/bs18.m3u8?token=guoziyun&gid=bs18&channel=zhongying
+#EXTINF:-1 tvg-id="js2" tvg-name="J SPORTS 2" tvg-logo="" group-title="BS・CS",J SPORTS 2 — J SPORTS 2 [BS/CS]
+http://103.197.59.101:5002/bs19.m3u8?token=guoziyun&gid=bs19&channel=zhongying
+#EXTINF:-1 tvg-id="js3" tvg-name="J SPORTS 3" tvg-logo="" group-title="BS・CS",J SPORTS 3 — J SPORTS 3 [BS/CS] [inestable]
+http://103.197.59.101:5002/bs21.m3u8?token=guoziyun&gid=bs21&channel=zhongying
+#EXTINF:-1 tvg-id="js4" tvg-name="J SPORTS 4" tvg-logo="" group-title="BS・CS",J SPORTS 4 — J SPORTS 4 [BS/CS]
+http://103.197.59.101:5002/bs22.m3u8?token=guoziyun&gid=bs22&channel=zhongying
+#EXTINF:-1 tvg-id="nihoneiga" tvg-name="Nihon Eiga Senmon" tvg-logo="" group-title="BS・CS",Nihon Eiga Senmon — 日本映画専門ch [BS/CS]
+http://103.197.59.101:5002/bs23.m3u8?token=guoziyun&gid=bs23&channel=zhongying
+#EXTINF:-1 tvg-id="disneych" tvg-name="Disney Channel" tvg-logo="" group-title="BS・CS",Disney Channel — ディズニー・チャンネル [BS/CS]
+http://103.197.59.101:5002/bs24.m3u8?token=guoziyun&gid=bs24&channel=zhongying
+#EXTINF:-1 tvg-id="fishing" tvg-name="Fishing Vision" tvg-logo="" group-title="BS・CS",Fishing Vision — 釣りビジョン [BS/CS]
+http://103.197.59.101:5002/bs25.m3u8?token=guoziyun&gid=bs25&channel=zhongying
+#EXTINF:-1 tvg-id="spaceshowertv" tvg-name="Space Shower TV" tvg-logo="" group-title="BS・CS",Space Shower TV — スペースシャワーTV [BS/CS]
+http://103.197.59.101:5002/bs26.m3u8?token=guoziyun&gid=bs26&channel=zhongying
+#EXTINF:-1 tvg-id="skya" tvg-name="Sky A" tvg-logo="" group-title="BS・CS",Sky A — スカイA [BS/CS]
+http://103.197.59.101:5002/cs01.m3u8?token=guoziyun&gid=cs01&channel=zhongying
+#EXTINF:-1 tvg-id="ntvgplus" tvg-name="NTV G+" tvg-logo="" group-title="BS・CS",NTV G+ — 日テレジータス [BS/CS]
+http://103.197.59.101:5002/cs02.m3u8?token=guoziyun&gid=cs02&channel=zhongying
+#EXTINF:-1 tvg-id="golfnw" tvg-name="Golf Network" tvg-logo="" group-title="BS・CS",Golf Network — ゴルフネットワーク [BS/CS]
+http://103.197.59.101:5002/cs03.m3u8?token=guoziyun&gid=cs03&channel=zhongying
+#EXTINF:-1 tvg-id="jidaigeki" tvg-name="Jidaigeki Senmon" tvg-logo="" group-title="BS・CS",Jidaigeki Senmon — 時代劇専門チャンネル [BS/CS]
+http://103.197.59.101:5002/cs04.m3u8?token=guoziyun&gid=cs04&channel=zhongying
+#EXTINF:-1 tvg-id="homedrama" tvg-name="Home Drama Channel" tvg-logo="" group-title="BS・CS",Home Drama Channel — ホームドラマチャンネル [BS/CS]
+http://103.197.59.101:5002/cs05.m3u8?token=guoziyun&gid=cs05&channel=zhongying
+#EXTINF:-1 tvg-id="" tvg-name="Music Japan TV" tvg-logo="" group-title="BS・CS",Music Japan TV — ミュージック・ジャパンTV [BS/CS]
+http://103.197.59.101:5002/cs06.m3u8?token=guoziyun&gid=cs06&channel=zhongying
+#EXTINF:-1 tvg-id="kidsstation" tvg-name="Kids Station" tvg-logo="" group-title="BS・CS",Kids Station — キッズステーション [BS/CS]
+http://103.197.59.101:5002/cs07.m3u8?token=guoziyun&gid=cs07&channel=zhongying
+#EXTINF:-1 tvg-id="discovery" tvg-name="Discovery Channel" tvg-logo="" group-title="BS・CS",Discovery Channel — ディスカバリーチャンネル [BS/CS]
+http://103.197.59.101:5002/cs08.m3u8?token=guoziyun&gid=cs08&channel=zhongying
+#EXTINF:-1 tvg-id="historych" tvg-name="History Channel" tvg-logo="" group-title="BS・CS",History Channel — ヒストリーチャンネル [BS/CS]
+http://103.197.59.101:5002/cs09.m3u8?token=guoziyun&gid=cs09&channel=zhongying
+#EXTINF:-1 tvg-id="natgeo" tvg-name="National Geographic" tvg-logo="" group-title="BS・CS",National Geographic — ナショナル ジオグラフィック [BS/CS]
+http://103.197.59.101:5002/cs10.m3u8?token=guoziyun&gid=cs10&channel=zhongying
+#EXTINF:-1 tvg-id="tbsnews" tvg-name="TBS NEWS (CS)" tvg-logo="" group-title="BS・CS",TBS NEWS (CS) — TBS NEWS [BS/CS]
+http://103.197.59.101:5002/cs11.m3u8?token=guoziyun&gid=cs11&channel=zhongying
+#EXTINF:-1 tvg-id="tabich" tvg-name="Tabi Channel" tvg-logo="" group-title="BS・CS",Tabi Channel — 旅チャンネル [BS/CS]
+http://103.197.59.101:5002/cs12.m3u8?token=guoziyun&gid=cs12&channel=zhongying
+#EXTINF:-1 tvg-id="kayopops" tvg-name="Kayo Pops Channel" tvg-logo="" group-title="BS・CS",Kayo Pops Channel — 歌謡ポップスチャンネル [BS/CS]
+http://103.197.59.101:5002/cs13.m3u8?token=guoziyun&gid=cs13&channel=zhongying
+#EXTINF:-1 tvg-id="movieplus" tvg-name="Movie Plus" tvg-logo="" group-title="BS・CS",Movie Plus — ムービープラス [BS/CS]
+http://103.197.59.101:5002/cs14.m3u8?token=guoziyun&gid=cs14&channel=zhongying
+#EXTINF:-1 tvg-id="" tvg-name="BBC News" tvg-logo="" group-title="BS・CS",BBC News — BBCニュース [BS/CS]
+http://103.197.59.101:5002/cs15.m3u8?token=guoziyun&gid=cs15&channel=zhongying
+#EXTINF:-1 tvg-id="cnnj" tvg-name="CNNj" tvg-logo="" group-title="BS・CS",CNNj — CNNj [BS/CS]
+http://103.197.59.101:5002/cs16.m3u8?token=guoziyun&gid=cs16&channel=zhongying
+#EXTINF:-1 tvg-id="gaora" tvg-name="GAORA SPORTS" tvg-logo="" group-title="BS・CS",GAORA SPORTS — GAORA SPORTS [BS/CS]
+http://103.197.59.101:5002/cs17.m3u8?token=guoziyun&gid=cs17&channel=zhongying
+#EXTINF:-1 tvg-id="mtv" tvg-name="MTV" tvg-logo="" group-title="BS・CS",MTV — MTV [BS/CS]
+http://103.197.59.101:5002/cs18.m3u8?token=guoziyun&gid=cs18&channel=zhongying
+#EXTINF:-1 tvg-id="lalatv" tvg-name="LaLa TV" tvg-logo="" group-title="BS・CS",LaLa TV — 女性チャンネル♪LaLa TV [BS/CS]
+http://103.197.59.101:5002/cs19.m3u8?token=guoziyun&gid=cs19&channel=zhongying
+#EXTINF:-1 tvg-id="familygeki" tvg-name="Family Gekijo" tvg-logo="" group-title="BS・CS",Family Gekijo — ファミリー劇場 [BS/CS]
+http://103.197.59.101:5002/cs20.m3u8?token=guoziyun&gid=cs20&channel=zhongying
+#EXTINF:-1 tvg-id="mondotv" tvg-name="MONDO TV" tvg-logo="" group-title="BS・CS",MONDO TV — MONDO TV [BS/CS]
+http://103.197.59.101:5002/cs21.m3u8?token=guoziyun&gid=cs21&channel=zhongying
+#EXTINF:-1 tvg-id="eigeki" tvg-name="Eisei Gekijo" tvg-logo="" group-title="BS・CS",Eisei Gekijo — 衛星劇場 [BS/CS]
+http://103.197.59.101:5002/cs22.m3u8?token=guoziyun&gid=cs22&channel=zhongying
+#EXTINF:-1 tvg-id="disneyjr" tvg-name="Disney Junior" tvg-logo="" group-title="BS・CS",Disney Junior — ディズニージュニア [BS/CS]
+http://103.197.59.101:5002/cs23.m3u8?token=guoziyun&gid=cs23&channel=zhongying
+#EXTINF:-1 tvg-id="discoverych" tvg-name="Animal Planet" tvg-logo="" group-title="BS・CS",Animal Planet — アニマルプラネット [BS/CS]
+http://103.197.59.101:5002/cs24.m3u8?token=guoziyun&gid=cs24&channel=zhongying
+#EXTINF:-1 tvg-id="cartoonnw" tvg-name="Cartoon Network" tvg-logo="" group-title="BS・CS",Cartoon Network — カートゥーン ネットワーク [BS/CS]
+http://103.197.59.101:5002/cs25.m3u8?token=guoziyun&gid=cs25&channel=zhongying
+#EXTINF:-1 tvg-id="fujitvnext" tvg-name="Fuji TV NEXT" tvg-logo="" group-title="BS・CS",Fuji TV NEXT — フジテレビNEXT [BS/CS]
+http://103.197.59.101:5002/cs26.m3u8?token=guoziyun&gid=cs26&channel=zhongying
+#EXTINF:-1 tvg-id="toeich" tvg-name="Toei Channel" tvg-logo="" group-title="BS・CS",Toei Channel — 東映チャンネル [BS/CS]
+http://103.197.59.101:5002/cs27.m3u8?token=guoziyun&gid=cs27&channel=zhongying
+#EXTINF:-1 tvg-id="skystage" tvg-name="Takarazuka Sky Stage" tvg-logo="" group-title="BS・CS",Takarazuka Sky Stage — TAKARAZUKA SKY STAGE [BS/CS]
+http://103.197.59.101:5002/cs28.m3u8?token=guoziyun&gid=cs28&channel=zhongying
+#EXTINF:-1 tvg-id="gingach" tvg-name="Channel Ginga" tvg-logo="" group-title="BS・CS",Channel Ginga — チャンネル銀河 [BS/CS]
+http://103.197.59.101:5002/cs29.m3u8?token=guoziyun&gid=cs29&channel=zhongying
+#EXTINF:-1 tvg-id="" tvg-name="ABEMA Shogi 2" tvg-logo="" group-title="ABEMA",ABEMA Shogi 2 — ABEMA 将棋2 [ABEMA] [inestable]
+https://ds-glb-linear-abematv.akamaized.net/channel/shogi-2/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ABEMA Mahjong" tvg-logo="" group-title="ABEMA",ABEMA Mahjong — ABEMA 麻雀 [ABEMA] [inestable]
+https://ds-glb-linear-abematv.akamaized.net/channel/mahjong/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ABEMA Mahjong 3" tvg-logo="" group-title="ABEMA",ABEMA Mahjong 3 — ABEMA 麻雀3 [ABEMA] [inestable]
+https://ds-glb-linear-abematv.akamaized.net/channel/mahjong-3/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ABEMA Sumo" tvg-logo="" group-title="ABEMA",ABEMA Sumo — ABEMA SUMOU [ABEMA] [inestable]
+https://ds-glb-linear-abematv.akamaized.net/channel/sumo/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ABEMA World Sports 2" tvg-logo="" group-title="ABEMA",ABEMA World Sports 2 — ABEMA ワールドスポーツ2 [ABEMA] [inestable]
+https://ds-glb-linear-abematv.akamaized.net/channel/world-sports-2/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ABEMA Anime LIVE 2" tvg-logo="" group-title="ABEMA",ABEMA Anime LIVE 2 — ABEMA アニメLIVE2 [ABEMA] [inestable]
+https://ds-glb-linear-abematv.akamaized.net/channel/anime-live2/playlist.m3u8
 #EXTINF:-1 tvg-id="ntvnews24.jp" tvg-name="NTV NEWS24 (TVer live)" tvg-logo="https://statics.tver.jp/images/content/thumbnail/live/xlarge/letibz75z1.jpg" group-title="ニュース",NTV NEWS24 (TVer live) — 日テレNEWS24 [TVer]
 https://live-tver-splive.streaks.jp/643fa04619054a0295ebb5272183876e/aad0c73b1caa4354b68a6ec7ca46b03e/manifest_1.m3u8
 #EXTINF:-1 tvg-id="ntvnews.jp" tvg-name="NTV NEWS (FAST)" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/104_ntvnews.png" group-title="ニュース",NTV NEWS (FAST) — 日テレNEWS [TVer]
@@ -84,3 +200,23 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightningnowr
 https://livetv.fastv.jp/channel_assembly/69609952725E0FA3B987/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Golf Life (FAST)" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/bgolf/channel_logo" group-title="FAST・その他",Golf Life (FAST) — GOLF LIFE [TVer]
 https://livetv.fastv.jp/channel_assembly/69607D5C725E103DDF9D/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Pet TV (FAST)" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/pett1/channel_logo" group-title="FAST・その他",Pet TV (FAST) — ペットTV [TVer]
+https://livetv.fastv.jp/channel_assembly/69551F080000E209AD09/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Jidaigeki TV (FAST)" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/samri/channel_logo" group-title="FAST・その他",Jidaigeki TV (FAST) — 時代劇TV [TVer]
+https://livetv.fastv.jp/channel_assembly/696074B664B80F46A876/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Entame Asia Free (FAST)" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/asdrm/channel_logo" group-title="FAST・その他",Entame Asia Free (FAST) — エンタメ・アジア [TVer] [inestable]
+https://livetv.fastv.jp/channel_assembly/696078CF64B81069221E/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ORICON NEWS (FAST)" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/entns/channel_logo" group-title="FAST・その他",ORICON NEWS (FAST) — エンタメニュース [TVer]
+https://livetv.fastv.jp/channel_assembly/6960899D64B80F9C740C/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Marugoto Kyushu (FAST)" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/news1/channel_logo" group-title="FAST・その他",Marugoto Kyushu (FAST) — 丸ごと九州 [TVer]
+https://livetv.fastv.jp/channel_assembly/696090F573F51039B31F/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Kyo no Gohan (FAST)" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/travl/channel_logo" group-title="FAST・その他",Kyo no Gohan (FAST) — 今日のごはん、なに？ [TVer]
+https://livetv.fastv.jp/channel_assembly/696095BC725E0FE5F3E9/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Miru Tabi (FAST)" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/recip/channel_logo" group-title="FAST・その他",Miru Tabi (FAST) — 観るたび [TVer]
+https://livetv.fastv.jp/channel_assembly/6960965C64B80F2C027D/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Marugoto Hokkaido (FAST)" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/hokkaido/channel_logo" group-title="FAST・その他",Marugoto Hokkaido (FAST) — 丸ごと北海道 [TVer]
+https://livetv.fastv.jp/channel_assembly/69998D0964B83951E552/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Tokai Roki-po (FAST)" tvg-logo="https://prod-dxtool-fast-tencent.s3.ap-northeast-1.amazonaws.com/public/v2/channels/tokai/channel_logo" group-title="FAST・その他",Tokai Roki-po (FAST) — 東海ロキポ [TVer]
+https://livetv.fastv.jp/channel_assembly/69998DB5725E30535DA6/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Tezuka Productions TV (FAST)" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/142_tezukapro.png" group-title="FAST・その他",Tezuka Productions TV (FAST) — 手塚プロダクションTV [TVer]
+https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-anime5-cmaf-rakutenjp/playlist.m3u8
